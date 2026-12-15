@@ -1,0 +1,13 @@
+{
+  "name": "vlt-styles",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Downloadable Style Bank (vlt-bank/v1 + vlt-pack/v1) for Vlt apps (FeedVlt, VidVlt).",
+  "scripts": {
+    "test": "node scripts/validate.js"
+  },
+  "devDependencies": {
+    "vlt-ui": "github:Cotions/vlt-ui"
+  }
+}

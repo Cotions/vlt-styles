@@ -1,0 +1,34 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "cyber-sakura",
+  "kind": "bundle",
+  "name": "Cyber Sakura",
+  "hint": "Rose neon theme, soft dusk sky background, and drifting sakura petals.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": ["sakura", "rose", "bundle", "calm"],
+  "payload": {
+    "theme": {
+      "id": "sakura-rose",
+      "name": "Sakura Rose",
+      "base": "#f472b6",
+      "glow": "#fda4af"
+    },
+    "background": {
+      "id": "sakura-dusk",
+      "name": "Sakura Dusk",
+      "hint": "Gentle plum-rose twilight haze with slow floating blossoms.",
+      "html": "<div class=\"dusk\"></div><canvas id=\"c\"></canvas>",
+      "css": ".dusk{position:fixed;inset:0;background:radial-gradient(ellipse at 75% 15%,rgba(244,114,182,.14),transparent 55%),radial-gradient(ellipse at 20% 85%,rgba(168,85,247,.12),transparent 50%);}canvas{position:fixed;inset:0;width:100%;height:100%;}",
+      "js": "const c=ctx.root.querySelector('#c'),g=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);c.width=ctx.w*dpr;c.height=ctx.h*dpr;g.setTransform(dpr,0,0,dpr,0,0);const petals=Array.from({length:28},()=>({x:ctx.rng()*ctx.w,y:ctx.rng()*ctx.h,s:3+ctx.rng()*4,vx:-12-ctx.rng()*14,vy:14+ctx.rng()*18,a:ctx.rng()*6.28,va:(ctx.rng()-.5)*1.6}));let raf=0,last=performance.now();function tick(now){const dt=Math.min((now-last)/1000,.05);last=now;g.clearRect(0,0,ctx.w,ctx.h);for(const p of petals){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt;if(p.y>ctx.h+12){p.y=-12;p.x=ctx.rng()*ctx.w;}if(p.x<-12)p.x=ctx.w+12;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle='rgba(253,164,175,0.28)';g.beginPath();g.ellipse(0,0,p.s,p.s*.55,0,0,Math.PI*2);g.fill();g.restore();}if(!ctx.reducedMotion)raf=requestAnimationFrame(tick);}tick(last);ctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    },
+    "profileEffect": {
+      "id": "sakura-petals",
+      "name": "Sakura Petals",
+      "hint": "Drifting rose petals sweeping across the right half of the banner.",
+      "html": "<canvas id=\"p\"></canvas>",
+      "css": "canvas{position:absolute;inset:0;width:100%;height:100%;}",
+      "js": "const c=ctx.root.querySelector('#p'),g=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);c.width=ctx.w*dpr;c.height=ctx.h*dpr;g.setTransform(dpr,0,0,dpr,0,0);const minX=ctx.avoid?ctx.avoid.x2+8:ctx.w*0.35;const pts=Array.from({length:18},()=>({x:minX+ctx.rng()*Math.max(40,ctx.w-minX),y:ctx.rng()*ctx.h,r:3.5+ctx.rng()*3.5,vx:-16-ctx.rng()*14,vy:12+ctx.rng()*16,a:ctx.rng()*6.28,va:(ctx.rng()-.5)*2.2}));let raf=0,last=performance.now();function draw(now){const dt=Math.min((now-last)/1000,.05);last=now;g.clearRect(0,0,ctx.w,ctx.h);for(const p of pts){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt;if(p.y>ctx.h+10||p.x<minX-16){p.y=-8;p.x=minX+ctx.rng()*Math.max(40,ctx.w-minX);}g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle='rgba(244,114,182,0.5)';g.beginPath();g.ellipse(0,0,p.r,p.r*0.5,0,0,Math.PI*2);g.fill();g.restore();}if(!ctx.reducedMotion)raf=requestAnimationFrame(draw);}draw(last);ctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    }
+  }
+}

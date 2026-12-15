@@ -1,0 +1,15 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "prism-halo",
+  "kind": "profile-effect",
+  "name": "Prism Halo",
+  "hint": "Orbiting translucent arcs and stardust sparks on the right edge of creator banners.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": ["arcs", "minimal", "glow", "theme-aware"],
+  "payload": {
+    "html": "<svg class=\"halo\" viewBox=\"0 0 240 240\" aria-hidden=\"true\"><circle class=\"r1\" cx=\"180\" cy=\"120\" r=\"72\"/><circle class=\"r2\" cx=\"180\" cy=\"120\" r=\"98\"/></svg>",
+    "css": ".halo{position:absolute;right:-16px;top:50%;width:240px;height:240px;transform:translateY(-50%);overflow:visible;}circle{fill:none;stroke:var(--glow,#4ade80);stroke-linecap:round;transform-origin:180px 120px;}.r1{stroke-width:1.4;stroke-dasharray:60 120;opacity:.45;animation:spin 18s linear infinite;}.r2{stroke-width:1;stroke-dasharray:28 96;opacity:.25;animation:spin 26s linear infinite reverse;}@keyframes spin{to{transform:rotate(360deg);}}@media (prefers-reduced-motion:reduce){circle{animation:none;}}",
+    "js": ""
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "vlt-bank/v1",
+  "name": "Cotions Style Bank",
+  "description": "Official starter themes, profile effects, backgrounds, and style bundles for FeedVlt and VidVlt.",
+  "packs": [
+    {
+      "id": "cyber-sakura",
+      "kind": "bundle",
+      "name": "Cyber Sakura",
+      "hint": "Rose neon theme, soft dusk sky background, and drifting sakura petals.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": ["sakura", "rose", "bundle", "calm"],
+      "url": "packs/cyber-sakura.vlt-pack.json"
+    },
+    {
+      "id": "neon-grid",
+      "kind": "background",
+      "name": "Neon Horizon Grid",
+      "hint": "Subtle scrolling synthwave horizon grid that adapts to your active theme.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": ["synthwave", "grid", "retro", "theme-aware"],
+      "url": "packs/neon-grid.vlt-pack.json"
+    },
+    {
+      "id": "prism-halo",
+      "kind": "profile-effect",
+      "name": "Prism Halo",
+      "hint": "Orbiting translucent arcs and stardust sparks on the right edge of creator banners.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": ["arcs", "minimal", "glow", "theme-aware"],
+      "url": "packs/prism-halo.vlt-pack.json"
+    },
+    {
+      "id": "midnight-cobalt",
+      "kind": "theme",
+      "name": "Midnight Cobalt",
+      "hint": "Deep cobalt accent with electric cyan glow.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": ["blue", "cyan", "dark"],
+      "url": "packs/midnight-cobalt.vlt-pack.json"
+    }
+  ]
+}

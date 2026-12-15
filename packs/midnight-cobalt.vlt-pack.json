@@ -1,0 +1,15 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "midnight-cobalt",
+  "kind": "theme",
+  "name": "Midnight Cobalt",
+  "hint": "Deep cobalt accent with electric cyan glow.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": ["blue", "cyan", "dark"],
+  "payload": {
+    "base": "#3b82f6",
+    "glow": "#22d3ee",
+    "highlight": "#93c5fd"
+  }
+}
