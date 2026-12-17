@@ -9,28 +9,42 @@
       "name": "Cyber Sakura",
       "hint": "Rose neon theme, soft dusk sky background, and drifting sakura petals.",
       "author": "cotions",
-      "version": "1.0.0",
-      "tags": ["sakura", "rose", "bundle", "calm"],
+      "version": "1.0.2",
+      "tags": [
+        "sakura",
+        "rose",
+        "bundle",
+        "calm"
+      ],
       "url": "packs/cyber-sakura.vlt-pack.json"
     },
     {
       "id": "neon-grid",
       "kind": "background",
       "name": "Neon Horizon Grid",
-      "hint": "Subtle scrolling synthwave horizon grid that adapts to your active theme.",
+      "hint": "Synthwave horizon: scanline sun, mountain ridges, rolling perspective grid and twinkling stars. Theme-aware.",
       "author": "cotions",
-      "version": "1.0.0",
-      "tags": ["synthwave", "grid", "retro", "theme-aware"],
+      "version": "1.1.0",
+      "tags": [
+        "synthwave",
+        "grid",
+        "retro",
+        "theme-aware"
+      ],
       "url": "packs/neon-grid.vlt-pack.json"
     },
     {
       "id": "prism-halo",
       "kind": "profile-effect",
       "name": "Prism Halo",
-      "hint": "Orbiting translucent arcs and stardust sparks on the right edge of creator banners.",
+      "hint": "Concentric prismatic arcs with a chromatic split, slowly turning, with glints racing along them (Canvas)",
       "author": "cotions",
-      "version": "1.0.0",
-      "tags": ["arcs", "minimal", "glow", "theme-aware"],
+      "version": "1.1.0",
+      "tags": [
+        "arcs",
+        "glow",
+        "theme-aware"
+      ],
       "url": "packs/prism-halo.vlt-pack.json"
     },
     {
@@ -40,8 +54,638 @@
       "hint": "Deep cobalt accent with electric cyan glow.",
       "author": "cotions",
       "version": "1.0.0",
-      "tags": ["blue", "cyan", "dark"],
+      "tags": [
+        "blue",
+        "cyan",
+        "dark"
+      ],
       "url": "packs/midnight-cobalt.vlt-pack.json"
+    },
+    {
+      "id": "akhet-nilometer",
+      "kind": "bundle",
+      "name": "Akhet: The Nilometer",
+      "hint": "Faience & electrum theme, flooded temple under Sopdet's decan chart, and blooming blue lotuses by a Nilometer.",
+      "author": "cotions",
+      "version": "1.0.3",
+      "tags": [
+        "gemini-4-carbon",
+        "akhet",
+        "faience",
+        "nilometer",
+        "astronomical",
+        "botanical"
+      ],
+      "url": "packs/akhet-nilometer.vlt-pack.json"
+    },
+    {
+      "id": "autumn-papercut",
+      "kind": "bundle",
+      "name": "Autumn Papercut",
+      "hint": "Layered paper-cut ridges, a cloud-veiled harvest moon, chimney smoke and tumbling maple leaves.",
+      "author": "cotions",
+      "version": "1.0.4",
+      "tags": [
+        "claude-sonnet-5-5",
+        "autumn",
+        "papercut",
+        "harvest",
+        "warm"
+      ],
+      "url": "packs/autumn-papercut.vlt-pack.json"
+    },
+    {
+      "id": "carnaval-baia-de-ouro",
+      "kind": "bundle",
+      "name": "Carnaval: Baía de Ouro",
+      "hint": "Emerald & brass-gold theme, Rio bay nightscape with sweeping spotlights, and spinning frevo parasols.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "gemini-4-neon",
+        "carnaval",
+        "brazil",
+        "nightscape",
+        "tropical",
+        "festive"
+      ],
+      "url": "packs/carnaval-baia-de-ouro.vlt-pack.json"
+    },
+    {
+      "id": "danpung-forest",
+      "kind": "bundle",
+      "name": "Danpung Forest",
+      "hint": "A mountainside of autumn maples beneath a quiet dusk sky.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "gpt-6.1-terra",
+        "autumn",
+        "mountains",
+        "maple",
+        "korea"
+      ],
+      "url": "packs/danpung-forest.vlt-pack.json"
+    },
+    {
+      "id": "kaamos-tykky",
+      "kind": "bundle",
+      "name": "Kaamos · Tykky",
+      "hint": "Polar-night Lapland as a woodcut print: snow-crowned spruces, a sun that won't rise, a crystal grown from your name.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "claude-opus-5-5",
+        "kaamos",
+        "lapland",
+        "woodcut",
+        "snow",
+        "polar-night"
+      ],
+      "url": "packs/kaamos-tykky.vlt-pack.json"
+    },
+    {
+      "id": "masika-ember-rains",
+      "kind": "bundle",
+      "name": "Masika Ember Rains",
+      "hint": "Kenya's long rains at dusk: an ember-lit shelf cloud, rain curtains over red murram, giraffes and a thorny acacia.",
+      "author": "cotions",
+      "version": "1.1.1",
+      "tags": [
+        "claude-opus-5-5",
+        "kenya",
+        "long-rains",
+        "savanna",
+        "storm",
+        "lightning",
+        "dusk"
+      ],
+      "url": "packs/masika-ember-rains.vlt-pack.json"
+    },
+    {
+      "id": "midsommar-linen",
+      "kind": "bundle",
+      "name": "Midsommar Linen",
+      "hint": "Ivory daisies, red flax-thread ribbons, and a midsummer meadow embroidered on midnight teal.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "gpt-6-astra",
+        "embroidery",
+        "folk-art",
+        "midsummer",
+        "botanical",
+        "woven"
+      ],
+      "url": "packs/midsommar-linen.vlt-pack.json"
+    },
+    {
+      "id": "monsoon-baori",
+      "kind": "bundle",
+      "name": "Baori After Rain",
+      "hint": "Monsoon rain pours down chevron copper stairways into a bottle-green stepwell.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "gpt-6.2-astra",
+        "stepwell",
+        "architecture",
+        "rain",
+        "copper"
+      ],
+      "url": "packs/monsoon-baori.vlt-pack.json"
+    },
+    {
+      "id": "muertos-patzcuaro-linocut",
+      "kind": "bundle",
+      "name": "Noche en Pátzcuaro",
+      "hint": "A linocut vigil: marigold moon, butterfly-net canoes, returning monarchs and a band of dancing calaveras.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "claude-fable-5-2",
+        "dia-de-muertos",
+        "mexico",
+        "linocut",
+        "calavera",
+        "monarch"
+      ],
+      "url": "packs/muertos-patzcuaro-linocut.vlt-pack.json"
+    },
+    {
+      "id": "natsu-kingyo-hanabi",
+      "kind": "bundle",
+      "name": "Natsu Kingyo & Hanabi",
+      "hint": "Midnight matsuri canal with swaying chochin lanterns, gliding ryukin goldfish, and warimono hanabi reflections.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "gemini-4-hydrogen",
+        "natsu-matsuri",
+        "hanabi",
+        "kingyo",
+        "lanterns"
+      ],
+      "url": "packs/natsu-kingyo-hanabi.vlt-pack.json"
+    },
+    {
+      "id": "nowruz-equinox-astrolabe",
+      "kind": "bundle",
+      "name": "Equinox Astrolabe",
+      "hint": "A lapis dawn, a turning copper astrolabe, almond blossom, and a Haft-sin table for the spring equinox.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "gpt-6-luna",
+        "nowruz",
+        "lapis",
+        "celestial",
+        "copper",
+        "spring"
+      ],
+      "url": "packs/nowruz-equinox-astrolabe.vlt-pack.json"
+    },
+    {
+      "id": "songkran-blue-hour",
+      "kind": "bundle",
+      "name": "Songkran Blue Hour",
+      "hint": "Blue-hour temple and marigold sun, with thrown water bursting into sunlit showers for Songkran.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "glm-5.4",
+        "songkran",
+        "thailand",
+        "water-festival",
+        "aqua",
+        "marigold"
+      ],
+      "url": "packs/songkran-blue-hour.vlt-pack.json"
+    },
+    {
+      "id": "spring-thaw-lines",
+      "kind": "bundle",
+      "name": "Thaw Lines",
+      "hint": "Spring thaw topographic map drifting behind the app, with wind-combed grass along profile banners.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "spring",
+        "topographic",
+        "generative",
+        "wind",
+        "claude-haiku-5-5"
+      ],
+      "url": "packs/spring-thaw-lines.vlt-pack.json"
+    },
+    {
+      "id": "summer-deep-end",
+      "kind": "bundle",
+      "name": "Deep End",
+      "hint": "Submerged lane tiles and wavering light from a long summer swim.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "gpt-6.2-sol",
+        "summer",
+        "pool",
+        "caustics",
+        "teal"
+      ],
+      "url": "packs/summer-deep-end.vlt-pack.json"
+    },
+    {
+      "id": "winter-brush",
+      "kind": "bundle",
+      "name": "Winter Brush",
+      "hint": "A persimmon sun, ink-cut firs and a fox listening beneath the blowing snow.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "gpt-6.3-astra",
+        "winter",
+        "woodcut",
+        "fox",
+        "snow"
+      ],
+      "url": "packs/winter-brush.vlt-pack.json"
+    },
+    {
+      "id": "zhongqiu-lacquer-tide",
+      "kind": "bundle",
+      "name": "Lacquer Tide",
+      "hint": "A porcelain harvest moon over engraved jade water, with trembling gold osmanthus.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "gpt-6.1-sol",
+        "mid-autumn",
+        "lacquer",
+        "moonlight",
+        "osmanthus"
+      ],
+      "url": "packs/zhongqiu-lacquer-tide.vlt-pack.json"
+    },
+    {
+      "id": "adventsmarkt-lichterglanz",
+      "kind": "bundle",
+      "name": "Adventsmarkt: Lichterglanz",
+      "hint": "Mulled-wine & brass theme, timbered Advent market square, and a turning candle pyramid with Moravian stars.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "gemini-4-hydrogen",
+        "adventsmarkt",
+        "christmas-market",
+        "pyramide",
+        "festive",
+        "cozy"
+      ],
+      "url": "packs/adventsmarkt-lichterglanz.vlt-pack.json"
+    },
+    {
+      "id": "chunjie-clatter",
+      "kind": "bundle",
+      "name": "Clatter & Chomp",
+      "hint": "Firecrackers snap against a mulberry sky as a jade-eyed lion dances to the beat.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "gpt-6.3-astra",
+        "spring-festival",
+        "lion-dance",
+        "firecrackers",
+        "vermilion"
+      ],
+      "url": "packs/chunjie-clatter.vlt-pack.json"
+    },
+    {
+      "id": "diwali-deepam-courtyard",
+      "kind": "bundle",
+      "name": "Deepam Courtyard",
+      "hint": "Sindoor-and-gold theme, stippled rangoli courtyard with flickering diyas, and a swaying brass temple-lamp toran.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "gemini-4-neon",
+        "diwali",
+        "rangoli",
+        "gold",
+        "warm",
+        "festive"
+      ],
+      "url": "packs/diwali-deepam-courtyard.vlt-pack.json"
+    },
+    {
+      "id": "ferragosto-vele-di-rame",
+      "kind": "bundle",
+      "name": "Vele di Rame",
+      "hint": "Copper-striped sails catch the last light off an Italian headland.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "gpt-6.2-sol",
+        "ferragosto",
+        "coastal",
+        "regatta",
+        "copper"
+      ],
+      "url": "packs/ferragosto-vele-di-rame.vlt-pack.json"
+    },
+    {
+      "id": "hogmanay-first-foot",
+      "kind": "bundle",
+      "name": "The First Foot",
+      "hint": "Snow settles in a Scottish close; a lit green door welcomes coal, whisky, and the turning year.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "gpt-6.1-sol",
+        "hogmanay",
+        "winter",
+        "architecture",
+        "first-footing"
+      ],
+      "url": "packs/hogmanay-first-foot.vlt-pack.json"
+    },
+    {
+      "id": "inti-qorikancha-khipu",
+      "kind": "bundle",
+      "name": "Inti: Qorikancha & Khipu",
+      "hint": "Burnished qori-gold theme, Qorikancha's polygonal stone courtyard at solstice dawn, and swaying knotted khipu cords.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "gemini-4-carbon",
+        "inti-raymi",
+        "peru",
+        "khipu",
+        "solstice",
+        "gold"
+      ],
+      "url": "packs/inti-qorikancha-khipu.vlt-pack.json"
+    },
+    {
+      "id": "makahiki-harvest-table",
+      "kind": "bundle",
+      "name": "Makahiki · The Harvest Table",
+      "hint": "Kalo leaves breathe above a koa bowl, golden gourds, and a richly patterned harvest cloth.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "gpt-6-astra",
+        "makahiki",
+        "still-life",
+        "kalo",
+        "woven",
+        "warm"
+      ],
+      "url": "packs/makahiki-harvest-table.vlt-pack.json"
+    },
+    {
+      "id": "maslenitsa-copper-supper",
+      "kind": "bundle",
+      "name": "The Copper Supper",
+      "hint": "A winter fair supper in lamplight: copper samovar, buttered blini, and a flicker of festival bunting.",
+      "author": "cotions",
+      "version": "1.0.3",
+      "tags": [
+        "gpt-6-luna",
+        "maslenitsa",
+        "folk-festival",
+        "copper",
+        "winter-night"
+      ],
+      "url": "packs/maslenitsa-copper-supper.vlt-pack.json"
+    },
+    {
+      "id": "meskel-demera-daisies",
+      "kind": "bundle",
+      "name": "Demera & Daisies",
+      "hint": "Ethiopian highlands after rain, with mist, yellow Meskel daisies, and a small festival fire.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "meskel",
+        "ethiopia",
+        "highlands",
+        "daisies",
+        "glm-5.3-flash"
+      ],
+      "url": "packs/meskel-demera-daisies.vlt-pack.json"
+    },
+    {
+      "id": "nottlaus-midnight-sun-basalt",
+      "kind": "bundle",
+      "name": "Nóttlaus: Reynisfjara Midnight Sun",
+      "hint": "Iceland's nightless summer: the midnight sun skims a glittering sea past basalt columns, sea stacks and lupines.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "iceland",
+        "basalt",
+        "midnight-sun",
+        "lupine",
+        "cotton-grass",
+        "claude-haiku-5-5"
+      ],
+      "url": "packs/nottlaus-midnight-sun-basalt.vlt-pack.json"
+    },
+    {
+      "id": "patagonia-lenga-shore",
+      "kind": "bundle",
+      "name": "Lenga Shore",
+      "hint": "A quiet Patagonian lake beneath autumn lenga leaves, with a guanaco on the shore.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "gpt-6.1-terra",
+        "patagonia",
+        "autumn",
+        "lake",
+        "guanaco"
+      ],
+      "url": "packs/patagonia-lenga-shore.vlt-pack.json"
+    },
+    {
+      "id": "ramadan-riad-lanterns",
+      "kind": "bundle",
+      "name": "Riad After Iftar",
+      "hint": "Pierced brass lanterns spin star-shaped light over zellige and horseshoe arches as the Moroccan medina wakes.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "claude-opus-5-5",
+        "ramadan",
+        "morocco",
+        "lanterns",
+        "zellige"
+      ],
+      "url": "packs/ramadan-riad-lanterns.vlt-pack.json"
+    },
+    {
+      "id": "ruongbac-sonmai",
+      "kind": "bundle",
+      "name": "Sơn Mài Harvest",
+      "hint": "Gold-leaf lacquer terraces, drifting valley mist and a swaying rice sheaf.",
+      "author": "cotions",
+      "version": "1.0.2",
+      "tags": [
+        "glm-5.4",
+        "vietnam",
+        "harvest",
+        "lacquer",
+        "gold",
+        "terraces"
+      ],
+      "url": "packs/ruongbac-sonmai.vlt-pack.json"
+    },
+    {
+      "id": "samhain-leaded-night",
+      "kind": "bundle",
+      "name": "Samhain: Leaded Night",
+      "hint": "Stained-glass Samhain: chained swans over an open fairy mound, a turnip lantern, and your name cut in ogham.",
+      "author": "cotions",
+      "version": "1.0.3",
+      "tags": [
+        "claude-fable-5-2",
+        "samhain",
+        "ireland",
+        "stained-glass",
+        "ogham",
+        "folklore"
+      ],
+      "url": "packs/samhain-leaded-night.vlt-pack.json"
+    },
+    {
+      "id": "sucrerie-tirette",
+      "kind": "bundle",
+      "name": "La Tirette",
+      "hint": "A sugarhouse boiler in sectional view, with a ribbon of maple syrup filling a lithographed tin.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "gpt-6.2-astra",
+        "quebec",
+        "maple",
+        "industrial",
+        "copper"
+      ],
+      "url": "packs/sucrerie-tirette.vlt-pack.json"
+    },
+    {
+      "id": "tulip-polder-aerial",
+      "kind": "bundle",
+      "name": "Tulip Polder, April",
+      "hint": "Aerial view of striped Dutch bulb fields with cloud shadows, a canal and a windmill, plus a gust-swept tulip border.",
+      "author": "cotions",
+      "version": "1.0.1",
+      "tags": [
+        "claude-sonnet-5-5",
+        "tulips",
+        "netherlands",
+        "spring",
+        "aerial"
+      ],
+      "url": "packs/tulip-polder-aerial.vlt-pack.json"
+    },
+    {
+      "id": "celestial",
+      "kind": "profile-effect",
+      "name": "Celestial",
+      "hint": "Silk swags swaying in a breeze, swinging moons and a star charm, twinkles, falling glitter and a glint along the silk",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "classic",
+        "vidvlt",
+        "theme-aware"
+      ],
+      "url": "packs/celestial.vlt-pack.json"
+    },
+    {
+      "id": "aurora",
+      "kind": "profile-effect",
+      "name": "Aurora",
+      "hint": "Folding aurora curtains with vertical rays over a starry sky and a pine-ridge horizon, in your theme colours",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "classic",
+        "vidvlt",
+        "theme-aware"
+      ],
+      "url": "packs/aurora.vlt-pack.json"
+    },
+    {
+      "id": "stardust",
+      "kind": "profile-effect",
+      "name": "Stardust",
+      "hint": "Drifting layers of twinkling stars, constellations and sparkles, with the occasional comet (Canvas)",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "classic",
+        "vidvlt",
+        "theme-aware"
+      ],
+      "url": "packs/stardust.vlt-pack.json"
+    },
+    {
+      "id": "cyber-rain",
+      "kind": "background",
+      "name": "Glyph Rain",
+      "hint": "Falling neon katakana in three depth layers: bright heads, fading trails, shimmer and the odd glitch.",
+      "author": "cotions",
+      "version": "1.2.0",
+      "tags": [
+        "classic",
+        "vidvlt",
+        "theme-aware"
+      ],
+      "url": "packs/cyber-rain.vlt-pack.json"
+    },
+    {
+      "id": "grid-pulse",
+      "kind": "background",
+      "name": "Synth Grid",
+      "hint": "Theme grid where light pulses race along the lines, crossings flare and a soft scan sweeps by.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "classic",
+        "vidvlt",
+        "theme-aware"
+      ],
+      "url": "packs/grid-pulse.vlt-pack.json"
+    },
+    {
+      "id": "ambient-orbs",
+      "kind": "background",
+      "name": "Ambient Orbs",
+      "hint": "Soft light orbs at three depths with drifting bokeh; glow and accent colours slowly blend. Theme-aware.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "classic",
+        "vidvlt",
+        "theme-aware"
+      ],
+      "url": "packs/ambient-orbs.vlt-pack.json"
+    },
+    {
+      "id": "starfield",
+      "kind": "background",
+      "name": "Deep Starfield",
+      "hint": "Parallax starfield with twinkles, warm and cool stars, a soft theme nebula and the odd shooting star.",
+      "author": "cotions",
+      "version": "1.1.0",
+      "tags": [
+        "classic",
+        "vidvlt",
+        "theme-aware"
+      ],
+      "url": "packs/starfield.vlt-pack.json"
     }
   ]
 }

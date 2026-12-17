@@ -1,0 +1,45 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "midsommar-linen",
+  "kind": "bundle",
+  "name": "Midsommar Linen",
+  "hint": "Ivory daisies, red flax-thread ribbons, and a midsummer meadow embroidered on midnight teal.",
+  "author": "cotions",
+  "version": "1.0.2",
+  "tags": [
+    "gpt-6-astra",
+    "embroidery",
+    "folk-art",
+    "midsummer",
+    "botanical",
+    "woven"
+  ],
+  "payload": {
+    "theme": {
+      "id": "midsommar-linen-theme",
+      "name": "Flax & Vermilion",
+      "base": "#e99b76",
+      "fill": "#e99b76",
+      "buttonText": "#182c2b",
+      "glow": "#ead9a0",
+      "glowText": "#182c2b",
+      "highlight": "#f5e8bd"
+    },
+    "background": {
+      "id": "midsommar-linen-meadow",
+      "name": "Midnight Tablecloth",
+      "hint": "A woven teal field of stitched daisies sways in the midsummer breeze.",
+      "html": "<canvas aria-hidden=\"true\"></canvas>",
+      "css": "#root{background-color:#102526;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#e3d7ab06 3px 4px),repeating-linear-gradient(90deg,transparent 0 3px,#00000020 3px 4px)}canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}@media(prefers-reduced-motion:reduce){canvas{animation:none!important}}",
+      "js": "const profile=false,c=ctx.root.querySelector('canvas'),g=c.getContext('2d'),w=ctx.w,h=ctx.h,d=1,rand=ctx.rng(ctx.seed+'-linen');c.width=Math.max(1,w*d);c.height=Math.max(1,h*d);g.setTransform(d,0,0,d,0,0);const colors=['#eee1b5','#dc694d','#85a99a'];function flower(k){const s=document.createElement('canvas');s.width=160*d;s.height=220*d;const p=s.getContext('2d');p.scale(d,d);p.lineCap='round';p.strokeStyle='#688b76';p.lineWidth=3;p.setLineDash([3,3]);p.beginPath();p.moveTo(80,215);p.bezierCurveTo(60,160,98,122,80,63);p.stroke();p.setLineDash([]);for(let j=0;j<4;j++){const y=107+j*25,side=j%2?1:-1;p.save();p.translate(80,y);p.rotate(side*.65);p.fillStyle=j%2?'#547b68':'#8c9b73';p.beginPath();p.ellipse(side*12,-10,7,21,side*.5,0,7);p.fill();p.strokeStyle='#172b2b';p.lineWidth=1;p.beginPath();p.moveTo(0,5);p.lineTo(side*20,-23);p.stroke();p.restore();}p.save();p.translate(80,57);const n=k===1?8:12;for(let j=0;j<n;j++){p.save();p.rotate(j*Math.PI*2/n);p.fillStyle=colors[k];p.beginPath();p.ellipse(0,-24,k===1?10:5,19,0,0,7);p.fill();p.strokeStyle=k===1?'#ad493a':'#a59973';p.lineWidth=.7;p.beginPath();p.moveTo(0,-12);p.lineTo(0,-36);p.stroke();p.restore();}p.fillStyle='#d7a747';p.beginPath();p.arc(0,0,10,0,7);p.fill();p.fillStyle='#655335';for(let j=0;j<7;j++){const a=j*2.4,r=Math.sqrt(j)*2.6;p.fillRect(Math.cos(a)*r-1,Math.sin(a)*r-1,2,2);}p.restore();return s;}const sprites=[0,1,2].map(flower),items=[],a=ctx.avoid;const start=profile?(a?Math.min(w,a.x2+12):w*.45):0;const space=w-start;if(profile){for(let i=0;i<7;i++)items.push({x:space<150?w*(.08+.84*i/6):start+space*(.1+.8*i/6),y:h+(space<150?10:28)+(i%2)*8,s:(space<150?.43:Math.min(.88,space/380))*(.82+rand()*.25),p:rand()*6.28,k:i%3});}else{const cols=Math.max(2,Math.min(12,Math.ceil(w/160))),rows=Math.max(2,Math.min(8,Math.ceil(h/210)));for(let j=0;j<rows;j++)for(let i=0;i<cols;i++)items.push({x:(i+.5+(j%2)*.25)*w/cols,y:(j+1)*h/rows+35,s:Math.min(.9,w/cols/165)*( .8+rand()*.2),p:rand()*6.28,k:(i+j*2)%3});}let raf=0,last=-100;function draw(t){if(t-last<66){raf=requestAnimationFrame(draw);return;}last=t;const time=ctx.reducedMotion?0:t*.001;g.clearRect(0,0,w,h);g.save();if(profile&&a){g.beginPath();g.rect(0,0,w,h);g.rect(Math.max(0,a.x1-8),Math.max(0,a.y1-8),Math.min(w,a.x2+8)-Math.max(0,a.x1-8),Math.min(h,a.y2+8)-Math.max(0,a.y1-8));g.clip('evenodd');}g.globalAlpha=profile?.95:.27;for(const v of items){g.save();g.translate(v.x,v.y);g.rotate(Math.sin(time*.7+v.p)*.045);g.drawImage(sprites[v.k],-80*v.s,-220*v.s,160*v.s,220*v.s);g.restore();}g.globalAlpha=profile?.75:.28;g.strokeStyle='#d57253';g.lineWidth=profile?5:3;g.setLineDash([9,3]);for(let band=0;band<2;band++){g.beginPath();for(let x=profile&&space>=150?start:0;x<=w+8;x+=8){const y=h-15-band*10+Math.sin(x*.025+time*.55+band)*5;if(x===(profile&&space>=150?start:0))g.moveTo(x,y);else g.lineTo(x,y);}g.stroke();}g.setLineDash([]);g.restore();if(!ctx.reducedMotion)raf=requestAnimationFrame(draw);}draw(0);ctx.onCleanup(()=>{cancelAnimationFrame(raf);sprites.forEach(s=>{s.width=0;s.height=0;});});"
+    },
+    "profileEffect": {
+      "id": "midsommar-linen-garland",
+      "name": "Seven Flowers",
+      "hint": "Seven embroidered wildflowers and loose red ribbons sway beside the creator.",
+      "html": "<canvas aria-hidden=\"true\"></canvas>",
+      "css": "canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}@media(prefers-reduced-motion:reduce){canvas{animation:none!important}}",
+      "js": "const profile=true,c=ctx.root.querySelector('canvas'),g=c.getContext('2d'),w=ctx.w,h=ctx.h,d=Math.min(window.devicePixelRatio||1,2),rand=ctx.rng(ctx.seed+'-linen');c.width=Math.max(1,w*d);c.height=Math.max(1,h*d);g.setTransform(d,0,0,d,0,0);const colors=['#eee1b5','#dc694d','#85a99a'];function flower(k){const s=document.createElement('canvas');s.width=160*d;s.height=220*d;const p=s.getContext('2d');p.scale(d,d);p.lineCap='round';p.strokeStyle='#688b76';p.lineWidth=3;p.setLineDash([3,3]);p.beginPath();p.moveTo(80,215);p.bezierCurveTo(60,160,98,122,80,63);p.stroke();p.setLineDash([]);for(let j=0;j<4;j++){const y=107+j*25,side=j%2?1:-1;p.save();p.translate(80,y);p.rotate(side*.65);p.fillStyle=j%2?'#547b68':'#8c9b73';p.beginPath();p.ellipse(side*12,-10,7,21,side*.5,0,7);p.fill();p.strokeStyle='#172b2b';p.lineWidth=1;p.beginPath();p.moveTo(0,5);p.lineTo(side*20,-23);p.stroke();p.restore();}p.save();p.translate(80,57);const n=k===1?8:12;for(let j=0;j<n;j++){p.save();p.rotate(j*Math.PI*2/n);p.fillStyle=colors[k];p.beginPath();p.ellipse(0,-24,k===1?10:5,19,0,0,7);p.fill();p.strokeStyle=k===1?'#ad493a':'#a59973';p.lineWidth=.7;p.beginPath();p.moveTo(0,-12);p.lineTo(0,-36);p.stroke();p.restore();}p.fillStyle='#d7a747';p.beginPath();p.arc(0,0,10,0,7);p.fill();p.fillStyle='#655335';for(let j=0;j<7;j++){const a=j*2.4,r=Math.sqrt(j)*2.6;p.fillRect(Math.cos(a)*r-1,Math.sin(a)*r-1,2,2);}p.restore();return s;}const sprites=[0,1,2].map(flower),items=[],a=ctx.avoid;const start=profile?(a?Math.min(w,a.x2+12):w*.45):0;const space=w-start;if(profile){if(space<150){for(let i=0;i<7;i++)items.push({x:w*(.08+.84*i/6),y:h+10+(i%2)*8,s:.43*(.82+rand()*.25),p:rand()*6.28,k:i%3,al:.95});}else{const n=Math.max(7,Math.round(w/64)),base=Math.min(.88,space/380);for(let i=0;i<n;i++){const x=w*(.03+.94*i/(n-1)),f=a?Math.max(0,Math.min(1,(x-a.x2*.5)/(a.x2*.7))):1,e=f*f*(3-2*f);items.push({x,y:h+28+(i%2)*8+(1-e)*6,s:base*(.6+.4*e)*(.82+rand()*.25),p:rand()*6.28,k:i%3,al:.6+.35*e});}}}else{const cols=Math.max(2,Math.min(12,Math.ceil(w/160))),rows=Math.max(2,Math.min(8,Math.ceil(h/210)));for(let j=0;j<rows;j++)for(let i=0;i<cols;i++)items.push({x:(i+.5+(j%2)*.25)*w/cols,y:(j+1)*h/rows+35,s:Math.min(.9,w/cols/165)*( .8+rand()*.2),p:rand()*6.28,k:(i+j*2)%3});}let raf=0,last=-100;function draw(t){if(t-last<40){raf=requestAnimationFrame(draw);return;}last=t;const time=ctx.reducedMotion?0:t*.001;g.clearRect(0,0,w,h);g.save();for(const v of items){g.globalAlpha=profile?v.al:.27;g.save();g.translate(v.x,v.y);g.rotate(Math.sin(time*.7+v.p)*.045);g.drawImage(sprites[v.k],-80*v.s,-220*v.s,160*v.s,220*v.s);g.restore();}g.globalAlpha=profile?.75:.28;g.strokeStyle='#d57253';g.lineWidth=profile?5:3;g.setLineDash([9,3]);for(let band=0;band<2;band++){g.beginPath();for(let x=-8;x<=w+8;x+=8){const y=h-15-band*10+Math.sin(x*.025+time*.55+band)*5;if(x===-8)g.moveTo(x,y);else g.lineTo(x,y);}g.stroke();}g.setLineDash([]);g.restore();if(!ctx.reducedMotion)raf=requestAnimationFrame(draw);}draw(0);ctx.onCleanup(()=>{cancelAnimationFrame(raf);sprites.forEach(s=>{s.width=0;s.height=0;});});"
+    }
+  }
+}

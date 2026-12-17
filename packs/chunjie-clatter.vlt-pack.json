@@ -1,0 +1,42 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "chunjie-clatter",
+  "kind": "bundle",
+  "name": "Clatter & Chomp",
+  "hint": "Firecrackers snap against a mulberry sky as a jade-eyed lion dances to the beat.",
+  "author": "cotions",
+  "version": "1.0.1",
+  "tags": [
+    "gpt-6.3-astra",
+    "spring-festival",
+    "lion-dance",
+    "firecrackers",
+    "vermilion"
+  ],
+  "payload": {
+    "theme": {
+      "id": "chunjie-clatter-red",
+      "name": "Candied Haw",
+      "base": "#ff7154",
+      "glow": "#ffcd62",
+      "buttonText": "#260c19",
+      "glowText": "#260c19"
+    },
+    "background": {
+      "id": "chunjie-clatter-bg",
+      "name": "Midnight Salvo",
+      "hint": "Midnight Salvo.",
+      "html": "",
+      "css": "svg{display:block} .still *{animation:none!important}@media(prefers-reduced-motion:reduce){*{animation:none!important}}.rope{animation:sway 4s ease-in-out infinite alternate;transform-origin:50% 0;transform-box:fill-box}@keyframes sway{to{transform:rotate(3deg)}}.flash{animation:snap .57s infinite alternate}@keyframes snap{to{transform:scale(.46) rotate(14deg);opacity:.35}}",
+      "js": "let r=ctx.rng('snap'),s='',w=ctx.w,h=ctx.h\nfor(let row=0;row<Math.ceil(h/290);row++)for(let x=0;x<w+180;x+=190){\nlet y=(row+r())*h/Math.ceil(h/290)\ns+='<g transform=\"translate('+x+' '+y+')\">'\nfor(let i=0;i<60;i++)s+='<path transform=\"rotate('+i*6+')\" stroke=\"'+['#bb5339','#efaf55','#43988e'][i%3]+'\" stroke-width=\"'+(1+i%3)+'\" stroke-dasharray=\"2 5 12 4 1 6 24 8\" d=\"M0 '+(15+r()*60)+'v'+(45+r()*100)+'\"/>'\ns+='</g>'\n}\nfor(let i=0;i*480<w;i++){\nlet x=i*480+56,y=h*(.27+.6*r())\ns+='<g transform=\"translate('+x+' '+y+')\"><g class=\"rope\" style=\"animation-delay:-'+i*1.7+'s\"><path stroke=\"#d88a47\" stroke-width=\"4\" d=\"M0 0V-'+Math.ceil(h)+'\"/>'\nfor(let j=0;j<y/23+1;j++)s+='<use href=\"#pop\" transform=\"translate(0 -'+j*23+') rotate('+(j%2?1:-1)*(36+30*r())+')\"/>'\ns+='<g class=\"flash\">'+Array.from({length:21},(_,k)=>'<path transform=\"rotate('+17*k+')\" stroke=\"#ffcd60\" stroke-width=\"3\" d=\"M0 15v'+(5+r()*43)+'\"/>').join('')+'</g></g></g>'\n}\nctx.root.innerHTML='<svg width=\"100%\" height=\"100%\" style=\"background:#210d19\"><defs><g id=\"pop\"><path stroke=\"#ffc768\" d=\"M0 0v15\"/><rect x=\"-10\" y=\"10\" width=\"20\" height=\"53\" rx=\"4\" fill=\"#df281d\" stroke=\"#6b1623\"/><path stroke=\"#ff8541\" stroke-width=\"4\" d=\"M-5 13v46\"/><path stroke=\"#ffd56c\" stroke-width=\"4\" d=\"M-10 16h20M-10 56h20\"/><path fill=\"#ffd56c\" d=\"M0 26l6 10-6 10-6-10Z\"/></g></defs><g opacity=\".43\">'+s+'</g></svg>';if(ctx.reducedMotion)ctx.root.className='still';ctx.onCleanup(()=>ctx.root.replaceChildren())"
+    },
+    "profileEffect": {
+      "id": "chunjie-clatter-lion",
+      "name": "Jade-Eyed Lion",
+      "hint": "Jade-Eyed Lion.",
+      "html": "",
+      "css": "svg{display:block} .spark{opacity:.75;transform-box:fill-box;transform-origin:center;animation:pop 2.4s infinite ease-out}@keyframes pop{0%,35%{opacity:0;transform:scale(.2)}48%{opacity:1;transform:scale(1.15) rotate(20deg)}100%{opacity:0;transform:scale(.5) rotate(45deg)}} .still *{animation:none!important}@media(prefers-reduced-motion:reduce){*{animation:none!important}}.dance{animation:bop 1s infinite alternate ease-in-out}@keyframes bop{from{transform:rotate(-9deg) translateY(-5px)}to{transform:rotate(8deg) translateY(4px)}}.jaw{animation:bite .5s infinite alternate}@keyframes bite{to{transform:translateY(9px)}}.eye{animation:blink 3s infinite}@keyframes blink{0%,85%,95%,100%{transform:scaleY(1)}90%{transform:scaleY(.06)}}",
+      "js": "let w=ctx.w,h=ctx.h,ax=ctx.avoid?.x2||0,compact=w<510,k=Math.min(h/194,Math.max((w-ax-12)/175,w/530)),s=''\nfor(let a of [-1,1])s+='<g transform=\"scale('+a+' 1)\"><path fill=\"#e63121\" d=\"M26-33Q75-89 73-36Q70-10 41-9Z\"/><path fill=\"#12a797\" d=\"M43-30Q72-60 62-31Z\"/><circle cx=\"34\" r=\"33\"/><circle cx=\"34\" r=\"27\" fill=\"#f63519\"/><g class=\"eye\"><circle cx=\"34\" r=\"22\" fill=\"#161023\"/><circle cx=\"34\" r=\"16\" fill=\"#17b5a0\"/><circle cx=\"31\" r=\"12\" fill=\"#161023\"/><circle cx=\"26\" cy=\"-6\" r=\"6\" stroke=\"none\"/></g><path d=\"M3-16Q12-55 51-37T76-9Q60-28 44-24T3-16Z\"/><path fill=\"#ffaf28\" d=\"M0 27Q25 7 41 22T66 17Q65 50 0 40Z\"/></g>'\n// The lion's scalloped body runs edge to edge; on wide banners it trails lower towards the left so it\n// passes below the name plate text instead of straight behind it.\nlet train='',y=compact?h-32:h*.64,sparks='',rand=ctx.rng('chunjie-sparks'),pts=[]\nfor(let x=w-50;x>-44;x-=32){let ty=y+10*Math.sin(x/42)+(compact?0:Math.min(30,Math.max(0,ax+40-x)*.16));pts.push([x+21,ty]);train+='<g transform=\"translate('+x+' '+ty+')\"><path fill=\"#c42326\" stroke=\"#ffbe46\" stroke-width=\"4\" d=\"M0 120V0Q20-22 42 0V120\"/><path fill=\"#119583\" stroke=\"#ffe59d\" stroke-width=\"4\" d=\"M0 9Q20 48 42 9Q21 70 0 9\"/></g>'}\n// Golden sparks pop along the whole body (transform/opacity only).\nlet n=compact?9:16,sp=ctx.starPath?ctx.starPath(7):'M0-7Q1-1 7 0Q1 1 0 7Q-1 1-7 0Q-1-1 0-7Z'\nfor(let i=0;i<n;i++){let p=pts[Math.floor((i+rand()*.8)/n*pts.length)%pts.length],sx=p[0]+(rand()-.5)*30,sy=p[1]-14-rand()*(compact?26:34),sc=.6+rand()*.7\nsparks+='<g transform=\"translate('+sx.toFixed(1)+' '+sy.toFixed(1)+') scale('+sc.toFixed(2)+')\"><path class=\"spark\" style=\"animation-delay:-'+(rand()*2.4).toFixed(2)+'s;animation-duration:'+(1.8+rand()*1.4).toFixed(2)+'s\" fill=\"'+(i%3?'#ffd46a':'#fff3c3')+'\" d=\"'+sp+'\"/></g>'}\nctx.root.innerHTML='<svg width=\"100%\" height=\"100%\">'+train+sparks+'<g transform=\"translate('+(w-91*k)+' '+(compact?h-60:h*.51)+') scale('+k+')\" fill=\"#fff3c3\" stroke=\"#431023\" stroke-width=\"3\"><g class=\"dance\"><g class=\"jaw\">'+Array.from({length:15},(_,i)=>'<path stroke=\"#ffbe46\" d=\"M'+(i*5-35)+' 45l-4 '+(18+12*Math.sin(i*.22))+'\"/>').join('')+'<rect x=\"-45\" y=\"27\" width=\"90\" height=\"33\" rx=\"17\" fill=\"#e73224\"/><rect x=\"-37\" y=\"30\" width=\"74\" height=\"21\" rx=\"10\" fill=\"#311023\"/><path d=\"M-27 43h54v7h-54Z\"/></g><circle r=\"56\" fill=\"#f23819\"/><path fill=\"#ffb52a\" d=\"M-13-44Q-16-73 10-80Q-2-63 14-44Z\"/>'+s+'<circle cy=\"-39\" r=\"16\" fill=\"#ffb52a\"/><circle cy=\"-39\" r=\"10\" fill=\"#00a599\"/><path d=\"M-6-39l6-7 6 7-6 7Z\"/><path fill=\"#e42923\" d=\"M0 12C-30-6-32 34 0 31C32 34 30-6 0 12Z\"/><path d=\"M-14 18l8 5m20-5-8 5\" stroke-width=\"6\"/></g></g></svg>';if(ctx.reducedMotion)ctx.root.className='still';ctx.onCleanup(()=>ctx.root.replaceChildren())"
+    }
+  }
+}
