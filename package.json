@@ -6,9 +6,11 @@
   "description": "Downloadable Style Bank (vlt-bank/v1 + vlt-pack/v1) for Vlt apps (FeedVlt, VidVlt).",
   "scripts": {
     "test": "node scripts/validate.js",
-    "preview": "node scripts/preview.js"
+    "preview": "node scripts/preview.js",
+    "bench": "node scripts/bench.js"
   },
   "devDependencies": {
+    "playwright-core": "^1.66.0",
     "vlt-ui": "github:Cotions/vlt-ui"
   }
 }
