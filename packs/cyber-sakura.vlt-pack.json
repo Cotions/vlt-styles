@@ -5,8 +5,13 @@
   "name": "Cyber Sakura",
   "hint": "Rose neon theme, soft dusk sky background, and drifting sakura petals.",
   "author": "cotions",
-  "version": "1.0.0",
-  "tags": ["sakura", "rose", "bundle", "calm"],
+  "version": "1.0.2",
+  "tags": [
+    "sakura",
+    "rose",
+    "bundle",
+    "calm"
+  ],
   "payload": {
     "theme": {
       "id": "sakura-rose",
@@ -20,7 +25,7 @@
       "hint": "Gentle plum-rose twilight haze with slow floating blossoms.",
       "html": "<div class=\"dusk\"></div><canvas id=\"c\"></canvas>",
       "css": ".dusk{position:fixed;inset:0;background:radial-gradient(ellipse at 75% 15%,rgba(244,114,182,.14),transparent 55%),radial-gradient(ellipse at 20% 85%,rgba(168,85,247,.12),transparent 50%);}canvas{position:fixed;inset:0;width:100%;height:100%;}",
-      "js": "const c=ctx.root.querySelector('#c'),g=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);c.width=ctx.w*dpr;c.height=ctx.h*dpr;g.setTransform(dpr,0,0,dpr,0,0);const petals=Array.from({length:28},()=>({x:ctx.rng()*ctx.w,y:ctx.rng()*ctx.h,s:3+ctx.rng()*4,vx:-12-ctx.rng()*14,vy:14+ctx.rng()*18,a:ctx.rng()*6.28,va:(ctx.rng()-.5)*1.6}));let raf=0,last=performance.now();function tick(now){const dt=Math.min((now-last)/1000,.05);last=now;g.clearRect(0,0,ctx.w,ctx.h);for(const p of petals){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt;if(p.y>ctx.h+12){p.y=-12;p.x=ctx.rng()*ctx.w;}if(p.x<-12)p.x=ctx.w+12;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle='rgba(253,164,175,0.28)';g.beginPath();g.ellipse(0,0,p.s,p.s*.55,0,0,Math.PI*2);g.fill();g.restore();}if(!ctx.reducedMotion)raf=requestAnimationFrame(tick);}tick(last);ctx.onCleanup(()=>cancelAnimationFrame(raf));"
+      "js": "const R=ctx.rng();const c=ctx.root.querySelector('#c'),g=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);c.width=ctx.w*dpr;c.height=ctx.h*dpr;g.setTransform(dpr,0,0,dpr,0,0);const petals=Array.from({length:28},()=>({x:R()*ctx.w,y:R()*ctx.h,s:3+R()*4,vx:-12-R()*14,vy:14+R()*18,a:R()*6.28,va:(R()-.5)*1.6}));let raf=0,last=performance.now();function tick(now){const dt=Math.min((now-last)/1000,.05);last=now;g.clearRect(0,0,ctx.w,ctx.h);for(const p of petals){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt;if(p.y>ctx.h+12){p.y=-12;p.x=R()*ctx.w;}if(p.x<-12)p.x=ctx.w+12;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle='rgba(253,164,175,0.28)';g.beginPath();g.ellipse(0,0,p.s,p.s*.55,0,0,Math.PI*2);g.fill();g.restore();}if(!ctx.reducedMotion)raf=requestAnimationFrame(tick);}tick(last);ctx.onCleanup(()=>cancelAnimationFrame(raf));"
     },
     "profileEffect": {
       "id": "sakura-petals",
@@ -28,7 +33,7 @@
       "hint": "Drifting rose petals sweeping across the right half of the banner.",
       "html": "<canvas id=\"p\"></canvas>",
       "css": "canvas{position:absolute;inset:0;width:100%;height:100%;}",
-      "js": "const c=ctx.root.querySelector('#p'),g=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);c.width=ctx.w*dpr;c.height=ctx.h*dpr;g.setTransform(dpr,0,0,dpr,0,0);const minX=ctx.avoid?ctx.avoid.x2+8:ctx.w*0.35;const pts=Array.from({length:18},()=>({x:minX+ctx.rng()*Math.max(40,ctx.w-minX),y:ctx.rng()*ctx.h,r:3.5+ctx.rng()*3.5,vx:-16-ctx.rng()*14,vy:12+ctx.rng()*16,a:ctx.rng()*6.28,va:(ctx.rng()-.5)*2.2}));let raf=0,last=performance.now();function draw(now){const dt=Math.min((now-last)/1000,.05);last=now;g.clearRect(0,0,ctx.w,ctx.h);for(const p of pts){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt;if(p.y>ctx.h+10||p.x<minX-16){p.y=-8;p.x=minX+ctx.rng()*Math.max(40,ctx.w-minX);}g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle='rgba(244,114,182,0.5)';g.beginPath();g.ellipse(0,0,p.r,p.r*0.5,0,0,Math.PI*2);g.fill();g.restore();}if(!ctx.reducedMotion)raf=requestAnimationFrame(draw);}draw(last);ctx.onCleanup(()=>cancelAnimationFrame(raf));"
+      "js": "const R=ctx.rng(\"sakura-banner\");const c=ctx.root.querySelector('#p'),g=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);\nlet W=0,H=0,pts=[];\nfunction spawn(p,top){const drift=H*1.1;p.d=.55+R()*.45;p.r=(2.6+R()*3.6)*p.d;p.vx=(-14-R()*14)*p.d;p.vy=(11+R()*15)*p.d;p.a=R()*6.28;p.va=(R()-.5)*2.2;p.ph=R()*6.28;\nif(top){p.x=R()*(W+drift);p.y=-8-R()*20;}else{p.x=R()*(W+drift*.4);p.y=R()*H;}}\nfunction layout(){W=ctx.w;H=ctx.h;c.width=W*dpr;c.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(54,Math.max(26,W*H/3200)));pts=Array.from({length:n},()=>{const p={};spawn(p,false);return p});}\nlayout();\nlet raf=0,last=0,T=0;\nfunction draw(){g.clearRect(0,0,W,H);const a=ctx.avoid;for(const p of pts){const sway=Math.sin(T*1.3+p.ph)*4*p.d;let al=.22+.32*p.d;if(a&&p.x>a.x1&&p.x<a.x2&&p.y>a.y1&&p.y<a.y2)al*=.7;g.save();g.translate(p.x+sway,p.y);g.rotate(p.a);g.fillStyle='rgba(244,114,182,'+al.toFixed(3)+')';g.beginPath();g.ellipse(0,0,p.r,p.r*.5,0,0,Math.PI*2);g.fill();g.restore();}}\nfunction step(dt){T+=dt;for(const p of pts){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt;if(p.y>H+10||p.x<-16)spawn(p,true);}}\nfunction loop(now){raf=requestAnimationFrame(loop);if(last&&now-last<33)return;const dt=last?Math.min((now-last)/1000,.1):0;last=now;step(dt);draw();}\ndraw();if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nif(ctx.onResize)ctx.onResize(()=>{layout();draw();});\nif(ctx.onTheme)ctx.onTheme(()=>{});\nctx.onCleanup(()=>cancelAnimationFrame(raf));\n"
     }
   }
 }

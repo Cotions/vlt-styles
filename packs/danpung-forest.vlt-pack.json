@@ -1,0 +1,44 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "danpung-forest",
+  "kind": "bundle",
+  "name": "Danpung Forest",
+  "hint": "A mountainside of autumn maples beneath a quiet dusk sky.",
+  "author": "cotions",
+  "version": "1.0.2",
+  "tags": [
+    "gpt-6.1-terra",
+    "autumn",
+    "mountains",
+    "maple",
+    "korea"
+  ],
+  "payload": {
+    "theme": {
+      "id": "danpung-forest-theme",
+      "name": "Maple Ember",
+      "base": "#df9959",
+      "fill": "#df9959",
+      "buttonText": "#21140f",
+      "glow": "#e9ac70",
+      "glowText": "#21140f",
+      "highlight": "#f1c28d"
+    },
+    "background": {
+      "id": "danpung-forest-bg",
+      "name": "Maple Mountains",
+      "hint": "A wooded mountainside with leaves falling through the dusk.",
+      "html": "<canvas></canvas>",
+      "css": "canvas{position:absolute;inset:0;width:100%;height:100%}@media(prefers-reduced-motion:reduce){canvas{animation:none!important}}",
+      "js": "const c=ctx.root.querySelector('canvas'),w=ctx.w,h=ctx.h,rand=ctx.rng('danpung-forest');\nconst top=document.createElement('canvas');ctx.root.appendChild(top);\nc.width=w;c.height=h;top.width=w;top.height=h;\nconst g=c.getContext('2d'),f=top.getContext('2d');\nconst trees=[];for(let i=0;i<100;i++){let x=rand()*w,y=h*(.48+rand()*.58),s=9+rand()*31;trees.push({x,y,s,col:['#723c2b','#9b4a2b','#b4642d','#6c392d','#c08338','#4a3730'][Math.floor(rand()*6)]})}trees.sort((a,b)=>a.y-b.y);\nconst leaves=Array.from({length:17},()=>({x:rand()*w,y:rand()*h,s:2+rand()*3,v:6+rand()*9,p:rand()*6}));\ng.fillStyle='#171b1b';g.fillRect(0,0,w,h);let sky=g.createLinearGradient(0,0,0,h);sky.addColorStop(0,'#202c2c');sky.addColorStop(1,'#28201c');g.fillStyle=sky;g.fillRect(0,0,w,h);g.fillStyle='#303837';g.beginPath();g.moveTo(0,h*.61);g.lineTo(w*.14,h*.36);g.lineTo(w*.25,h*.48);g.lineTo(w*.43,h*.22);g.lineTo(w*.59,h*.43);g.lineTo(w*.73,h*.28);g.lineTo(w,h*.56);g.lineTo(w,h);g.lineTo(0,h);g.fill();g.fillStyle='#27302c';g.beginPath();g.moveTo(0,h*.63);g.lineTo(w*.18,h*.48);g.lineTo(w*.3,h*.57);g.lineTo(w*.5,h*.37);g.lineTo(w*.68,h*.59);g.lineTo(w*.84,h*.43);g.lineTo(w,h*.55);g.lineTo(w,h);g.lineTo(0,h);g.fill();\nfor(const a of trees){g.fillStyle='#262521';g.fillRect(a.x-1,a.y-a.s*.5,2,a.s);g.fillStyle=a.col;for(let j=0;j<7;j++){let q=j*2.4;g.beginPath();g.ellipse(a.x+Math.sin(q)*a.s*.38,a.y-a.s*.48+Math.cos(q)*a.s*.25,a.s*.43,a.s*.32,q,0,7);g.fill()}g.fillStyle='rgba(230,165,81,.12)';g.fillRect(a.x-a.s*.25,a.y-a.s*.8,a.s*.35,1)}\ng.fillStyle='rgba(12,16,16,.42)';g.fillRect(0,0,w,h);\nf.fillStyle='rgba(225,155,75,.65)';\nconst dirty=[];\nfunction frame(t){for(const r of dirty)f.clearRect(r[0],r[1],r[2],r[3]);dirty.length=0;for(const a of leaves){let y=(a.y+t*.001*a.v)%(h+20)-10,x=a.x+Math.sin(t*.0008+a.p)*12,m=a.s+2;f.setTransform(1,0,0,1,x,y);f.rotate(t*.0007+a.p);f.beginPath();f.ellipse(0,0,a.s,a.s*.42,0,0,7);f.fill();dirty.push([x-m,y-m,m*2,m*2])}f.setTransform(1,0,0,1,0,0)}\nlet raf=0,last=-1e9;\nfunction loop(t){raf=requestAnimationFrame(loop);if(t-last<40)return;last=t;frame(t)}\nframe(0);if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    },
+    "profileEffect": {
+      "id": "danpung-forest-branch",
+      "name": "Maple Bough",
+      "hint": "A gently swaying branch of autumn maple leaves.",
+      "html": "<canvas></canvas>",
+      "css": "canvas{position:absolute;inset:0;width:100%;height:100%}@media(prefers-reduced-motion:reduce){canvas{animation:none!important}}",
+      "js": "const c=ctx.root.querySelector('canvas'),g=c.getContext('2d'),w=ctx.w,h=ctx.h,d=Math.min(devicePixelRatio||1,2),rand=ctx.rng(ctx.seed+'-maple'),edge=Math.min(w,ctx.avoid?ctx.avoid.x2+12:w*.4),compact=w-edge<150||w<460;c.width=w*d;c.height=h*d;g.scale(d,d);\nconst COLS=['#db793d','#edac55','#a94431','#c65c34'];\n// Branch reaches in from the top-right. Wide: it sweeps down towards the plate and tapers behind it.\n// Compact: it arcs across the top of the banner, above the plate.\nconst P=compact?[[w+10,-5],[w*.82,h*.1],[w*.5,h*.3],[w*.12,h*.2]]:[[w+10,-5],[w*.85,h*.1],[w*.75,h*.37],[Math.max(w*.22,edge-130),h*.5]];\nconst bz=(u,i)=>{const v=1-u;return v*v*v*P[0][i]+3*v*v*u*P[1][i]+3*v*u*u*P[2][i]+u*u*u*P[3][i]};\n// Static branch + twigs, drawn once.\nconst st=document.createElement('canvas');st.width=c.width;st.height=c.height;const sg=st.getContext('2d');sg.scale(d,d);sg.strokeStyle='rgb(133,84,58)';sg.lineCap='round';\nconst N=24;for(let i=0;i<N;i++){const u0=i/N,u1=(i+1)/N;sg.lineWidth=3.6-2.4*u0;sg.beginPath();sg.moveTo(bz(u0,0),bz(u0,1));sg.lineTo(bz(u1,0),bz(u1,1));sg.stroke()}\nconst twigs=[];sg.lineWidth=1;for(let i=1;i<=8;i++){const u=i/9.2,x=bz(u,0),y=bz(u,1),up=i%2?-1:1,ex=x+10+rand()*8,ey=y+up*(16+rand()*10);sg.beginPath();sg.moveTo(x,y);sg.quadraticCurveTo(x+4,y+up*10,ex,ey);sg.stroke();twigs.push([ex,ey],[(x+ex)/2,(y+ey)/2])}\n// Leaves still clinging to the twigs (sway in place).\nconst hang=twigs.map(([x,y])=>({x,y,s:4+rand()*5,p:rand()*6,c:COLS[Math.floor(rand()*4)]}));\n// Falling leaves drift across the full width (0..w), wrapping around.\nconst leaves=Array.from({length:compact?24:34},()=>({x:rand()*(w+40),y:rand()*h,s:3+rand()*6,p:rand()*6,vy:10+rand()*14,vx:-(5+rand()*12),r:rand()*6,vr:(rand()-.5)*1.6,c:COLS[Math.floor(rand()*4)]}));\nfunction leaf(x,y,s,a,col){g.save();g.translate(x,y);g.rotate(a);g.fillStyle=col;g.beginPath();g.moveTo(0,s);g.lineTo(-s*.18,s*.15);g.lineTo(-s*.85,-s*.1);g.lineTo(-s*.42,-s*.28);g.lineTo(-s*.62,-s*.8);g.lineTo(-s*.12,-s*.52);g.lineTo(0,-s);g.lineTo(s*.12,-s*.52);g.lineTo(s*.62,-s*.8);g.lineTo(s*.42,-s*.28);g.lineTo(s*.85,-s*.1);g.lineTo(s*.18,s*.15);g.closePath();g.fill();g.restore()}\nlet raf=0,last=-1e9,prev=0;\nfunction draw(t){\n if(!ctx.reducedMotion){raf=requestAnimationFrame(draw);if(t-last<33)return}\n const dt=Math.min((t-prev)/1000,.1);prev=last=t;\n g.clearRect(0,0,w,h);g.globalAlpha=.8;g.drawImage(st,0,0,w,h);g.globalAlpha=1;\n for(const a of hang){leaf(a.x+Math.sin(t*.001+a.p)*1.5,a.y,a.s,Math.sin(t*.0012+a.p)*.25,a.c)}\n g.globalAlpha=.9;\n for(const a of leaves){\n  if(!ctx.reducedMotion&&dt>0){a.y+=a.vy*dt;a.x+=(a.vx+Math.sin(t*.0011+a.p)*6)*dt;a.r+=a.vr*dt;\n   if(a.y>h+10||a.x<-10){if(rand()<.6){a.x=rand()*(w+40);a.y=-10}else{a.x=w+10;a.y=rand()*h*.7}}}\n  leaf(a.x+Math.sin(t*.001+a.p)*3,a.y,a.s,a.r+Math.sin(t*.0007+a.p)*.15,a.c)}\n g.globalAlpha=1;\n}\ndraw(0);ctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    }
+  }
+}
