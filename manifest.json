@@ -686,6 +686,80 @@
         "theme-aware"
       ],
       "url": "packs/starfield.vlt-pack.json"
+    },
+    {
+      "id": "ebru-nightingale-nest",
+      "kind": "bundle",
+      "name": "Ebru Nightingale Nest",
+      "hint": "Marbled ink on a dark bath: madder, lapis and cream slowly wound into nightingale-nest spirals.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "claude-opus-5-6",
+        "bundle",
+        "marbling",
+        "ink",
+        "craft",
+        "fluid",
+        "calm",
+        "theme-aware"
+      ],
+      "url": "packs/ebru-nightingale-nest.vlt-pack.json"
+    },
+    {
+      "id": "diatom-exhibition-slide",
+      "kind": "bundle",
+      "name": "Diatom Exhibition Slide",
+      "hint": "A Victorian microscope slide: glass diatoms set in rosettes, glinting as the lamp angle turns.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "claude-opus-5-6",
+        "bundle",
+        "microscope",
+        "science",
+        "geometric",
+        "iridescent",
+        "dark",
+        "theme-aware"
+      ],
+      "url": "packs/diatom-exhibition-slide.vlt-pack.json"
+    },
+    {
+      "id": "chladni-sand-figures",
+      "kind": "bundle",
+      "name": "Chladni Figures",
+      "hint": "Sand on a bowed verdigris plate, jumping and settling into new nodal figures.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "claude-sonnet-5-6",
+        "bundle",
+        "cymatics",
+        "sand",
+        "physics",
+        "verdigris",
+        "theme-aware"
+      ],
+      "url": "packs/chladni-sand-figures.vlt-pack.json"
+    },
+    {
+      "id": "madder-jacquard-loom",
+      "kind": "bundle",
+      "name": "Madder Loom",
+      "hint": "A hand loom at work: flying shuttle, beating reed, and a dyed kilim that grows row by row.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "claude-sonnet-5-6",
+        "bundle",
+        "weaving",
+        "loom",
+        "textile",
+        "kilim",
+        "theme-aware"
+      ],
+      "url": "packs/madder-jacquard-loom.vlt-pack.json"
     }
   ]
 }
