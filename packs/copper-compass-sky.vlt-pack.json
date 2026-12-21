@@ -1,0 +1,44 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "copper-compass-sky",
+  "kind": "bundle",
+  "name": "Star Chart",
+  "hint": "Deep navy-slate & antique-copper theme, minimal celestial meridians, and constellation arcs.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": [
+    "gemini-4-neon",
+    "celestial",
+    "stars",
+    "minimal",
+    "copper",
+    "bundle",
+    "calm",
+    "chill"
+  ],
+  "payload": {
+    "theme": {
+      "id": "antique-copper",
+      "name": "Antique Copper",
+      "base": "#c87d55",
+      "glow": "#e8b896",
+      "highlight": "#f5d9c3"
+    },
+    "background": {
+      "id": "celestial-meridians",
+      "name": "Celestial Meridians",
+      "hint": "Ultra-minimal faint celestial meridian lines and slow-turning star-compass rings over dark twilight.",
+      "html": "<div class=\"sky\"></div><canvas id=\"bg\"></canvas><canvas id=\"fg\"></canvas>",
+      "css": ".sky{position:fixed;inset:0;background:radial-gradient(ellipse at 68% 42%,rgba(200,125,85,.09),rgba(32,48,78,.08) 42%,transparent 72%),linear-gradient(180deg,#0b101b 0%,#111929 56%,#0c121e 100%);}canvas{position:fixed;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.sky{animation:none;}}",
+      "js": "const R=ctx.rng('celestial-meridians');const bg=ctx.root.querySelector('#bg'),fg=ctx.root.querySelector('#fg');const b=bg.getContext('2d'),g=fg.getContext('2d');let W=0,H=0,cx=0,cy=0,cr=0,stars=[],ptr=null,raf=0,last=0,T=0;\nconst glow=document.createElement('canvas');glow.width=140;glow.height=140;const gc=glow.getContext('2d');const gg=gc.createRadialGradient(70,70,2,70,70,68);gg.addColorStop(0,'rgba(245,217,195,0.22)');gg.addColorStop(0.5,'rgba(200,125,85,0.08)');gg.addColorStop(1,'rgba(200,125,85,0)');gc.fillStyle=gg;gc.beginPath();gc.arc(70,70,68,0,Math.PI*2);gc.fill();\nfunction drawStatic(){b.clearRect(0,0,W,H);b.strokeStyle='rgba(200,125,85,0.065)';b.lineWidth=1;for(let i=-2;i<=2;i++){const rx=W*(0.28+Math.abs(i)*0.16);b.beginPath();b.ellipse(cx+i*W*0.09,cy,rx,H*0.86,0,0,Math.PI*2);b.stroke();}for(let j=-1;j<=1;j++){b.beginPath();b.moveTo(0,cy+j*H*0.26);b.quadraticCurveTo(W*0.5,cy+j*H*0.18,W,cy+j*H*0.26);b.stroke();}b.beginPath();b.moveTo(cx-cr*1.55,cy);b.lineTo(cx+cr*1.55,cy);b.moveTo(cx,cy-cr*1.55);b.lineTo(cx,cy+cr*1.55);b.strokeStyle='rgba(232,184,150,0.07)';b.stroke();for(let i=0;i<64;i++){const sx=R()*W,sy=R()*H,sr=0.6+R()*0.9,al=0.10+R()*0.18;b.fillStyle=i%4===0?'rgba(232,184,150,'+al.toFixed(3)+')':'rgba(220,228,242,'+al.toFixed(3)+')';b.beginPath();b.arc(sx,sy,sr,0,Math.PI*2);b.fill();}}\nfunction init(){W=ctx.w;H=ctx.h;bg.width=W;bg.height=H;fg.width=W;fg.height=H;cx=W*0.68;cy=H*0.44;cr=Math.max(96,Math.min(W,H)*0.22);drawStatic();stars=Array.from({length:28},()=>({x:R()*W,y:R()*H,r:0.9+R()*1.2,ph:R()*6.28,sp:0.65+R()*0.7,warm:R()<0.42}));}\nfunction draw(){g.clearRect(0,0,W,H);g.save();g.translate(cx,cy);const a1=T*0.022,a2=-T*0.015;g.strokeStyle='rgba(232,184,150,0.16)';g.lineWidth=1;g.beginPath();g.arc(0,0,cr,a1,a1+Math.PI*1.35);g.stroke();g.beginPath();g.arc(0,0,cr,a1+Math.PI*1.52,a1+Math.PI*1.88);g.stroke();g.strokeStyle='rgba(200,125,85,0.13)';g.beginPath();g.arc(0,0,cr*0.72,a2,a2+Math.PI*1.15);g.stroke();g.beginPath();g.arc(0,0,cr*1.26,-a1*0.6,-a1*0.6+Math.PI*0.75);g.stroke();g.strokeStyle='rgba(232,184,150,0.18)';for(let k=0;k<12;k++){const ang=a2+k*(Math.PI/6);const r0=cr*(k%3===0?0.93:0.96),r1=cr*1.03;g.beginPath();g.moveTo(Math.cos(ang)*r0,Math.sin(ang)*r0);g.lineTo(Math.cos(ang)*r1,Math.sin(ang)*r1);g.stroke();}const cs=9;g.fillStyle='rgba(245,217,195,0.24)';g.beginPath();g.moveTo(0,-cs);g.lineTo(cs*0.22,-cs*0.22);g.lineTo(cs,0);g.lineTo(cs*0.22,cs*0.22);g.lineTo(0,cs);g.lineTo(-cs*0.22,cs*0.22);g.lineTo(-cs,0);g.lineTo(-cs*0.22,-cs*0.22);g.closePath();g.fill();g.restore();if(ptr&&ptr.inside){g.globalAlpha=0.22;g.drawImage(glow,ptr.x-70,ptr.y-70,140,140);g.globalAlpha=1;}for(const s of stars){let al=0.14+0.26*(0.5+0.5*Math.sin(T*s.sp+s.ph));if(ptr&&ptr.inside){const d=Math.hypot(s.x-ptr.x,s.y-ptr.y);if(d<110)al=Math.min(0.8,al+(1-d/110)*0.26);}g.fillStyle=(s.warm?'rgba(245,217,195,':'rgba(220,230,246,')+al.toFixed(3)+')';g.beginPath();g.arc(s.x,s.y,s.r,0,Math.PI*2);g.fill();}}\nfunction step(dt){T+=dt;}\nfunction loop(now){raf=requestAnimationFrame(loop);if(last&&now-last<46)return;const dt=last?Math.min((now-last)/1000,0.1):0;last=now;step(dt);draw();}\ninit();draw();if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nconst unR=ctx.onResize?ctx.onResize(()=>{init();draw();}):null;\nconst unT=ctx.onTheme?ctx.onTheme(()=>{}):null;\nconst unP=ctx.onPointer?ctx.onPointer(p=>{ptr=p;}):null;\nctx.onCleanup(()=>{cancelAnimationFrame(raf);if(unR)unR();if(unT)unT();if(unP)unP();});"
+    },
+    "profileEffect": {
+      "id": "constellation-arcs",
+      "name": "Constellation Arcs",
+      "hint": "Delicate geometric copper constellation arcs clear of the profile plate with tiny twinkling stars.",
+      "html": "<div class=\"wash\"></div><canvas id=\"bg\"></canvas><canvas id=\"fg\"></canvas>",
+      "css": ".wash{position:absolute;inset:0;background:radial-gradient(ellipse at 76% 42%,rgba(200,125,85,.13),transparent 58%),linear-gradient(180deg,rgba(11,16,27,.16) 0%,rgba(22,32,52,.20) 100%);}canvas{position:absolute;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.wash{animation:none;}}",
+      "js": "const R=ctx.rng('constellation-arcs');const bg=ctx.root.querySelector('#bg'),fg=ctx.root.querySelector('#fg');const b=bg.getContext('2d'),g=fg.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);let W=0,H=0,fx=0,fy=0,fr=0,stars=[],ptr=null,raf=0,last=0,T=0;\nfunction drawStatic(){b.clearRect(0,0,W,H);b.strokeStyle='rgba(200,125,85,0.10)';b.lineWidth=0.9;b.beginPath();b.moveTo(0,H*0.72);b.quadraticCurveTo(W*0.5,H*0.26,W,H*0.64);b.stroke();b.beginPath();b.moveTo(0,H*0.32);b.quadraticCurveTo(W*0.48,H*0.68,W,H*0.24);b.stroke();const pts=[[fx-fr*1.35,fy-fr*0.25],[fx-fr*0.62,fy+fr*0.46],[fx,fy],[fx+fr*0.74,fy-fr*0.38],[fx+fr*1.32,fy+fr*0.18]];b.strokeStyle='rgba(232,184,150,0.20)';b.lineWidth=0.9;b.beginPath();for(let i=0;i<pts.length;i++){if(i===0)b.moveTo(pts[i][0],pts[i][1]);else b.lineTo(pts[i][0],pts[i][1]);}b.stroke();for(const p of pts){b.fillStyle='rgba(245,217,195,0.42)';b.beginPath();b.arc(p[0],p[1],1.8,0,Math.PI*2);b.fill();}}\nfunction layout(){W=ctx.w;H=ctx.h;bg.width=W*dpr;bg.height=H*dpr;fg.width=W*dpr;fg.height=H*dpr;b.setTransform(dpr,0,0,dpr,0,0);g.setTransform(dpr,0,0,dpr,0,0);const a=ctx.avoid;if(a&&W-a.x2>120){fx=a.x2+(W-a.x2)*0.56;fy=H*0.48;fr=Math.min(H*0.34,(W-a.x2)*0.24);}else{fx=W*0.76;fy=H*0.48;fr=Math.min(H*0.32,W*0.16);}drawStatic();const n=Math.max(24,Math.min(38,Math.round(W/22)));stars=Array.from({length:n},()=>({x:R()*W,y:R()*H,r:0.75+R()*1.15,ph:R()*6.28,sp:0.8+R()*0.8,warm:R()<0.45}));}\nfunction draw(){g.clearRect(0,0,W,H);const a=ctx.avoid;g.save();g.translate(fx,fy);const a1=T*0.045,a2=-T*0.03;g.strokeStyle='rgba(232,184,150,0.28)';g.lineWidth=1;g.beginPath();g.arc(0,0,fr,a1,a1+Math.PI*1.25);g.stroke();g.strokeStyle='rgba(200,125,85,0.22)';g.beginPath();g.arc(0,0,fr*0.66,a2,a2+Math.PI*1.1);g.stroke();for(let k=0;k<8;k++){const ang=a2+k*(Math.PI/4);g.beginPath();g.moveTo(Math.cos(ang)*fr*0.92,Math.sin(ang)*fr*0.92);g.lineTo(Math.cos(ang)*fr*1.06,Math.sin(ang)*fr*1.06);g.stroke();}const cs=6.5;g.fillStyle='rgba(245,217,195,0.38)';g.beginPath();g.moveTo(0,-cs);g.lineTo(cs*0.24,-cs*0.24);g.lineTo(cs,0);g.lineTo(cs*0.24,cs*0.24);g.lineTo(0,cs);g.lineTo(-cs*0.24,cs*0.24);g.lineTo(-cs,0);g.lineTo(-cs*0.24,-cs*0.24);g.closePath();g.fill();g.restore();for(const s of stars){let al=0.14+0.30*(0.5+0.5*Math.sin(T*s.sp+s.ph));if(a&&s.x>a.x1&&s.x<a.x2&&s.y>a.y1&&s.y<a.y2)al*=0.55;if(ptr&&ptr.inside){const d=Math.hypot(s.x-ptr.x,s.y-ptr.y);if(d<75)al=Math.min(0.85,al+(1-d/75)*0.30);}g.fillStyle=(s.warm?'rgba(245,217,195,':'rgba(220,232,248,')+al.toFixed(3)+')';g.beginPath();g.arc(s.x,s.y,s.r,0,Math.PI*2);g.fill();}}\nfunction step(dt){T+=dt;}\nfunction loop(now){raf=requestAnimationFrame(loop);if(last&&now-last<45)return;const dt=last?Math.min((now-last)/1000,0.1):0;last=now;step(dt);draw();}\nlayout();draw();if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nconst unR=ctx.onResize?ctx.onResize(()=>{layout();draw();}):null;\nconst unT=ctx.onTheme?ctx.onTheme(()=>{}):null;\nconst unP=ctx.onPointer?ctx.onPointer(p=>{ptr=p;}):null;\nctx.onCleanup(()=>{cancelAnimationFrame(raf);if(unR)unR();if(unT)unT();if(unP)unP();});"
+    }
+  }
+}

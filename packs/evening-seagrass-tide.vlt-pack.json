@@ -1,0 +1,47 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "evening-seagrass-tide",
+  "kind": "bundle",
+  "name": "Tidal Marsh",
+  "hint": "Muted sea-olive & dusk-apricot theme, twilight salt-marsh reflections, and gently swaying coastal grass.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": [
+    "gemini-4-neon",
+    "marsh",
+    "dusk",
+    "water",
+    "nature",
+    "bundle",
+    "calm",
+    "chill"
+  ],
+  "payload": {
+    "theme": {
+      "id": "marsh-olive",
+      "name": "Marsh Olive",
+      "base": "#7a946b",
+      "fill": "#586e4c",
+      "glow": "#e2a072",
+      "highlight": "#f2c6a0",
+      "buttonText": "#11160e",
+      "glowText": "#f0be96"
+    },
+    "background": {
+      "id": "salt-marsh-dusk",
+      "name": "Salt Marsh Dusk",
+      "hint": "Quiet coastal salt-marsh channels reflecting a soft apricot twilight sky with swaying grass.",
+      "html": "<div class=\"dusk\"></div><canvas id=\"s\"></canvas><canvas id=\"a\"></canvas>",
+      "css": ".dusk{position:fixed;inset:0;background:radial-gradient(ellipse 80% 42% at 62% 56%,rgba(var(--glow-rgb,226,160,114),.11),transparent 62%),radial-gradient(ellipse 75% 50% at 25% 20%,rgba(var(--accent-rgb,122,148,107),.07),transparent 60%);}canvas{position:fixed;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.dusk{transition:none;}}",
+      "js": "const R=ctx.rng('salt-marsh-dusk-bg');\nconst cs=ctx.root.querySelector('#s'),gs=cs.getContext('2d');\nconst ca=ctx.root.querySelector('#a'),ga=ca.getContext('2d');\nlet W=0,H=0,hy=0,glowRGB='226,160,114',accRGB='122,148,107';\nlet glints=[],blades=[],ptr=null,raf=0,last=0,T=0;\nfunction readColors(){\n  const st=getComputedStyle(document.documentElement);\n  glowRGB=(st.getPropertyValue('--glow-rgb')||'226,160,114').trim();\n  accRGB=(st.getPropertyValue('--accent-rgb')||'122,148,107').trim();\n}\nfunction buildScene(){\n  hy=Math.round(H*0.62);\n  glints=Array.from({length:22},()=>({\n    x:W*(0.12+R()*0.76),\n    y:hy+14+R()*(H-hy-32),\n    w:24+R()*64,\n    ph:R()*6.28,sp:0.45+R()*0.55\n  }));\n  blades=[];\n  const addCluster=(x0,x1,count)=>{\n    for(let i=0;i<count;i++){\n      blades.push({\n        x:x0+(x1-x0)*(i/(count-1||1))+(R()-0.5)*14,\n        h:H*(0.11+R()*0.16),\n        lean:(R()-0.5)*22,\n        ph:R()*6.28,sp:0.55+R()*0.45,\n        w:1.1+R()*1.2,\n        al:0.22+R()*0.22\n      });\n    }\n  };\n  addCluster(W*0.01,W*0.24,18);\n  addCluster(W*0.76,W*0.99,18);\n}\nfunction renderStatic(){\n  gs.clearRect(0,0,W,H);\n  const sky=gs.createLinearGradient(0,hy-H*0.22,0,hy+4);\n  sky.addColorStop(0,'rgba('+glowRGB+',0)');\n  sky.addColorStop(0.85,'rgba('+glowRGB+',0.095)');\n  sky.addColorStop(1,'rgba('+glowRGB+',0.03)');\n  gs.fillStyle=sky;\n  gs.fillRect(0,hy-H*0.22,W,H*0.22+4);\n  const water=gs.createLinearGradient(0,hy,0,H);\n  water.addColorStop(0,'rgba('+glowRGB+',0.075)');\n  water.addColorStop(0.45,'rgba('+accRGB+',0.05)');\n  water.addColorStop(1,'rgba(0,0,0,0.14)');\n  gs.fillStyle=water;\n  gs.fillRect(0,hy,W,H-hy);\n  gs.fillStyle='rgba('+accRGB+',0.09)';\n  gs.beginPath();\n  gs.moveTo(0,hy+H*0.03);\n  gs.quadraticCurveTo(W*0.22,hy+H*0.01,W*0.36,hy+H*0.07);\n  gs.quadraticCurveTo(W*0.24,hy+H*0.11,0,hy+H*0.14);\n  gs.closePath();gs.fill();\n  gs.beginPath();\n  gs.moveTo(W,hy+H*0.04);\n  gs.quadraticCurveTo(W*0.78,hy+H*0.02,W*0.60,hy+H*0.08);\n  gs.quadraticCurveTo(W*0.76,hy+H*0.13,W,hy+H*0.16);\n  gs.closePath();gs.fill();\n  gs.fillStyle='rgba('+glowRGB+',0.12)';\n  gs.fillRect(0,hy,W,1);\n}\nfunction layout(){\n  W=ctx.w;H=ctx.h;\n  cs.width=W;cs.height=H;\n  ca.width=W;ca.height=H;\n  buildScene();\n  renderStatic();\n}\nfunction draw(){\n  ga.clearRect(0,0,W,H);\n  const pi=ptr&&ptr.inside;\n  for(const g of glints){\n    const depth=(g.y-hy)/Math.max(1,H-hy);\n    const drift=Math.sin(T*g.sp+g.ph)*6;\n    let al=(0.05+0.09*(0.5+0.5*Math.sin(T*g.sp*1.2+g.ph)))*(1-depth*0.45);\n    if(pi){\n      const dx=g.x-ptr.x,dy=g.y-ptr.y;\n      if(dx*dx+dy*dy<22500)al+=0.08;\n    }\n    ga.fillStyle='rgba('+glowRGB+','+al.toFixed(3)+')';\n    ga.fillRect(g.x-g.w*0.5+drift,g.y,g.w,1.4);\n  }\n  ga.lineCap='round';\n  for(const b of blades){\n    let sway=Math.sin(T*b.sp+b.ph)*12+Math.sin(T*0.35+b.x*0.01)*5;\n    if(pi){\n      const dx=b.x-ptr.x,dy=(H-b.h*0.5)-ptr.y;\n      const d2=dx*dx+dy*dy;\n      if(d2<25600)sway+=(dx>=0?1:-1)*(1-Math.sqrt(d2)/160)*16;\n    }\n    const tipX=b.x+b.lean+sway;\n    const tipY=H-b.h;\n    ga.strokeStyle='rgba('+accRGB+','+b.al.toFixed(3)+')';\n    ga.lineWidth=b.w;\n    ga.beginPath();\n    ga.moveTo(b.x,H+2);\n    ga.quadraticCurveTo(b.x+b.lean*0.35+sway*0.4,H-b.h*0.52,tipX,tipY);\n    ga.stroke();\n  }\n}\nfunction step(dt){T+=dt;}\nfunction loop(now){\n  raf=requestAnimationFrame(loop);\n  if(last&&now-last<44)return;\n  const dt=last?Math.min((now-last)/1000,0.1):0;\n  last=now;\n  step(dt);\n  draw();\n}\nreadColors();layout();draw();\nif(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nif(ctx.onResize)ctx.onResize(()=>{layout();draw();});\nif(ctx.onTheme)ctx.onTheme(()=>{readColors();renderStatic();draw();});\nif(ctx.onPointer)ctx.onPointer((p)=>{ptr=p;});\nctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    },
+    "profileEffect": {
+      "id": "seagrass-tide-banner",
+      "name": "Seagrass Tide",
+      "hint": "Calm dark marsh water glints and understated swaying coastal grass along the bottom edge.",
+      "html": "<canvas id=\"s\"></canvas><canvas id=\"a\"></canvas>",
+      "css": "canvas{position:absolute;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){canvas{animation:none;}}",
+      "js": "const R=ctx.rng('seagrass-tide-banner');\nconst cs=ctx.root.querySelector('#s'),gs=cs.getContext('2d');\nconst ca=ctx.root.querySelector('#a'),ga=ca.getContext('2d');\nconst dpr=Math.min(devicePixelRatio||1,1.5);\nlet W=0,H=0,hy=0,glowRGB='226,160,114',accRGB='122,148,107';\nlet glints=[],blades=[],ptr=null,raf=0,last=0,T=0;\nfunction readColors(){\n  const st=getComputedStyle(document.documentElement);\n  glowRGB=(st.getPropertyValue('--glow-rgb')||'226,160,114').trim();\n  accRGB=(st.getPropertyValue('--accent-rgb')||'122,148,107').trim();\n}\nfunction buildScene(){\n  hy=Math.round(H*0.54);\n  const av=ctx.avoid;\n  glints=Array.from({length:16},(_,i)=>({\n    x:((i+0.5)/16)*W+(R()-0.5)*24,\n    y:hy+6+R()*Math.max(14,H-hy-12),\n    w:16+R()*42,\n    ph:R()*6.28,sp:0.5+R()*0.6\n  }));\n  const count=Math.min(46,Math.max(24,Math.round(W/20)));\n  blades=Array.from({length:count},(_,i)=>{\n    const x=((i+0.3+R()*0.4)/count)*W;\n    const underAvoid=av&&x>av.x1&&x<av.x2;\n    const hScale=underAvoid?0.18+R()*0.14:0.24+R()*0.30;\n    return {\n      x,\n      h:H*hScale,\n      lean:(R()-0.5)*14,\n      ph:R()*6.28,sp:0.65+R()*0.5,\n      w:1+R()*1.1,\n      al:underAvoid?0.18+R()*0.12:0.28+R()*0.22\n    };\n  });\n}\nfunction renderStatic(){\n  gs.clearRect(0,0,W,H);\n  const av=ctx.avoid;\n  const sunX=av?Math.min(W*0.84,Math.max(av.x2+W*0.16,W*0.7)):W*0.72;\n  const rad=gs.createRadialGradient(sunX,hy,4,sunX,hy,W*0.42);\n  rad.addColorStop(0,'rgba('+glowRGB+',0.16)');\n  rad.addColorStop(0.55,'rgba('+glowRGB+',0.05)');\n  rad.addColorStop(1,'rgba('+accRGB+',0)');\n  gs.fillStyle=rad;\n  gs.fillRect(0,0,W,H);\n  const water=gs.createLinearGradient(0,hy,0,H);\n  water.addColorStop(0,'rgba('+glowRGB+',0.08)');\n  water.addColorStop(0.45,'rgba('+accRGB+',0.08)');\n  water.addColorStop(1,'rgba(0,0,0,0.16)');\n  gs.fillStyle=water;\n  gs.fillRect(0,hy,W,H-hy);\n  gs.fillStyle='rgba('+glowRGB+',0.14)';\n  gs.fillRect(0,hy,W,1);\n}\nfunction layout(){\n  W=ctx.w;H=ctx.h;\n  cs.width=Math.round(W*dpr);cs.height=Math.round(H*dpr);\n  ca.width=Math.round(W*dpr);ca.height=Math.round(H*dpr);\n  gs.setTransform(dpr,0,0,dpr,0,0);\n  ga.setTransform(dpr,0,0,dpr,0,0);\n  buildScene();\n  renderStatic();\n}\nfunction draw(){\n  ga.clearRect(0,0,W,H);\n  const av=ctx.avoid,pi=ptr&&ptr.inside;\n  for(const g of glints){\n    const drift=Math.sin(T*g.sp+g.ph)*4;\n    let al=0.07+0.12*(0.5+0.5*Math.sin(T*g.sp*1.2+g.ph));\n    if(av&&g.x>av.x1&&g.x<av.x2&&g.y>av.y1&&g.y<av.y2)al*=0.6;\n    ga.fillStyle='rgba('+glowRGB+','+al.toFixed(3)+')';\n    ga.fillRect(g.x-g.w*0.5+drift,g.y,g.w,1.2);\n  }\n  ga.lineCap='round';\n  for(const b of blades){\n    let sway=Math.sin(T*b.sp+b.ph)*8+Math.sin(T*0.4+b.x*0.015)*3.5;\n    if(pi){\n      const dx=b.x-ptr.x,dy=(H-b.h*0.5)-ptr.y,d2=dx*dx+dy*dy;\n      if(d2<8100)sway+=(dx>=0?1:-1)*(1-Math.sqrt(d2)/90)*12;\n    }\n    ga.strokeStyle='rgba('+accRGB+','+b.al.toFixed(3)+')';\n    ga.lineWidth=b.w;\n    ga.beginPath();\n    ga.moveTo(b.x,H+2);\n    ga.quadraticCurveTo(b.x+b.lean*0.35+sway*0.4,H-b.h*0.52,b.x+b.lean+sway,H-b.h);\n    ga.stroke();\n  }\n}\nfunction step(dt){T+=dt;}\nfunction loop(now){\n  raf=requestAnimationFrame(loop);\n  if(last&&now-last<44)return;\n  const dt=last?Math.min((now-last)/1000,0.1):0;\n  last=now;\n  step(dt);\n  draw();\n}\nreadColors();layout();draw();\nif(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nif(ctx.onResize)ctx.onResize(()=>{layout();draw();});\nif(ctx.onTheme)ctx.onTheme(()=>{readColors();renderStatic();draw();});\nif(ctx.onPointer)ctx.onPointer((p)=>{ptr=p;});\nctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    }
+  }
+}

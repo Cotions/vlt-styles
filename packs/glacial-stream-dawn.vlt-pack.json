@@ -1,0 +1,44 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "glacial-stream-dawn",
+  "kind": "bundle",
+  "name": "Glacier Stream",
+  "hint": "Cool glacier-teal & pale-morning silver theme, icy alpine stream over smooth stones, and glassy river shimmer.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": [
+    "gemini-4-neon",
+    "stream",
+    "water",
+    "dawn",
+    "alpine",
+    "bundle",
+    "calm",
+    "chill"
+  ],
+  "payload": {
+    "theme": {
+      "id": "glacier-dawn-teal",
+      "name": "Glacier Dawn",
+      "base": "#4e9aa8",
+      "glow": "#cfe8ef",
+      "highlight": "#e8f6f9"
+    },
+    "background": {
+      "id": "glacial-stream-bg",
+      "name": "Glacial Stream",
+      "hint": "Serene icy mountain stream at dawn with smooth dark river stones and gentle flowing silver water ripples.",
+      "html": "<div class=\"water\"></div><canvas id=\"bg\"></canvas><canvas id=\"fg\"></canvas>",
+      "css": ".water{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 8%,rgba(207,232,239,.13),rgba(78,154,168,.05) 38%,transparent 68%),linear-gradient(180deg,#0c1d24 0%,#0b1a22 48%,#08141b 100%);}canvas{position:fixed;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.water{animation:none;}}",
+      "js": "const R=ctx.rng('glacial-stream-bg');const bg=ctx.root.querySelector('#bg'),fg=ctx.root.querySelector('#fg');const b=bg.getContext('2d'),g=fg.getContext('2d');let W=0,H=0,stones=[],ribbons=[],glints=[],wakes=[],ptr=null,raf=0,last=0,T=0;\nconst sheen=document.createElement('canvas');sheen.width=128;sheen.height=64;const sx=sheen.getContext('2d');const sgr=sx.createRadialGradient(64,32,2,64,32,60);sgr.addColorStop(0,'rgba(232,246,249,0.22)');sgr.addColorStop(0.5,'rgba(176,220,232,0.08)');sgr.addColorStop(1,'rgba(78,154,168,0)');sx.fillStyle=sgr;sx.fillRect(0,0,128,64);\nfunction init(){W=ctx.w;H=ctx.h;bg.width=W;bg.height=H;fg.width=W;fg.height=H;stones=[];const sn=Math.round(Math.min(22,Math.max(12,W/85)));for(let i=0;i<sn;i++){const rx=24+R()*48,ry=rx*(0.42+R()*0.24);const y=i<sn*0.65?H*(0.74+R()*0.24):H*(0.48+R()*0.30);stones.push({x:R()*W,y,rx,ry,rot:(R()-0.5)*0.32,sub:y<H*0.76});}stones.sort((u,v)=>u.y-v.y);drawStatic();ribbons=Array.from({length:18},(_,i)=>({x:R()*W,y:H*(0.10+(i/18)*0.82)+(R()-0.5)*18,len:90+R()*150,amp:3+R()*5,sp:14+R()*16,ph:R()*6.28,al:0.06+R()*0.09}));glints=Array.from({length:16},()=>({x:R()*W,y:H*(0.08+R()*0.68),w:18+R()*34,h:4+R()*6,vx:8+R()*10,ph:R()*6.28,sp:0.8+R()*0.7,al:0.12+R()*0.16}));wakes=stones.slice(0,4).map(s=>({x:s.x+s.rx*0.3,y:s.y,rx:s.rx*0.8,ry:s.ry*0.7,t:R()}));}\nfunction drawStatic(){b.clearRect(0,0,W,H);const band=b.createLinearGradient(0,0,0,H*0.55);band.addColorStop(0,'rgba(216,240,246,0.08)');band.addColorStop(0.5,'rgba(78,154,168,0.04)');band.addColorStop(1,'rgba(78,154,168,0)');b.fillStyle=band;b.fillRect(0,0,W,H*0.55);for(const s of stones){b.save();b.translate(s.x,s.y);b.rotate(s.rot);b.fillStyle=s.sub?'rgba(10,24,32,0.52)':'rgba(9,19,26,0.82)';b.beginPath();b.ellipse(0,0,s.rx,s.ry,0,0,Math.PI*2);b.fill();b.strokeStyle=s.sub?'rgba(182,222,232,0.06)':'rgba(214,238,244,0.12)';b.lineWidth=1.2;b.beginPath();b.ellipse(0,-s.ry*0.08,s.rx*0.92,s.ry*0.86,0,Math.PI*1.12,Math.PI*1.88);b.stroke();b.restore();}}\nfunction draw(){g.clearRect(0,0,W,H);g.lineCap='round';for(const r of ribbons){const al=r.al*(0.75+0.25*Math.sin(T*0.7+r.ph));g.strokeStyle='rgba(212,236,244,'+al.toFixed(3)+')';g.lineWidth=1.1;g.beginPath();const seg=6;for(let k=0;k<=seg;k++){const u=k/seg;const px=r.x+u*r.len;const py=r.y+Math.sin(u*Math.PI*2+T*0.9+r.ph)*r.amp;if(k===0)g.moveTo(px,py);else g.lineTo(px,py);}g.stroke();}for(const gl of glints){const p=0.4+0.6*(0.5+0.5*Math.sin(T*gl.sp+gl.ph));g.globalAlpha=gl.al*p;g.drawImage(sheen,gl.x-gl.w*0.5,gl.y-gl.h*0.5,gl.w,gl.h);}g.globalAlpha=1;g.lineWidth=0.9;for(const w of wakes){const f=w.t;const al=(1-f)*0.11;if(al>0.01){g.strokeStyle='rgba(207,232,239,'+al.toFixed(3)+')';g.beginPath();g.ellipse(w.x+f*22,w.y,w.rx*(0.9+f*0.75),w.ry*(0.8+f*0.55),0,-0.9,0.9);g.stroke();}}if(ptr&&ptr.inside){g.globalAlpha=0.30;g.drawImage(sheen,ptr.x-84,ptr.y-42,168,84);g.globalAlpha=1;const pr=18+(T*14)%34;const pal=(1-(pr-18)/34)*0.14;g.strokeStyle='rgba(224,244,248,'+pal.toFixed(3)+')';g.beginPath();g.ellipse(ptr.x,ptr.y,pr,pr*0.36,0,0,Math.PI*2);g.stroke();}}\nfunction step(dt){T+=dt;for(const r of ribbons){r.x+=r.sp*dt;if(r.x>W+40)r.x=-r.len-20;}for(const gl of glints){gl.x+=gl.vx*dt;if(gl.x>W+40)gl.x=-40;}for(const w of wakes){w.t=(w.t+dt*0.26)%1;}}\nfunction loop(now){raf=requestAnimationFrame(loop);if(last&&now-last<44)return;const dt=last?Math.min((now-last)/1000,0.1):0;last=now;step(dt);draw();}\ninit();draw();if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nconst unR=ctx.onResize?ctx.onResize(()=>{init();draw();}):null;\nconst unT=ctx.onTheme?ctx.onTheme(()=>{}):null;\nconst unP=ctx.onPointer?ctx.onPointer(p=>{ptr=p;}):null;\nctx.onCleanup(()=>{cancelAnimationFrame(raf);if(unR)unR();if(unT)unT();if(unP)unP();});"
+    },
+    "profileEffect": {
+      "id": "river-shimmer-fx",
+      "name": "River Shimmer",
+      "hint": "Calm glassy glacial stream shimmer flowing across the banner with smooth rounded river stones along the bottom.",
+      "html": "<canvas id=\"bg\"></canvas><canvas id=\"fg\"></canvas>",
+      "css": "canvas{position:absolute;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){canvas{animation:none;}}",
+      "js": "const R=ctx.rng('river-shimmer-fx');const bg=ctx.root.querySelector('#bg'),fg=ctx.root.querySelector('#fg');const b=bg.getContext('2d'),g=fg.getContext('2d');const dpr=Math.min(devicePixelRatio||1,2);let W=0,H=0,ribbons=[],glints=[],ptr=null,raf=0,last=0,T=0;\nconst sheen=document.createElement('canvas');sheen.width=96;sheen.height=48;const sx=sheen.getContext('2d');const sgr=sx.createRadialGradient(48,24,1,48,24,46);sgr.addColorStop(0,'rgba(232,246,249,0.34)');sgr.addColorStop(0.5,'rgba(176,220,232,0.12)');sgr.addColorStop(1,'rgba(78,154,168,0)');sx.fillStyle=sgr;sx.fillRect(0,0,96,48);\nfunction init(){W=ctx.w;H=ctx.h;bg.width=W*dpr;bg.height=H*dpr;fg.width=W*dpr;fg.height=H*dpr;b.setTransform(dpr,0,0,dpr,0,0);g.setTransform(dpr,0,0,dpr,0,0);drawStatic();ribbons=Array.from({length:12},(_,i)=>({x:R()*W,y:H*(0.16+(i/12)*0.64)+(R()-0.5)*8,len:54+R()*86,amp:2+R()*3.2,sp:12+R()*14,ph:R()*6.28,al:0.09+R()*0.11}));glints=Array.from({length:14},()=>({x:R()*W,y:H*(0.14+R()*0.66),w:14+R()*24,h:3.5+R()*4.5,vx:8+R()*9,ph:R()*6.28,sp:0.9+R()*0.7,al:0.16+R()*0.20}));}\nfunction drawStatic(){b.clearRect(0,0,W,H);const a=ctx.avoid;const wash=b.createLinearGradient(0,0,0,H);wash.addColorStop(0,'rgba(16,38,48,0.46)');wash.addColorStop(0.55,'rgba(24,56,68,0.20)');wash.addColorStop(1,'rgba(10,24,32,0.58)');b.fillStyle=wash;b.fillRect(0,0,W,H);let x=-12;while(x<W+24){const overAvoid=a&&x>a.x1&&x<a.x2;const rx=overAvoid?(14+R()*16):(18+R()*26);const ry=rx*(overAvoid?0.36:0.46);const y=H+ry*0.36-(overAvoid?R()*4:R()*10);b.save();b.translate(x,y);b.rotate((R()-0.5)*0.22);b.fillStyle=overAvoid?'rgba(11,25,33,0.68)':'rgba(10,22,30,0.88)';b.beginPath();b.ellipse(0,0,rx,ry,0,0,Math.PI*2);b.fill();b.strokeStyle=overAvoid?'rgba(207,232,239,0.12)':'rgba(222,242,248,0.22)';b.lineWidth=1;b.beginPath();b.ellipse(0,-ry*0.08,rx*0.9,ry*0.84,0,Math.PI*1.12,Math.PI*1.88);b.stroke();b.restore();x+=rx*(1.15+R()*0.45);}}\nfunction draw(){g.clearRect(0,0,W,H);const a=ctx.avoid;g.lineCap='round';for(const r of ribbons){let al=r.al*(0.75+0.25*Math.sin(T*0.8+r.ph));if(a&&r.x+r.len*0.5>a.x1&&r.x+r.len*0.5<a.x2)al*=0.58;g.strokeStyle='rgba(218,240,246,'+al.toFixed(3)+')';g.lineWidth=1;g.beginPath();const seg=5;for(let k=0;k<=seg;k++){const u=k/seg;const px=r.x+u*r.len;const py=r.y+Math.sin(u*Math.PI*2+T*1.0+r.ph)*r.amp;if(k===0)g.moveTo(px,py);else g.lineTo(px,py);}g.stroke();}for(const gl of glints){let al=gl.al*(0.35+0.65*(0.5+0.5*Math.sin(T*gl.sp+gl.ph)));if(a&&gl.x>a.x1&&gl.x<a.x2&&gl.y>a.y1&&gl.y<a.y2)al*=0.55;g.globalAlpha=al;g.drawImage(sheen,gl.x-gl.w*0.5,gl.y-gl.h*0.5,gl.w,gl.h);}g.globalAlpha=1;if(ptr&&ptr.inside){g.globalAlpha=0.30;g.drawImage(sheen,ptr.x-48,ptr.y-24,96,48);g.globalAlpha=1;}}\nfunction step(dt){T+=dt;for(const r of ribbons){r.x+=r.sp*dt;if(r.x>W+24)r.x=-r.len-14;}for(const gl of glints){gl.x+=gl.vx*dt;if(gl.x>W+28)gl.x=-28;}}\nfunction loop(now){raf=requestAnimationFrame(loop);if(last&&now-last<44)return;const dt=last?Math.min((now-last)/1000,0.1):0;last=now;step(dt);draw();}\ninit();draw();if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nconst unR=ctx.onResize?ctx.onResize(()=>{init();draw();}):null;\nconst unT=ctx.onTheme?ctx.onTheme(()=>{}):null;\nconst unP=ctx.onPointer?ctx.onPointer(p=>{ptr=p;}):null;\nctx.onCleanup(()=>{cancelAnimationFrame(raf);if(unR)unR();if(unT)unT();if(unP)unP();});"
+    }
+  }
+}

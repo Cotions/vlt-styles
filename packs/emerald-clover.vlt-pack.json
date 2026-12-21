@@ -1,0 +1,43 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "emerald-clover",
+  "kind": "bundle",
+  "name": "Emerald Clover",
+  "hint": "Rich emerald and antique-gold theme with misty hills and drifting four-leaf clovers.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": [
+    "gemini-4-neon",
+    "st-patricks",
+    "spring",
+    "holiday",
+    "bundle",
+    "calm"
+  ],
+  "payload": {
+    "theme": {
+      "id": "antique-emerald",
+      "name": "Antique Emerald",
+      "base": "#2fa36b",
+      "fill": "#258a59",
+      "glow": "#e2c36b",
+      "highlight": "#f0d98c"
+    },
+    "background": {
+      "id": "emerald-mist",
+      "name": "Emerald Mist",
+      "hint": "Misty rolling emerald hills with drifting golden motes and a faint rainbow sheen.",
+      "html": "<div class=\"ec-sky\"></div><canvas id=\"ec-bg\"></canvas><canvas id=\"ec-fg\"></canvas>",
+      "css": ".ec-sky{position:fixed;inset:0;background:radial-gradient(ellipse 80% 55% at 72% 18%,rgba(47,163,107,.10),transparent 62%),radial-gradient(ellipse 65% 50% at 24% 80%,rgba(226,195,107,.07),transparent 58%),radial-gradient(circle at 76% 112%,transparent 48%,rgba(239,142,142,.045) 51%,rgba(242,199,116,.055) 54%,rgba(116,214,158,.055) 57%,rgba(124,186,238,.045) 60%,transparent 64%);}#ec-bg,#ec-fg{position:fixed;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.ec-sky{animation:none;}}",
+      "js": "const R=ctx.rng('emerald-bg');\nconst bg=ctx.root.querySelector('#ec-bg'),bctx=bg.getContext('2d');\nconst fg=ctx.root.querySelector('#ec-fg'),g=fg.getContext('2d');\nlet W=0,H=0,motes=[],ptr=null,raf=0,last=0,T=0;\nfunction drawHills(){\n  bctx.clearRect(0,0,W,H);\n  const layers=[\n    {y:0.74,amp:0.06,f1:0.0022,f2:0.0051,ph:0.8,c1:'rgba(24,84,56,0.22)',c2:'rgba(14,48,33,0.04)'},\n    {y:0.81,amp:0.055,f1:0.0028,f2:0.0062,ph:2.5,c1:'rgba(20,76,50,0.28)',c2:'rgba(12,42,29,0.06)'},\n    {y:0.88,amp:0.045,f1:0.0034,f2:0.0074,ph:4.1,c1:'rgba(16,64,42,0.34)',c2:'rgba(10,34,24,0.12)'}\n  ];\n  for(const L of layers){\n    const gr=bctx.createLinearGradient(0,H*(L.y-L.amp),0,H);\n    gr.addColorStop(0,L.c1);gr.addColorStop(1,L.c2);\n    bctx.fillStyle=gr;\n    bctx.beginPath();bctx.moveTo(0,H);\n    for(let x=0;x<=W;x+=24){\n      const y=H*L.y+Math.sin(x*L.f1+L.ph)*H*L.amp+Math.cos(x*L.f2+L.ph*1.4)*H*L.amp*0.45;\n      bctx.lineTo(x,y);\n    }\n    bctx.lineTo(W,H);bctx.closePath();bctx.fill();\n  }\n  const mist=bctx.createLinearGradient(0,H*0.64,0,H*0.92);\n  mist.addColorStop(0,'rgba(167,243,208,0)');\n  mist.addColorStop(0.5,'rgba(167,243,208,0.045)');\n  mist.addColorStop(1,'rgba(167,243,208,0)');\n  bctx.fillStyle=mist;bctx.fillRect(0,H*0.64,W,H*0.28);\n}\nfunction mkMote(){\n  const d=0.45+R()*0.55;\n  return{x:R()*W,y:R()*H,r:(1.1+R()*2.1)*d,vx:(5+R()*9)*d,vy:-(3+R()*7)*d,ph:R()*6.28,d};\n}\nfunction layout(){\n  W=ctx.w;H=ctx.h;\n  bg.width=fg.width=Math.max(1,Math.round(W));\n  bg.height=fg.height=Math.max(1,Math.round(H));\n  drawHills();\n  const nm=Math.round(Math.min(38,Math.max(20,W*H/34000)));\n  motes=Array.from({length:nm},mkMote);\n}\nfunction draw(){\n  g.clearRect(0,0,W,H);\n  for(const m of motes){\n    const pulse=0.55+0.45*Math.sin(T*1.6+m.ph);\n    let al=(0.14+0.28*m.d)*pulse;\n    if(ptr&&ptr.inside){\n      const dx=m.x-ptr.x,dy=m.y-ptr.y,d2=dx*dx+dy*dy;\n      if(d2<14400)al=Math.min(0.7,al+(1-d2/14400)*0.24);\n    }\n    g.fillStyle='rgba(226,195,107,'+al.toFixed(3)+')';\n    g.beginPath();g.arc(m.x,m.y+Math.sin(T*0.9+m.ph)*4,m.r,0,6.283);g.fill();\n  }\n}\nfunction step(dt){\n  T+=dt;\n  for(const m of motes){\n    m.x+=m.vx*dt;m.y+=m.vy*dt;\n    if(m.x>W+10)m.x=-10;\n    if(m.y<-10){m.y=H+10;m.x=R()*W;}\n  }\n}\nfunction loop(now){\n  raf=requestAnimationFrame(loop);\n  if(last&&now-last<40)return;\n  const dt=last?Math.min((now-last)/1000,0.1):0;\n  last=now;step(dt);draw();\n}\nlayout();draw();\nif(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nif(ctx.onResize)ctx.onResize(()=>{layout();draw();});\nif(ctx.onTheme)ctx.onTheme(()=>{});\nif(ctx.onPointer)ctx.onPointer(p=>{ptr=p;});\nctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    },
+    "profileEffect": {
+      "id": "clover-drift",
+      "name": "Clover Drift",
+      "hint": "Gently drifting four-leaf clovers, subtle gold sparkles, and soft emerald mist.",
+      "html": "<div class=\"ec-sheen\"></div><canvas id=\"ec-p\"></canvas>",
+      "css": ".ec-sheen{position:absolute;inset:0;background:linear-gradient(102deg,rgba(20,76,50,.14) 0%,rgba(47,163,107,.09) 55%,rgba(226,195,107,.10) 100%);}#ec-p{position:absolute;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.ec-sheen{animation:none;}}",
+      "js": "const R=ctx.rng('emerald-banner');\nconst c=ctx.root.querySelector('#ec-p'),g=c.getContext('2d');\nconst dpr=Math.min(window.devicePixelRatio||1,1.5);\nlet W=0,H=0,clovers=[],sparks=[],ptr=null,raf=0,last=0,T=0;\nfunction makeCloverSprite(fill){\n  const s=document.createElement('canvas');s.width=32;s.height=32;\n  const sg=s.getContext('2d');sg.translate(16,16);sg.fillStyle=fill;\n  for(let i=0;i<4;i++){\n    sg.save();sg.rotate(i*Math.PI/2+0.35);\n    sg.beginPath();sg.moveTo(0,0);\n    sg.bezierCurveTo(-4,-4,-6.5,-10,0,-11.5);\n    sg.bezierCurveTo(6.5,-10,4,-4,0,0);\n    sg.fill();sg.restore();\n  }\n  sg.strokeStyle=fill;sg.lineWidth=1.4;\n  sg.beginPath();sg.moveTo(0,1);sg.quadraticCurveTo(2,8,5,12);sg.stroke();\n  return s;\n}\nconst sprA=makeCloverSprite('rgba(64,196,132,0.85)');\nconst sprB=makeCloverSprite('rgba(116,220,164,0.78)');\nfunction mkClover(init){\n  const d=0.5+R()*0.5;\n  return{x:init?R()*W:-18-R()*20,y:R()*H,vx:(9+R()*11)*d,vy:(R()-0.5)*3,sz:(13+R()*11)*d,rot:R()*6.28,vr:(R()-0.5)*0.65,ph:R()*6.28,alt:R()<0.5,d};\n}\nfunction mkSpark(){\n  return{x:R()*W,y:R()*H,r:1.8+R()*2.6,ph:R()*6.28,spd:1.3+R()*1.2};\n}\nfunction layout(){\n  W=ctx.w;H=ctx.h;\n  c.width=Math.max(1,Math.round(W*dpr));c.height=Math.max(1,Math.round(H*dpr));\n  g.setTransform(dpr,0,0,dpr,0,0);\n  const nc=Math.round(Math.min(18,Math.max(9,W/52)));\n  clovers=Array.from({length:nc},()=>mkClover(true));\n  const ns=Math.round(Math.min(22,Math.max(12,W/42)));\n  sparks=Array.from({length:ns},mkSpark);\n}\nfunction drawStar(x,y,r,al){\n  g.fillStyle='rgba(240,217,140,'+al.toFixed(3)+')';\n  g.beginPath();\n  g.moveTo(x,y-r);g.quadraticCurveTo(x,y,x+r,y);\n  g.quadraticCurveTo(x,y,x,y+r);g.quadraticCurveTo(x,y,x-r,y);\n  g.quadraticCurveTo(x,y,x,y-r);g.fill();\n}\nfunction draw(){\n  g.clearRect(0,0,W,H);\n  const av=ctx.avoid;\n  for(const cl of clovers){\n    const cy=cl.y+Math.sin(T*0.9+cl.ph)*4.5;\n    let al=0.22+0.26*cl.d;\n    if(av&&cl.x>av.x1&&cl.x<av.x2&&cy>av.y1&&cy<av.y2)al*=0.55;\n    g.save();g.globalAlpha=al;g.translate(cl.x,cy);g.rotate(cl.rot);\n    g.drawImage(cl.alt?sprA:sprB,-cl.sz/2,-cl.sz/2,cl.sz,cl.sz);\n    g.restore();\n  }\n  for(const sp of sparks){\n    const tw=Math.pow(0.5+0.5*Math.sin(T*sp.spd+sp.ph),2);\n    let al=0.14+0.42*tw;\n    if(av&&sp.x>av.x1&&sp.x<av.x2&&sp.y>av.y1&&sp.y<av.y2)al*=0.55;\n    if(ptr&&ptr.inside){\n      const dx=sp.x-ptr.x,dy=sp.y-ptr.y,d2=dx*dx+dy*dy;\n      if(d2<8100)al=Math.min(0.85,al+(1-d2/8100)*0.3);\n    }\n    drawStar(sp.x,sp.y,sp.r*(0.75+0.35*tw),al);\n  }\n}\nfunction step(dt){\n  T+=dt;\n  for(let i=0;i<clovers.length;i++){\n    const cl=clovers[i];\n    cl.x+=cl.vx*dt;cl.y+=cl.vy*dt;cl.rot+=cl.vr*dt;\n    if(cl.x>W+20||cl.y<-20||cl.y>H+20)clovers[i]=mkClover(false);\n  }\n}\nfunction loop(now){\n  raf=requestAnimationFrame(loop);\n  if(last&&now-last<36)return;\n  const dt=last?Math.min((now-last)/1000,0.1):0;\n  last=now;step(dt);draw();\n}\nlayout();draw();\nif(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nif(ctx.onResize)ctx.onResize(()=>{layout();draw();});\nif(ctx.onTheme)ctx.onTheme(()=>{});\nif(ctx.onPointer)ctx.onPointer(p=>{ptr=p;});\nctx.onCleanup(()=>cancelAnimationFrame(raf));"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "vlt-pack/v1",
+  "id": "velvet-valentine",
+  "kind": "bundle",
+  "name": "Velvet Valentine",
+  "hint": "Deep rose-velvet & blush-gold theme, warm plum bokeh with silk ribbons, and floating rose petals.",
+  "author": "cotions",
+  "version": "1.0.0",
+  "tags": [
+    "gemini-4-neon",
+    "valentines",
+    "romance",
+    "holiday",
+    "bundle",
+    "calm"
+  ],
+  "payload": {
+    "theme": {
+      "id": "velvet-rose-gold",
+      "name": "Velvet Rose",
+      "base": "#c94a6a",
+      "glow": "#f2b8a2",
+      "highlight": "#fbd5dc"
+    },
+    "background": {
+      "id": "velvet-bokeh",
+      "name": "Velvet Bokeh",
+      "hint": "Soft warm plum gradient with gentle bokeh light orbs and subtle drifting silk light-ribbons.",
+      "html": "<div class=\"plum\"></div><canvas id=\"c\"></canvas>",
+      "css": ".plum{position:fixed;inset:0;background:radial-gradient(ellipse at 25% 22%,rgba(201,74,106,.14),transparent 52%),radial-gradient(ellipse at 78% 76%,rgba(242,184,162,.10),transparent 50%),linear-gradient(165deg,#170a12 0%,#230f1a 52%,#140910 100%);}canvas{position:fixed;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.plum{animation:none;}}",
+      "js": "const R=ctx.rng('velvet-bokeh');const c=ctx.root.querySelector('#c'),g=c.getContext('2d');let W=0,H=0,orbs=[],ribbons=[],sprites=[],ptr=null,raf=0,last=0,T=0;\nfunction makeSprite(col){const s=document.createElement('canvas');s.width=64;s.height=64;const sc=s.getContext('2d');const gr=sc.createRadialGradient(32,32,2,32,32,31);gr.addColorStop(0,'rgba('+col+',0.32)');gr.addColorStop(0.55,'rgba('+col+',0.10)');gr.addColorStop(1,'rgba('+col+',0)');sc.fillStyle=gr;sc.beginPath();sc.arc(32,32,31,0,Math.PI*2);sc.fill();return s;}\nsprites=[makeSprite('242,184,162'),makeSprite('224,116,144'),makeSprite('251,213,220')];\nfunction initScene(){W=ctx.w;H=ctx.h;c.width=W;c.height=H;const n=Math.round(Math.min(18,Math.max(10,(W*H)/85000)));orbs=Array.from({length:n},()=>({x:R()*W,y:R()*H,r:26+R()*54,vx:(-4+R()*8),vy:-3-R()*6,ph:R()*6.28,sp:0.35+R()*0.35,al:0.28+R()*0.36,si:Math.floor(R()*sprites.length)}));ribbons=[{y:0.30,amp:34,ph:0.4,sp:0.28,col:'rgba(242,184,162,0.065)',edge:'rgba(242,184,162,0.14)'},{y:0.56,amp:42,ph:2.1,sp:0.22,col:'rgba(224,116,144,0.06)',edge:'rgba(224,116,144,0.14)'},{y:0.78,amp:28,ph:4.0,sp:0.25,col:'rgba(251,213,220,0.045)',edge:'rgba(251,213,220,0.12)'}];}\nfunction draw(){g.clearRect(0,0,W,H);for(const rb of ribbons){const by=H*rb.y;g.beginPath();const step=28;for(let x=0;x<=W+step;x+=step){const y=by+Math.sin(x*0.0024+T*rb.sp+rb.ph)*rb.amp+Math.cos(x*0.0046-T*rb.sp*0.7+rb.ph)*(rb.amp*0.4);if(x===0)g.moveTo(x,y);else g.lineTo(x,y);}g.strokeStyle=rb.col;g.lineWidth=14;g.stroke();g.lineWidth=1.2;g.strokeStyle=rb.edge;g.stroke();}for(const o of orbs){const al=o.al*(0.7+0.3*Math.sin(T*o.sp+o.ph));g.globalAlpha=al;g.drawImage(sprites[o.si],o.x-o.r,o.y-o.r,o.r*2,o.r*2);}g.globalAlpha=1;if(ptr&&ptr.inside){g.globalAlpha=0.28;g.drawImage(sprites[0],ptr.x-72,ptr.y-72,144,144);g.globalAlpha=1;}}\nfunction step(dt){T+=dt;for(const o of orbs){o.x+=o.vx*dt;o.y+=o.vy*dt;if(o.y<-o.r)o.y=H+o.r;if(o.x<-o.r)o.x=W+o.r;if(o.x>W+o.r)o.x=-o.r;}}\nfunction loop(now){raf=requestAnimationFrame(loop);if(last&&now-last<36)return;const dt=last?Math.min((now-last)/1000,0.1):0;last=now;step(dt);draw();}\ninitScene();draw();if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nconst unResize=ctx.onResize?ctx.onResize(()=>{initScene();draw();}):null;\nconst unTheme=ctx.onTheme?ctx.onTheme(()=>{}):null;\nconst unPtr=ctx.onPointer?ctx.onPointer(p=>{ptr=p;}):null;\nctx.onCleanup(()=>{cancelAnimationFrame(raf);if(unResize)unResize();if(unTheme)unTheme();if(unPtr)unPtr();});"
+    },
+    "profileEffect": {
+      "id": "velvet-petals",
+      "name": "Velvet Petals",
+      "hint": "Softly floating rose petals, delicate minimal paper-heart outlines, and warm golden shimmer.",
+      "html": "<div class=\"wash\"></div><canvas id=\"c\"></canvas>",
+      "css": ".wash{position:absolute;inset:0;background:radial-gradient(ellipse at 76% 32%,rgba(242,184,162,.14),transparent 54%),radial-gradient(ellipse at 18% 72%,rgba(201,74,106,.12),transparent 52%);}canvas{position:absolute;inset:0;width:100%;height:100%;}@media (prefers-reduced-motion:reduce){.wash{animation:none;}}",
+      "js": "const R=ctx.rng('velvet-petals');const c=ctx.root.querySelector('#c'),g=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);let W=0,H=0,petals=[],hearts=[],glints=[],ptr=null,raf=0,last=0,T=0;\nfunction spawnPetal(p,edge){const d=0.55+R()*0.45;p.d=d;p.r=(3.4+R()*3.8)*d;p.vx=(-10-R()*12)*d;p.vy=(7+R()*10)*d;p.a=R()*6.28;p.va=(R()-0.5)*1.5;p.ph=R()*6.28;p.warm=R()<0.35;if(edge){p.x=R()*(W+H*0.8);p.y=-10-R()*16;}else{p.x=R()*W;p.y=R()*H;}}\nfunction layout(){W=ctx.w;H=ctx.h;c.width=W*dpr;c.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);const pn=Math.max(18,Math.min(32,Math.round(W/26)));petals=Array.from({length:pn},()=>{const p={};spawnPetal(p,false);return p;});const a=ctx.avoid;const openX=a&&W-a.x2>100?a.x2+26:W*0.52;const openW=Math.max(80,W-openX-24);hearts=[];for(let i=0;i<5;i++){const onLeft=i===0;const hx=onLeft?W*0.09:openX+((i-0.6)/4)*openW;const hy=H*(0.24+R()*0.52);hearts.push({x:hx,y:hy,s:(onLeft?6:7+R()*6),a:(R()-0.5)*0.32,ph:R()*6.28,al:onLeft?0.16:0.20+R()*0.18,gold:i%2===1});}const gn=Math.max(14,Math.min(24,Math.round(W/34)));glints=Array.from({length:gn},()=>({x:R()*W,y:R()*H,r:1.4+R()*1.8,ph:R()*6.28,sp:1.0+R()*0.9}));}\nfunction drawPetal(p,al){g.save();g.translate(p.x+Math.sin(T*1.1+p.ph)*5*p.d,p.y);g.rotate(p.a);const r=p.r;g.fillStyle=p.warm?'rgba(242,184,162,'+al.toFixed(3)+')':'rgba(216,92,126,'+al.toFixed(3)+')';g.beginPath();g.moveTo(0,-r*0.9);g.bezierCurveTo(r*0.85,-r*0.5,r*0.75,r*0.65,0,r);g.bezierCurveTo(-r*0.75,r*0.65,-r*0.85,-r*0.5,0,-r*0.9);g.fill();g.restore();}\nfunction drawHeart(h){const bob=Math.sin(T*0.85+h.ph)*3.5;const s=h.s;g.save();g.translate(h.x,h.y+bob);g.rotate(h.a+Math.sin(T*0.55+h.ph)*0.07);g.beginPath();g.moveTo(0,s*0.85);g.bezierCurveTo(-s*1.2,s*0.1,-s*1.15,-s*0.85,-s*0.48,-s*0.85);g.bezierCurveTo(-s*0.12,-s*0.85,0,-s*0.42,0,-s*0.32);g.bezierCurveTo(0,-s*0.42,s*0.12,-s*0.85,s*0.48,-s*0.85);g.bezierCurveTo(s*1.15,-s*0.85,s*1.2,s*0.1,0,s*0.85);g.closePath();g.strokeStyle=h.gold?'rgba(242,184,162,'+h.al.toFixed(3)+')':'rgba(251,213,220,'+h.al.toFixed(3)+')';g.lineWidth=1;g.stroke();g.restore();}\nfunction draw(){g.clearRect(0,0,W,H);const a=ctx.avoid;for(const h of hearts)drawHeart(h);for(const gl of glints){let al=0.10+0.26*Math.max(0,Math.sin(T*gl.sp+gl.ph));if(a&&gl.x>a.x1&&gl.x<a.x2&&gl.y>a.y1&&gl.y<a.y2)al*=0.55;if(ptr&&ptr.inside){const d=Math.hypot(gl.x-ptr.x,gl.y-ptr.y);if(d<75)al=Math.min(0.85,al+(1-d/75)*0.32);}g.fillStyle='rgba(247,212,180,'+al.toFixed(3)+')';const r=gl.r;g.beginPath();g.moveTo(gl.x,gl.y-r);g.lineTo(gl.x+r*0.32,gl.y-r*0.32);g.lineTo(gl.x+r,gl.y);g.lineTo(gl.x+r*0.32,gl.y+r*0.32);g.lineTo(gl.x,gl.y+r);g.lineTo(gl.x-r*0.32,gl.y+r*0.32);g.lineTo(gl.x-r,gl.y);g.lineTo(gl.x-r*0.32,gl.y-r*0.32);g.closePath();g.fill();}for(const p of petals){let al=0.22+0.30*p.d;if(a&&p.x>a.x1&&p.x<a.x2&&p.y>a.y1&&p.y<a.y2)al*=0.62;drawPetal(p,al);}}\nfunction step(dt){T+=dt;for(const p of petals){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=p.va*dt;if(ptr&&ptr.inside){const dx=p.x-ptr.x,dy=p.y-ptr.y,d=Math.hypot(dx,dy);if(d<70&&d>1){p.x+=(dx/d)*14*dt;p.y+=(dy/d)*10*dt;}}if(p.y>H+12||p.x<-14)spawnPetal(p,true);}}\nfunction loop(now){raf=requestAnimationFrame(loop);if(last&&now-last<36)return;const dt=last?Math.min((now-last)/1000,0.1):0;last=now;step(dt);draw();}\nlayout();draw();if(!ctx.reducedMotion)raf=requestAnimationFrame(loop);\nconst unResize=ctx.onResize?ctx.onResize(()=>{layout();draw();}):null;\nconst unTheme=ctx.onTheme?ctx.onTheme(()=>{}):null;\nconst unPtr=ctx.onPointer?ctx.onPointer(p=>{ptr=p;}):null;\nctx.onCleanup(()=>{cancelAnimationFrame(raf);if(unResize)unResize();if(unTheme)unTheme();if(unPtr)unPtr();});"
+    }
+  }
+}
