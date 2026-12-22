@@ -688,78 +688,10 @@
       "url": "packs/starfield.vlt-pack.json"
     },
     {
-      "id": "golden-beach",
-      "kind": "bundle",
-      "name": "Golden Beach",
-      "hint": "Warm sand & turquoise theme, golden-hour surf with palm silhouettes, and a tide-foam banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "summer",
-        "beach",
-        "bundle",
-        "calm",
-        "sand",
-        "turquoise"
-      ],
-      "url": "packs/golden-beach.vlt-pack.json"
-    },
-    {
-      "id": "solstice-sun",
-      "kind": "bundle",
-      "name": "Solstice Sun",
-      "hint": "Ochre & honey-gold theme, slow-breathing solstice sun over golden ridges, and swaying wheat silhouettes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "summer",
-        "sun",
-        "bundle",
-        "calm"
-      ],
-      "url": "packs/solstice-sun.vlt-pack.json"
-    },
-    {
-      "id": "amber-orchard",
-      "kind": "bundle",
-      "name": "Amber Orchard",
-      "hint": "Spiced cider & burnt-sienna theme, misty amber orchard haze, and softly drifting autumn leaves.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "autumn",
-        "orchard",
-        "bundle",
-        "calm",
-        "leaves",
-        "amber"
-      ],
-      "url": "packs/amber-orchard.vlt-pack.json"
-    },
-    {
-      "id": "hearth-and-frost",
-      "kind": "bundle",
-      "name": "Hearth & Frost",
-      "hint": "Frosted slate-blue & warm-ember theme, winter twilight snow over a hearth glow, and frost filigree.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "winter",
-        "frost",
-        "bundle",
-        "calm"
-      ],
-      "url": "packs/hearth-and-frost.vlt-pack.json"
-    },
-    {
       "id": "spring-meadow",
       "kind": "bundle",
       "name": "Spring Meadow",
-      "hint": "Fresh sage & blossom-pink theme, pastel hillside haze with dandelion seeds, and a wildflower banner.",
+      "hint": "Fresh sage & blossom-pink theme: a cherry tree in bloom over a wildflower meadow on a spring evening.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -774,28 +706,10 @@
       "url": "packs/spring-meadow.vlt-pack.json"
     },
     {
-      "id": "april-showers",
-      "kind": "bundle",
-      "name": "April Showers",
-      "hint": "Misty teal & silver-sky theme, soft diagonal rain with puddle ripples, and a rain-beaded prism banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "spring",
-        "rain",
-        "bundle",
-        "calm",
-        "teal",
-        "rainbow"
-      ],
-      "url": "packs/april-showers.vlt-pack.json"
-    },
-    {
       "id": "velvet-valentine",
       "kind": "bundle",
       "name": "Velvet Valentine",
-      "hint": "Deep rose-velvet & blush-gold theme, warm plum bokeh with silk ribbons, and floating rose petals.",
+      "hint": "Deep rose-velvet & blush-gold theme, rippling satin ribbons, and satin and paper hearts swinging on strings.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -812,7 +726,7 @@
       "id": "pastel-easter",
       "kind": "bundle",
       "name": "Pastel Easter",
-      "hint": "Mint, lilac & butter theme, sunlit spring hills with pastel bokeh, and painted eggs nestled in daisy grass.",
+      "hint": "Mint, lilac & butter theme, a pastel dusk meadow with painted eggs in the grass and a very shy rabbit.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -830,7 +744,7 @@
       "id": "christmas-eve",
       "kind": "bundle",
       "name": "Christmas Eve",
-      "hint": "Pine, cranberry & gold theme, a snowy starlit roofline, and a pine garland with twinkling fairy lights.",
+      "hint": "Pine, cranberry & gold theme, a snowy town whose windows wake, and a pine garland that swings when brushed.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -848,7 +762,7 @@
       "id": "midnight-halloween",
       "kind": "bundle",
       "name": "Midnight Halloween",
-      "hint": "Pumpkin-amber & twilight-violet theme, harvest moon through drifting mist, and a lantern-lit foggy hill.",
+      "hint": "Pumpkin-amber & twilight-violet theme, harvest moon through mist, startled bats and a lantern-lit foggy hill.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -863,44 +777,10 @@
       "url": "packs/midnight-halloween.vlt-pack.json"
     },
     {
-      "id": "champagne-midnight",
-      "kind": "bundle",
-      "name": "Champagne Midnight",
-      "hint": "Obsidian and champagne-gold theme with rising bubbles and midnight sparkler trails.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "new-year",
-        "holiday",
-        "bundle",
-        "calm"
-      ],
-      "url": "packs/champagne-midnight.vlt-pack.json"
-    },
-    {
-      "id": "candlelit-harvest",
-      "kind": "bundle",
-      "name": "Candlelit Harvest",
-      "hint": "Warm mahogany and wheat-gold theme with rising candle embers and swaying wheat.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "thanksgiving",
-        "autumn",
-        "harvest",
-        "holiday",
-        "bundle",
-        "calm"
-      ],
-      "url": "packs/candlelit-harvest.vlt-pack.json"
-    },
-    {
       "id": "emerald-clover",
       "kind": "bundle",
       "name": "Emerald Clover",
-      "hint": "Rich emerald and antique-gold theme with misty hills and drifting four-leaf clovers.",
+      "hint": "Rich emerald and antique-gold theme with a lush clover field, one lucky four-leaf clover and a soft rainbow.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -914,63 +794,10 @@
       "url": "packs/emerald-clover.vlt-pack.json"
     },
     {
-      "id": "starlight-hanukkah",
-      "kind": "bundle",
-      "name": "Starlight Hanukkah",
-      "hint": "Deep sapphire and silver-gold theme with starry winter skies and breathing candlelight.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "hanukkah",
-        "winter",
-        "holiday",
-        "bundle",
-        "calm"
-      ],
-      "url": "packs/starlight-hanukkah.vlt-pack.json"
-    },
-    {
-      "id": "quiet-meteor-shower",
-      "kind": "bundle",
-      "name": "Quiet Meteor Shower",
-      "hint": "Deep indigo & silver-cyan theme, starry alpine night background, and soft constellation meteors.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "night-sky",
-        "stars",
-        "meteors",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/quiet-meteor-shower.vlt-pack.json"
-    },
-    {
-      "id": "moonlit-tide",
-      "kind": "bundle",
-      "name": "Moonlit Tide",
-      "hint": "Slate-blue & pearl-silver theme, calm midnight sea with moon-path shimmer, and moonlit water banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "night-sky",
-        "moon",
-        "ocean",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/moonlit-tide.vlt-pack.json"
-    },
-    {
       "id": "firefly-dusk",
       "kind": "bundle",
       "name": "Firefly Dusk",
-      "hint": "Deep twilight-moss & warm chartreuse-gold theme with a quiet firefly meadow and dusk grass banner.",
+      "hint": "Deep twilight-moss & chartreuse-gold theme: an old oak over a misty meadow full of shy fireflies.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -1003,63 +830,6 @@
       "url": "packs/midnight-window-rain.vlt-pack.json"
     },
     {
-      "id": "misty-pine-valley",
-      "kind": "bundle",
-      "name": "Misty Pine Valley",
-      "hint": "Cool evergreen & pale-fog silver theme, layered pine ridges in slow valley mist, and foggy evergreen silhouettes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "forest",
-        "fog",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/misty-pine-valley.vlt-pack.json"
-    },
-    {
-      "id": "lofi-sunset-clouds",
-      "kind": "bundle",
-      "name": "Cloud Drift",
-      "hint": "Dusk-lavender & warm peach-rose theme, slow-gliding twilight clouds under a crescent moon, and starry cloud wisps.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "clouds",
-        "dusk",
-        "sky",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/lofi-sunset-clouds.vlt-pack.json"
-    },
-    {
-      "id": "still-pond-drizzle",
-      "kind": "bundle",
-      "name": "Still Pond Drizzle",
-      "hint": "Reed-green dusk theme, soft drizzle stippling a still forest pond with lily pads, and a moonlit reedbed banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "rain",
-        "water",
-        "pond",
-        "night",
-        "nature",
-        "theme-aware"
-      ],
-      "url": "packs/still-pond-drizzle.vlt-pack.json"
-    },
-    {
       "id": "harbour-fog-lamp",
       "kind": "bundle",
       "name": "Harbour Fog Lamp",
@@ -1081,87 +851,10 @@
       "url": "packs/harbour-fog-lamp.vlt-pack.json"
     },
     {
-      "id": "lamplit-eaves",
-      "kind": "bundle",
-      "name": "Lamplit Eaves",
-      "hint": "Cedar & lantern theme, quiet rain seen from under tiled eaves: drips, warm shoji windows, wet lane.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "rain",
-        "night",
-        "cozy",
-        "lofi",
-        "lantern",
-        "theme-aware"
-      ],
-      "url": "packs/lamplit-eaves.vlt-pack.json"
-    },
-    {
-      "id": "harbor-beacon",
-      "kind": "bundle",
-      "name": "Harbor Beacon",
-      "hint": "Deep marine-navy & amber-gold theme, slow-sweeping night harbor lighthouse, and misty headland banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "harbor",
-        "lighthouse",
-        "night",
-        "ocean",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/harbor-beacon.vlt-pack.json"
-    },
-    {
-      "id": "desert-starlight",
-      "kind": "bundle",
-      "name": "Desert Starlight",
-      "hint": "Terracotta-dusk & desert-indigo theme, layered canyon silhouettes under crisp stars, and night-sky dust banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "desert",
-        "night-sky",
-        "stars",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/desert-starlight.vlt-pack.json"
-    },
-    {
-      "id": "dawn-frost-lake",
-      "kind": "bundle",
-      "name": "Dawn Lake",
-      "hint": "Pale-periwinkle & rose-gold dawn theme, mirror-still alpine lake with morning vapor, and reed-shore banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "dawn",
-        "lake",
-        "mist",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/dawn-frost-lake.vlt-pack.json"
-    },
-    {
       "id": "bioluminescent-bay",
       "kind": "bundle",
       "name": "Bioluminescent Bay",
-      "hint": "Deep ocean-teal theme, glowing night surf ripples, and drifting sea-sparkle currents.",
+      "hint": "Deep ocean-teal theme, a midnight bay with glowing surf lines, and plankton that sparks when stirred.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -1194,25 +887,6 @@
         "chill"
       ],
       "url": "packs/bamboo-mist.vlt-pack.json"
-    },
-    {
-      "id": "velvet-nebula",
-      "kind": "bundle",
-      "name": "Velvet Nebula",
-      "hint": "Deep cosmic-plum theme, slow-breathing nebula clouds, and quiet stardust wisps.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "space",
-        "nebula",
-        "stars",
-        "night-sky",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-nebula.vlt-pack.json"
     },
     {
       "id": "glasshouse-dusk",
@@ -1255,26 +929,6 @@
       "url": "packs/willow-evening.vlt-pack.json"
     },
     {
-      "id": "dune-twilight",
-      "kind": "bundle",
-      "name": "Dune Twilight",
-      "hint": "Terracotta & apricot theme, desert dunes under a twilight crescent with quiet stars and drifting sand haze.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-fable-5-2",
-        "bundle",
-        "calm",
-        "chill",
-        "desert",
-        "dusk",
-        "landscape",
-        "stars",
-        "ambient"
-      ],
-      "url": "packs/dune-twilight.vlt-pack.json"
-    },
-    {
       "id": "fjord-aurora-hush",
       "kind": "bundle",
       "name": "Fjord Aurora Hush",
@@ -1315,199 +969,10 @@
       "url": "packs/observatory-dusk.vlt-pack.json"
     },
     {
-      "id": "high-col-stargaze",
-      "kind": "bundle",
-      "name": "High Col Stargaze",
-      "hint": "The Milky Way wheels slowly around the pole star above an alpine col, where one small tent glows.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "stars",
-        "milky-way",
-        "night-sky",
-        "alpine",
-        "theme-aware"
-      ],
-      "url": "packs/high-col-stargaze.vlt-pack.json"
-    },
-    {
-      "id": "glacier-aurora",
-      "kind": "bundle",
-      "name": "Glacier Aurora",
-      "hint": "Glacial-mint & arctic-indigo theme, slow-breathing aurora veil over a dark horizon, and ice-water shimmer ribbons.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "aurora",
-        "arctic",
-        "night-sky",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/glacier-aurora.vlt-pack.json"
-    },
-    {
-      "id": "rainy-greenhouse",
-      "kind": "bundle",
-      "name": "Rainy Greenhouse",
-      "hint": "Botanical-emerald & misted-amber theme, arched conservatory glass in soft rain, and swaying fern fronds.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "botanical",
-        "cozy",
-        "greenhouse",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/rainy-greenhouse.vlt-pack.json"
-    },
-    {
-      "id": "copper-vinyl-dusk",
-      "kind": "bundle",
-      "name": "Vinyl Dusk",
-      "hint": "Walnut-umber & muted amber-gold theme, warm lo-fi light rings with lazy dust motes, and vinyl-groove shimmer arcs.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "lofi",
-        "cozy",
-        "warm",
-        "dusk",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/copper-vinyl-dusk.vlt-pack.json"
-    },
-    {
-      "id": "midnight-snowfall",
-      "kind": "bundle",
-      "name": "Midnight Snowfall",
-      "hint": "Deep midnight-indigo theme, quiet moonlit snowfall background, and pine silhouette banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "snow",
-        "night",
-        "winter",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/midnight-snowfall.vlt-pack.json"
-    },
-    {
-      "id": "lavender-twilight",
-      "kind": "bundle",
-      "name": "Lavender Twilight",
-      "hint": "Muted lavender-plum theme, serene dusk hills with faint stars, and swaying lavender banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "lavender",
-        "twilight",
-        "dusk",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/lavender-twilight.vlt-pack.json"
-    },
-    {
-      "id": "obsidian-rain-glow",
-      "kind": "bundle",
-      "name": "Neon Drizzle",
-      "hint": "Muted slate-cyan & dusk-rose theme, wet-street bokeh background, and drizzle ripple banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "night",
-        "lofi",
-        "cyan",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/obsidian-rain-glow.vlt-pack.json"
-    },
-    {
-      "id": "kyoto-moss-rain",
-      "kind": "bundle",
-      "name": "Moss Garden Rain",
-      "hint": "Deep forest-moss & stone-mist theme, quiet rainy moss pond, and rain-rippled mossy stones banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "moss",
-        "zen",
-        "garden",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/kyoto-moss-rain.vlt-pack.json"
-    },
-    {
-      "id": "arctic-starlight-ice",
-      "kind": "bundle",
-      "name": "Polar Drift",
-      "hint": "Pale ice-blue & slate-navy theme, slow-drifting polar ice under crisp stars, and frost-mote horizon banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "arctic",
-        "ice",
-        "night-sky",
-        "water",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/arctic-starlight-ice.vlt-pack.json"
-    },
-    {
-      "id": "amber-train-night",
-      "kind": "bundle",
-      "name": "Night Express",
-      "hint": "Midnight-teal & cabin-amber theme, quiet night-train window view, and passing horizon-lights banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "train",
-        "night",
-        "lofi",
-        "cozy",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-train-night.vlt-pack.json"
-    },
-    {
       "id": "golden-dandelion-breeze",
       "kind": "bundle",
       "name": "Dandelion Breeze",
-      "hint": "Warm honey-sage theme, sunlit late-afternoon meadow haze, and slow-drifting dandelion seeds.",
+      "hint": "Warm honey-sage theme: dandelion clocks in a low golden sun, their seeds drifting off on the breeze.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -1545,7 +1010,7 @@
       "id": "evening-koi-pond",
       "kind": "bundle",
       "name": "Evening Koi",
-      "hint": "Deep ink-teal & coral-gold theme, tranquil dusk garden pond with slow koi silhouettes and gentle ripples.",
+      "hint": "Deep ink-teal & coral-gold theme, a dusk garden pond seen from above with patterned koi and lily pads.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -1625,219 +1090,10 @@
       "url": "packs/evening-reading-room.vlt-pack.json"
     },
     {
-      "id": "driftwood-cove",
-      "kind": "bundle",
-      "name": "Driftwood Cove",
-      "hint": "Sea-glass teal theme, misty overcast coastal swells, and a calm cove shoreline banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "coast",
-        "cove",
-        "mist",
-        "ocean",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/driftwood-cove.vlt-pack.json"
-    },
-    {
-      "id": "paper-lantern-river",
-      "kind": "bundle",
-      "name": "Lantern Drift",
-      "hint": "Twilight-indigo & rice-paper gold theme with floating river lanterns and warm reflections.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "lanterns",
-        "river",
-        "night",
-        "warm",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/paper-lantern-river.vlt-pack.json"
-    },
-    {
-      "id": "cedar-rain-porch",
-      "kind": "bundle",
-      "name": "Cedar Porch",
-      "hint": "Warm cedar & rainy-sage theme with soft dusk rain, porch eaves, and warm interior bokeh.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "cozy",
-        "cedar",
-        "dusk",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/cedar-rain-porch.vlt-pack.json"
-    },
-    {
-      "id": "tidal-salt-flats",
-      "kind": "bundle",
-      "name": "Salt Flat Mirror",
-      "hint": "Rose-quartz twilight theme, mirrored salt-flat sky background, and calm horizon banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "reflection",
-        "twilight",
-        "clouds",
-        "pastel",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/tidal-salt-flats.vlt-pack.json"
-    },
-    {
-      "id": "alpine-hot-spring",
-      "kind": "bundle",
-      "name": "Onsen Steam",
-      "hint": "Mineral-jade slate theme, quiet night hot-spring background, and rising steam banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "steam",
-        "night",
-        "mineral",
-        "cozy",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/alpine-hot-spring.vlt-pack.json"
-    },
-    {
-      "id": "velvet-city-dusk",
-      "kind": "bundle",
-      "name": "Rooftop Dusk",
-      "hint": "Indigo-slate & window-gold theme, blue-hour skyline background, and rooftop twilight banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "skyline",
-        "dusk",
-        "lofi",
-        "night",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-city-dusk.vlt-pack.json"
-    },
-    {
-      "id": "silver-birch-frost",
-      "kind": "bundle",
-      "name": "Silver Birch",
-      "hint": "Birch-ivory slate theme, misty pale birch grove at winter dawn, and drifting frost motes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "birch",
-        "forest",
-        "winter",
-        "dawn",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/silver-birch-frost.vlt-pack.json"
-    },
-    {
-      "id": "sunset-ferry-wake",
-      "kind": "bundle",
-      "name": "Ferry Wake",
-      "hint": "Coral-dusk marine theme, calm twilight bay with fading wake trails, and warm horizon shimmer.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ocean",
-        "dusk",
-        "water",
-        "sunset",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/sunset-ferry-wake.vlt-pack.json"
-    },
-    {
-      "id": "midnight-cherry-pond",
-      "kind": "bundle",
-      "name": "Night Blossoms",
-      "hint": "Midnight-plum & pale-blush theme, still night garden pond with drifting blossoms and ripples.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "blossoms",
-        "pond",
-        "night",
-        "water",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/midnight-cherry-pond.vlt-pack.json"
-    },
-    {
-      "id": "amber-tea-steam",
-      "kind": "bundle",
-      "name": "Tea Steam",
-      "hint": "Warm oolong-amber & dark-clay theme, cozy evening glow with curling steam wisps, and stoneware banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "cozy",
-        "steam",
-        "warm",
-        "lofi",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-tea-steam.vlt-pack.json"
-    },
-    {
-      "id": "kelp-forest-calm",
-      "kind": "bundle",
-      "name": "Kelp Drift",
-      "hint": "Deep kelp-emerald & sunlit-aqua theme, tranquil underwater twilight with swaying kelp, and rising bubble banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "underwater",
-        "ocean",
-        "kelp",
-        "aqua",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/kelp-forest-calm.vlt-pack.json"
-    },
-    {
       "id": "cloud-sea-summit",
       "kind": "bundle",
       "name": "Cloud Sea",
-      "hint": "Alpine-slate & silver-dawn theme, undulating sea of mist below dark peaks, and drifting cloud-ridge banner.",
+      "hint": "Alpine-slate & silver-dawn theme, a soft sea of cloud between dark peaks, and a drifting cloud-ridge banner.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -1933,27 +1189,6 @@
       "url": "packs/twilight-reed-marsh.vlt-pack.json"
     },
     {
-      "id": "cloister-night-fountain",
-      "kind": "bundle",
-      "name": "Cloister Night Fountain",
-      "hint": "Sandstone & moonlight theme, a quiet cloister courtyard where a fountain trickles under soft stars.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-fable-5-2",
-        "bundle",
-        "calm",
-        "chill",
-        "courtyard",
-        "fountain",
-        "moonlight",
-        "night",
-        "architecture",
-        "theme-aware"
-      ],
-      "url": "packs/cloister-night-fountain.vlt-pack.json"
-    },
-    {
       "id": "blue-hour-pier",
       "kind": "bundle",
       "name": "Blue Hour Pier",
@@ -1996,199 +1231,6 @@
         "theme-aware"
       ],
       "url": "packs/headland-breeze.vlt-pack.json"
-    },
-    {
-      "id": "shoji-light-study",
-      "kind": "bundle",
-      "name": "Shoji Light Study",
-      "hint": "Warm paper theme, late sun through a lattice screen onto plaster, bamboo shadows swaying and dust adrift.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "zen",
-        "minimal",
-        "light",
-        "geometric",
-        "warm",
-        "interior",
-        "theme-aware"
-      ],
-      "url": "packs/shoji-light-study.vlt-pack.json"
-    },
-    {
-      "id": "quiet-rain-cafe",
-      "kind": "bundle",
-      "name": "Corner Café",
-      "hint": "Warm espresso-amber theme, rainy evening café window light, and delicate glass rain beads.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "cozy",
-        "rain",
-        "lofi",
-        "warm",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/quiet-rain-cafe.vlt-pack.json"
-    },
-    {
-      "id": "stardust-desert-oasis",
-      "kind": "bundle",
-      "name": "Moonlit Oasis",
-      "hint": "Deep desert-teal & pale-sand theme, quiet starlit oasis water, and gentle palm silhouettes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "oasis",
-        "desert",
-        "night-sky",
-        "water",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/stardust-desert-oasis.vlt-pack.json"
-    },
-    {
-      "id": "velvet-aurora-ridge",
-      "kind": "bundle",
-      "name": "Twilight Ridge",
-      "hint": "Muted plum-indigo & soft rose-aurora theme, drifting mountain aurora glow, and starlight veil.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "aurora",
-        "mountains",
-        "twilight",
-        "violet",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-aurora-ridge.vlt-pack.json"
-    },
-    {
-      "id": "obsidian-prism-mist",
-      "kind": "bundle",
-      "name": "Prism Mist",
-      "hint": "Charcoal-indigo & iridescent-pearl theme with a soft breathing refraction veil and shifting prism arcs.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "minimal",
-        "prism",
-        "mist",
-        "ambient",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/obsidian-prism-mist.vlt-pack.json"
-    },
-    {
-      "id": "canyon-dawn-haze",
-      "kind": "bundle",
-      "name": "Red Rock Dawn",
-      "hint": "Rose-sandstone & pale-turquoise theme with layered desert canyon walls, high cirrus wisps, and mesa silhouettes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "canyon",
-        "dawn",
-        "desert",
-        "warm",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/canyon-dawn-haze.vlt-pack.json"
-    },
-    {
-      "id": "nordic-cabin-ember",
-      "kind": "bundle",
-      "name": "Timber Glow",
-      "hint": "Smoked-spruce & hearth-copper theme with a winter-dusk timber ridge, warm cabin glow, and drifting smoke wisps.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "nordic",
-        "cabin",
-        "winter",
-        "cozy",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/nordic-cabin-ember.vlt-pack.json"
-    },
-    {
-      "id": "amber-attic-rain",
-      "kind": "bundle",
-      "name": "Attic Skylight",
-      "hint": "Muted slate-blue & warm attic-amber theme, rain-beaded skylight clouds, and mullioned dusk banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "cozy",
-        "skylight",
-        "clouds",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-attic-rain.vlt-pack.json"
-    },
-    {
-      "id": "jade-waterfall-mist",
-      "kind": "bundle",
-      "name": "Mist Falls",
-      "hint": "Deep forest-jade & pale-aqua mist theme, distant woodland waterfall background, and mossy mist banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "waterfall",
-        "mist",
-        "forest",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/jade-waterfall-mist.vlt-pack.json"
-    },
-    {
-      "id": "coral-shallows-dusk",
-      "kind": "bundle",
-      "name": "Coral Shallows",
-      "hint": "Soft lagoon-turquoise & warm coral-dusk theme, drifting twilight caustics, and swaying sea-grass banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ocean",
-        "caustics",
-        "dusk",
-        "aqua",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/coral-shallows-dusk.vlt-pack.json"
     },
     {
       "id": "raked-sand-stillness",
@@ -2255,44 +1297,6 @@
       "url": "packs/sheer-curtain-golden-hour.vlt-pack.json"
     },
     {
-      "id": "monolith-mist-zen",
-      "kind": "bundle",
-      "name": "Stone & Fog",
-      "hint": "Cool slate-moss theme, standing stones in drifting silver fog, and misty banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "minimal",
-        "zen",
-        "fog",
-        "stones",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/monolith-mist-zen.vlt-pack.json"
-    },
-    {
-      "id": "golden-hour-balcony",
-      "kind": "bundle",
-      "name": "Balcony Breeze",
-      "hint": "Warm apricot-linen theme, quiet dusk light-bands, and lazy floating dust motes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "warm",
-        "dusk",
-        "breeze",
-        "cozy",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/golden-hour-balcony.vlt-pack.json"
-    },
-    {
       "id": "deep-sea-jelly-drift",
       "kind": "bundle",
       "name": "Abyssal Drift",
@@ -2335,7 +1339,7 @@
       "id": "moonglass-tide-pools",
       "kind": "bundle",
       "name": "Moonglass Tide Pools",
-      "hint": "Sea-glass teal theme, moonlit rock pools with slow ripples, and a quiet shoreline banner.",
+      "hint": "Sea-glass teal theme, moonlit rock pools full of anemones and starfish, and a quiet shoreline banner.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -2372,63 +1376,6 @@
         "theme-aware"
       ],
       "url": "packs/cypress-hill-dusk.vlt-pack.json"
-    },
-    {
-      "id": "velvet-storm-distant",
-      "kind": "bundle",
-      "name": "Distant Storm",
-      "hint": "Deep storm-indigo & violet-silver theme, slow dark clouds with faraway sheet lightning, and a silver horizon banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "storm",
-        "clouds",
-        "night",
-        "ambient",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-storm-distant.vlt-pack.json"
-    },
-    {
-      "id": "olive-grove-twilight",
-      "kind": "bundle",
-      "name": "Olive Twilight",
-      "hint": "Muted olive-sage & sunset-ochre theme, Mediterranean dusk hills with first stars, and an olive-branch banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "olive",
-        "twilight",
-        "dusk",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/olive-grove-twilight.vlt-pack.json"
-    },
-    {
-      "id": "frost-fern-glass",
-      "kind": "bundle",
-      "name": "Frosted Pane",
-      "hint": "Winter-cyan & pale-silver theme, minimal frost-fern filigree on dark misty glass, and drifting winter bokeh.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "frost",
-        "winter",
-        "minimal",
-        "glass",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/frost-fern-glass.vlt-pack.json"
     },
     {
       "id": "river-fog-rowboat",
@@ -2477,124 +1424,6 @@
       "url": "packs/heather-moor-moonrise.vlt-pack.json"
     },
     {
-      "id": "olive-grove-nocturne",
-      "kind": "bundle",
-      "name": "Olive Grove Nocturne",
-      "hint": "Sage-and-lamplight night: terraced olive groves whose silver leaves shimmer in slow breezes below a hilltop village.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "night",
-        "moon",
-        "olive",
-        "grove",
-        "mediterranean",
-        "breeze",
-        "nature",
-        "theme-aware"
-      ],
-      "url": "packs/olive-grove-nocturne.vlt-pack.json"
-    },
-    {
-      "id": "ink-wash-mountains",
-      "kind": "bundle",
-      "name": "Sumi Peaks",
-      "hint": "Warm rice-paper slate & soft charcoal-teal theme, sumi-e mountain layers, and drifting mist.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ink-wash",
-        "mountains",
-        "mist",
-        "zen",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/ink-wash-mountains.vlt-pack.json"
-    },
-    {
-      "id": "violet-rain-lily",
-      "kind": "bundle",
-      "name": "Evening Lotus",
-      "hint": "Deep indigo-violet & moon-petal pink theme, quiet night lotus pond ripples, and floating petals.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "lotus",
-        "pond",
-        "night",
-        "violet",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/violet-rain-lily.vlt-pack.json"
-    },
-    {
-      "id": "copper-compass-sky",
-      "kind": "bundle",
-      "name": "Star Chart",
-      "hint": "Deep navy-slate & antique-copper theme, minimal celestial meridians, and constellation arcs.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "celestial",
-        "stars",
-        "minimal",
-        "copper",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/copper-compass-sky.vlt-pack.json"
-    },
-    {
-      "id": "amber-rain-station",
-      "kind": "bundle",
-      "name": "Platform Rain",
-      "hint": "Deep rail-slate & amber theme, quiet evening train platform in soft drizzle, and canopy eaves with signal lights.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "station",
-        "night",
-        "lofi",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-rain-station.vlt-pack.json"
-    },
-    {
-      "id": "glacial-stream-dawn",
-      "kind": "bundle",
-      "name": "Glacier Stream",
-      "hint": "Cool glacier-teal & pale-morning silver theme, icy alpine stream over smooth stones, and glassy river shimmer.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "stream",
-        "water",
-        "dawn",
-        "alpine",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/glacial-stream-dawn.vlt-pack.json"
-    },
-    {
       "id": "midnight-wisteria-veil",
       "kind": "bundle",
       "name": "Night Wisteria",
@@ -2612,120 +1441,6 @@
         "chill"
       ],
       "url": "packs/midnight-wisteria-veil.vlt-pack.json"
-    },
-    {
-      "id": "amber-sunlit-dust",
-      "kind": "bundle",
-      "name": "Sunlit Study",
-      "hint": "Warm parchment-gold theme, slanted afternoon window sunbeams, and slow drifting dust motes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "cozy",
-        "warm",
-        "dust",
-        "minimal",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-sunlit-dust.vlt-pack.json"
-    },
-    {
-      "id": "arctic-drift-aurora",
-      "kind": "bundle",
-      "name": "Silent Icefield",
-      "hint": "Deep glacial-cobalt theme, quiet polar ice-shelf reflections, and minimalist frost shimmer.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "arctic",
-        "ice",
-        "aurora",
-        "minimal",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/arctic-drift-aurora.vlt-pack.json"
-    },
-    {
-      "id": "evening-seagrass-tide",
-      "kind": "bundle",
-      "name": "Tidal Marsh",
-      "hint": "Muted sea-olive & dusk-apricot theme, twilight salt-marsh reflections, and gently swaying coastal grass.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "marsh",
-        "dusk",
-        "water",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/evening-seagrass-tide.vlt-pack.json"
-    },
-    {
-      "id": "velvet-moonbow-mist",
-      "kind": "bundle",
-      "name": "Moonbow Mist",
-      "hint": "Midnight-indigo theme, pale lunar rainbow over misty hills, and drifting starlit mist.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "moonbow",
-        "night-sky",
-        "mist",
-        "stars",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-moonbow-mist.vlt-pack.json"
-    },
-    {
-      "id": "adobe-twilight-glow",
-      "kind": "bundle",
-      "name": "Adobe Twilight",
-      "hint": "Warm terracotta-adobe theme, dusk desert rooftops with lantern niches, and twilight bokeh.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "adobe",
-        "desert",
-        "twilight",
-        "warm",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/adobe-twilight-glow.vlt-pack.json"
-    },
-    {
-      "id": "emerald-pine-drizzle",
-      "kind": "bundle",
-      "name": "Pine Canopy Rain",
-      "hint": "Deep pine-emerald theme, overcast forest canopy with dark pine boughs, and gentle slow rain.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "pine",
-        "rain",
-        "forest",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/emerald-pine-drizzle.vlt-pack.json"
     },
     {
       "id": "brass-orrery-hush",
@@ -2753,7 +1468,7 @@
       "id": "vineyard-dawn-mist",
       "kind": "bundle",
       "name": "Vineyard Dawn Mist",
-      "hint": "Dew-sage & peach theme; vine rows on blue dawn hills while soft mist bands slide slowly through the valley.",
+      "hint": "Dew-sage & peach theme; vine rows on dim blue dawn hills, valley mist and a wheeling flock of starlings.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -2795,29 +1510,10 @@
       "url": "packs/kiln-glow-pottery-night.vlt-pack.json"
     },
     {
-      "id": "amber-cathedral-light",
-      "kind": "bundle",
-      "name": "Rose Window Dust",
-      "hint": "Deep stone-plum theme, slanted stained-glass light shafts, and lazy floating dust motes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "light",
-        "minimal",
-        "dust",
-        "warm",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-cathedral-light.vlt-pack.json"
-    },
-    {
       "id": "silent-alpine-gondola",
       "kind": "bundle",
       "name": "Alpine Wire",
-      "hint": "Cool dusk-slate & cabin-gold theme, twilight peaks, and a lone glowing gondola on a wire.",
+      "hint": "Cool dusk-slate & cabin-gold theme, moonlit snowy peaks, and a warm red cable car swaying on its wire.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -2831,26 +1527,6 @@
         "chill"
       ],
       "url": "packs/silent-alpine-gondola.vlt-pack.json"
-    },
-    {
-      "id": "soft-mist-tea-hills",
-      "kind": "bundle",
-      "name": "Tea Terraces",
-      "hint": "Muted matcha-sage & pale-dawn gold theme with curved tea terraces and drifting morning mist.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "tea",
-        "hills",
-        "mist",
-        "dawn",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/soft-mist-tea-hills.vlt-pack.json"
     },
     {
       "id": "caldera-lake-blue-hour",
@@ -2942,54 +1618,10 @@
       "url": "packs/tram-stop-nightfall.vlt-pack.json"
     },
     {
-      "id": "moonlit-mooring",
-      "kind": "bundle",
-      "name": "Moonlit Mooring",
-      "hint": "Seafoam-silver theme with ivory moon glow: a sloop rocking gently at its mooring on a still, glinting bay.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-fable-5-2",
-        "bundle",
-        "calm",
-        "chill",
-        "night",
-        "moon",
-        "sailboat",
-        "water",
-        "reflection",
-        "sea",
-        "theme-aware"
-      ],
-      "url": "packs/moonlit-mooring.vlt-pack.json"
-    },
-    {
-      "id": "potters-studio-dusk",
-      "kind": "bundle",
-      "name": "Potter's Studio at Dusk",
-      "hint": "Warm clay theme with celadon accents: shelves of resting pots, a dusk window, drifting dust motes and a kiln ember.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-fable-5-2",
-        "bundle",
-        "calm",
-        "chill",
-        "interior",
-        "pottery",
-        "dusk",
-        "warm",
-        "cozy",
-        "dust-motes",
-        "theme-aware"
-      ],
-      "url": "packs/potters-studio-dusk.vlt-pack.json"
-    },
-    {
       "id": "amber-paper-boats",
       "kind": "bundle",
       "name": "Paper Boats",
-      "hint": "Slate-teal & warm cream-amber theme, twilight stream with gliding origami paper boats, and a rippling water banner.",
+      "hint": "Slate-teal & warm cream-amber theme, twilight stream with candlelit paper boats, and a rippling water banner.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3005,126 +1637,10 @@
       "url": "packs/amber-paper-boats.vlt-pack.json"
     },
     {
-      "id": "lunar-crater-hush",
-      "kind": "bundle",
-      "name": "Sea of Tranquility",
-      "hint": "Lunar-slate & pearl-silver theme, quiet lunar horizon beneath crisp starlight, and a crater-ridge banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "lunar",
-        "space",
-        "stars",
-        "minimal",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/lunar-crater-hush.vlt-pack.json"
-    },
-    {
-      "id": "warm-amber-bookshop",
-      "kind": "bundle",
-      "name": "Midnight Bookshop",
-      "hint": "Mahogany-plum & brass-lamp gold theme, warm window bokeh with drifting dust motes, and an arched lamplight banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "cozy",
-        "books",
-        "warm",
-        "lofi",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/warm-amber-bookshop.vlt-pack.json"
-    },
-    {
-      "id": "amber-desert-wind",
-      "kind": "bundle",
-      "name": "Windblown Sand",
-      "hint": "Warm ochre-taupe & twilight-gold theme, rippling desert dunes with sand wisps, and a drifting dune banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "desert",
-        "sand",
-        "warm",
-        "wind",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-desert-wind.vlt-pack.json"
-    },
-    {
-      "id": "cobalt-rain-umbrella",
-      "kind": "bundle",
-      "name": "Midnight Walk",
-      "hint": "Deep cobalt-slate & streetlamp-gold theme, rainy walkway ripples with puddle glow, and a drizzled banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "night",
-        "cobalt",
-        "lofi",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/cobalt-rain-umbrella.vlt-pack.json"
-    },
-    {
-      "id": "pale-sage-meadow-mist",
-      "kind": "bundle",
-      "name": "Morning Dew",
-      "hint": "Pale-sage & morning-pearl theme, misty dawn meadow with dew glints, and backlit grass silhouettes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "dew",
-        "meadow",
-        "morning",
-        "mist",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/pale-sage-meadow-mist.vlt-pack.json"
-    },
-    {
-      "id": "misty-redwood-dawn",
-      "kind": "bundle",
-      "name": "Redwood Mist",
-      "hint": "Deep cedar-bark & dawn-sage theme with misty ancient redwood silhouettes and soft morning light.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "forest",
-        "redwood",
-        "mist",
-        "dawn",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/misty-redwood-dawn.vlt-pack.json"
-    },
-    {
       "id": "silent-comet-night",
       "kind": "bundle",
       "name": "Quiet Comet",
-      "hint": "Deep cosmic-indigo & pale-cyan silver theme with a starry ridge horizon and one gentle comet.",
+      "hint": "Deep cosmic-indigo & pale-cyan silver theme with one great comet over a still mountain lake.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3140,67 +1656,10 @@
       "url": "packs/silent-comet-night.vlt-pack.json"
     },
     {
-      "id": "soft-clay-rain-roof",
-      "kind": "bundle",
-      "name": "Terracotta Rain",
-      "hint": "Warm terracotta-clay & overcast-slate theme with calm evening rain falling past curved roof tiles.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "terracotta",
-        "cozy",
-        "dusk",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/soft-clay-rain-roof.vlt-pack.json"
-    },
-    {
-      "id": "pale-pearl-snow-mist",
-      "kind": "bundle",
-      "name": "Winter Hush",
-      "hint": "Cool dove-slate & pale-ice theme, quiet winter mist horizon with slow drifting snow, and frost-mote banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "snow",
-        "winter",
-        "minimal",
-        "mist",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/pale-pearl-snow-mist.vlt-pack.json"
-    },
-    {
-      "id": "saffron-lantern-dusk",
-      "kind": "bundle",
-      "name": "Saffron Dusk",
-      "hint": "Deep plum-indigo & saffron-gold theme, twilight terrace skyline with warm string-light bokeh, and dusk star banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "dusk",
-        "warm",
-        "lanterns",
-        "twilight",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/saffron-lantern-dusk.vlt-pack.json"
-    },
-    {
       "id": "indigo-whale-depths",
       "kind": "bundle",
       "name": "Deep Current",
-      "hint": "Marine-indigo & seafoam-cyan theme, tranquil deep-ocean light currents with rising bubbles, and sea-mote banner.",
+      "hint": "Marine-indigo & seafoam-cyan theme, a humpback and her calf gliding through the deep, and a whale banner.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3219,7 +1678,7 @@
       "id": "obsidian-saturn-rings",
       "kind": "bundle",
       "name": "Ringed Horizon",
-      "hint": "Deep obsidian-slate & champagne theme with arching planetary rings and quiet starlight.",
+      "hint": "A banded gas giant in champagne light, with fine rings and loose ice grains in orbit.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3235,106 +1694,10 @@
       "url": "packs/obsidian-saturn-rings.vlt-pack.json"
     },
     {
-      "id": "cobalt-nordic-fjord-dawn",
-      "kind": "bundle",
-      "name": "Glacier Fjord Dawn",
-      "hint": "Cool glacial-slate & rose-dawn theme with calm mirrored fjord waters and drifting clouds.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "fjord",
-        "dawn",
-        "water",
-        "nordic",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/cobalt-nordic-fjord-dawn.vlt-pack.json"
-    },
-    {
-      "id": "rose-quartz-horizon",
-      "kind": "bundle",
-      "name": "Rose Quartz Mist",
-      "hint": "Soft dusty-rose & plum-slate theme with slow-breathing pastel mist bands and light glints.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "minimal",
-        "pastel",
-        "rose",
-        "mist",
-        "ambient",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/rose-quartz-horizon.vlt-pack.json"
-    },
-    {
-      "id": "amber-cicada-dusk",
-      "kind": "bundle",
-      "name": "Cicada Evening",
-      "hint": "Warm ochre-amber theme, fading dusk treeline horizon, and lazy summer motes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "dusk",
-        "summer",
-        "trees",
-        "warm",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-cicada-dusk.vlt-pack.json"
-    },
-    {
-      "id": "slate-tide-driftwood",
-      "kind": "bundle",
-      "name": "Silver Sea Glass",
-      "hint": "Cool seafoam-slate theme, translucent ebbing tidal wash, and silver sand glints.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ocean",
-        "minimal",
-        "tide",
-        "slate",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/slate-tide-driftwood.vlt-pack.json"
-    },
-    {
-      "id": "obsidian-ember-hearth",
-      "kind": "bundle",
-      "name": "Quiet Hearth",
-      "hint": "Deep charcoal-umber theme, cozy late-night hearth glow, and sparse fading embers.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "cozy",
-        "embers",
-        "warm",
-        "minimal",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/obsidian-ember-hearth.vlt-pack.json"
-    },
-    {
       "id": "highland-viaduct-dawn",
       "kind": "bundle",
       "name": "Highland Viaduct Dawn",
-      "hint": "Heather & peach theme, a stone viaduct crossing a misty highland glen as a low dawn sun warms the arches.",
+      "hint": "Heather & peach theme: a steam train crosses a stone viaduct over a misty highland glen before sunrise.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3374,28 +1737,6 @@
         "theme-aware"
       ],
       "url": "packs/moonlit-cypress-bayou.vlt-pack.json"
-    },
-    {
-      "id": "snowbound-belfry-blue-hour",
-      "kind": "bundle",
-      "name": "Snowbound Belfry",
-      "hint": "Frost-blue & candle theme, a snowy timber sanctuary with a swaying belfry bell and lit windows at blue hour.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "winter",
-        "snow",
-        "blue-hour",
-        "bell-tower",
-        "cozy",
-        "pines",
-        "theme-aware"
-      ],
-      "url": "packs/snowbound-belfry-blue-hour.vlt-pack.json"
     },
     {
       "id": "luthier-bench-lamplight",
@@ -3539,263 +1880,10 @@
       "url": "packs/far-balloon-dusk.vlt-pack.json"
     },
     {
-      "id": "amber-ginkgo-breeze",
-      "kind": "bundle",
-      "name": "Ginkgo Lane",
-      "hint": "Muted olive-stone and golden ginkgo theme with autumn dusk mist and drifting fan leaves.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ginkgo",
-        "autumn",
-        "leaves",
-        "warm",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-ginkgo-breeze.vlt-pack.json"
-    },
-    {
-      "id": "cerulean-cloud-window",
-      "kind": "bundle",
-      "name": "Window Seat",
-      "hint": "Soft cerulean-dusk and pale cloud-peach theme with high-altitude evening clouds and first stars.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "clouds",
-        "sky",
-        "twilight",
-        "travel",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/cerulean-cloud-window.vlt-pack.json"
-    },
-    {
-      "id": "obsidian-monsoon-glass",
-      "kind": "bundle",
-      "name": "Quiet Downpour",
-      "hint": "Deep slate-charcoal and muted jade-teal theme with soft evening rain on dark glass and quiet bokeh.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "glass",
-        "night",
-        "teal",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/obsidian-monsoon-glass.vlt-pack.json"
-    },
-    {
-      "id": "amber-paper-screen-moon",
-      "kind": "bundle",
-      "name": "Paper Moon",
-      "hint": "Warm parchment-ivory & slate-indigo theme, frosted washi moon background, and drifting shadow-wisp banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "moon",
-        "minimal",
-        "washi",
-        "zen",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-paper-screen-moon.vlt-pack.json"
-    },
-    {
-      "id": "cerulean-glacier-cave",
-      "kind": "bundle",
-      "name": "Ice Cavern",
-      "hint": "Deep glacier-blue & pale ice-cyan theme, tranquil ice-cave light beams, and faceted cyan cavern banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ice",
-        "glacier",
-        "cyan",
-        "minimal",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/cerulean-glacier-cave.vlt-pack.json"
-    },
-    {
-      "id": "velvet-cypress-stars",
-      "kind": "bundle",
-      "name": "Starlit Ridge",
-      "hint": "Deep midnight-teal & pale-gold theme, quiet alpine ridge under milky-way haze, and starlit mountain banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "stars",
-        "night-sky",
-        "mountains",
-        "teal",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-cypress-stars.vlt-pack.json"
-    },
-    {
-      "id": "amber-reed-lantern",
-      "kind": "bundle",
-      "name": "Lantern Marsh",
-      "hint": "Warm dusk-amber & marsh-teal theme, twilight waterway with soft lantern reflections, and reed silhouettes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "marsh",
-        "lanterns",
-        "water",
-        "dusk",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-reed-lantern.vlt-pack.json"
-    },
-    {
-      "id": "slate-mountain-rain",
-      "kind": "bundle",
-      "name": "Misty Gorge",
-      "hint": "Cool slate-indigo & pale-mist silver theme, steep rainy mountain gorge with drifting fog, and misty drizzle.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "mountains",
-        "gorge",
-        "rain",
-        "mist",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/slate-mountain-rain.vlt-pack.json"
-    },
-    {
-      "id": "velvet-night-garden",
-      "kind": "bundle",
-      "name": "Night Jasmine",
-      "hint": "Deep velvet-indigo & pale-ivory theme, midnight garden vines with star blossoms, and trailing jasmine sparkles.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "jasmine",
-        "botanical",
-        "night",
-        "garden",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-night-garden.vlt-pack.json"
-    },
-    {
-      "id": "amber-drift-sandbar",
-      "kind": "bundle",
-      "name": "Low Tide Sandbar",
-      "hint": "Golden-taupe & twilight-teal theme, mirrored low-tide sandbar background, and receding tide glints.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "tide",
-        "coast",
-        "dusk",
-        "water",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-drift-sandbar.vlt-pack.json"
-    },
-    {
-      "id": "indigo-snow-lantern",
-      "kind": "bundle",
-      "name": "Snow Lantern",
-      "hint": "Winter-indigo & candle-ivory theme, glowing stone garden lantern background, and drifting snow.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "snow",
-        "lantern",
-        "winter",
-        "night",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/indigo-snow-lantern.vlt-pack.json"
-    },
-    {
-      "id": "silken-dusk-waves",
-      "kind": "bundle",
-      "name": "Silken Dusk",
-      "hint": "Slate-violet & rose-gold theme, minimal undulating silk light waves, and twilight ribbons.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "minimal",
-        "abstract",
-        "dusk",
-        "violet",
-        "ambient",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/silken-dusk-waves.vlt-pack.json"
-    },
-    {
-      "id": "headland-windmill-dusk",
-      "kind": "bundle",
-      "name": "Headland Windmill Dusk",
-      "hint": "Lilac-and-peach dusk over the sea: a windmill on a quiet headland turns its sails slowly as thin clouds drift by.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "dusk",
-        "coastal",
-        "windmill",
-        "sea",
-        "cliff",
-        "sunset",
-        "twilight",
-        "nature",
-        "theme-aware"
-      ],
-      "url": "packs/headland-windmill-dusk.vlt-pack.json"
-    },
-    {
       "id": "sandstone-moon-court",
       "kind": "bundle",
       "name": "Sandstone Moon Court",
-      "hint": "Moonlit desert courtyard: a sandstone arcade under a pale moon, softly swaying lanterns and faint drifting motes.",
+      "hint": "Moonlit desert courtyard: a sandstone arcade under a pale moon, swinging lanterns and palms stirring in the arches.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3814,31 +1902,6 @@
         "theme-aware"
       ],
       "url": "packs/sandstone-moon-court.vlt-pack.json"
-    },
-    {
-      "id": "misted-weir-dawn",
-      "kind": "bundle",
-      "name": "Misted Weir Dawn",
-      "hint": "Autumn river at dawn: mist drifting over still water, a gentle weir spilling softly and a few leaves falling.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "dawn",
-        "autumn",
-        "river",
-        "weir",
-        "mist",
-        "fog",
-        "water",
-        "leaves",
-        "nature",
-        "theme-aware"
-      ],
-      "url": "packs/misted-weir-dawn.vlt-pack.json"
     },
     {
       "id": "boathouse-lantern-mist",
@@ -3868,7 +1931,7 @@
       "id": "moonlit-blossom-orchard",
       "kind": "bundle",
       "name": "Moonlit Blossom Orchard",
-      "hint": "Indigo night orchard: pale blossom rows under a haloed moon, a few petals drifting down on still air.",
+      "hint": "Indigo night orchard: old blossom trees by a pale path under a haloed moon, petals drifting on still air.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3892,7 +1955,7 @@
       "id": "night-pass-shelter-rain",
       "kind": "bundle",
       "name": "Night Pass Shelter",
-      "hint": "Late night on a misty mountain pass: a lit roadside shelter, thin rain and fog sliding between ridges.",
+      "hint": "Late night on a misty mountain pass: a lit roadside shelter, thin rain bending in the wind and swaying pines.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -3911,120 +1974,6 @@
         "theme-aware"
       ],
       "url": "packs/night-pass-shelter-rain.vlt-pack.json"
-    },
-    {
-      "id": "amber-rain-bus-stop",
-      "kind": "bundle",
-      "name": "Late Bus Stop",
-      "hint": "Deep rainy-navy & shelter-amber theme, quiet rain-washed street with warm bokeh, and soft rain streaks.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "night",
-        "lofi",
-        "cozy",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-rain-bus-stop.vlt-pack.json"
-    },
-    {
-      "id": "jade-zen-courtyard-snow",
-      "kind": "bundle",
-      "name": "Snowy Moss",
-      "hint": "Cool jade-moss & snow-ivory theme, tranquil snow-dusted stone garden, and gentle falling snow.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "snow",
-        "zen",
-        "moss",
-        "winter",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/jade-zen-courtyard-snow.vlt-pack.json"
-    },
-    {
-      "id": "cobalt-starlight-buoy",
-      "kind": "bundle",
-      "name": "Open Sea Night",
-      "hint": "Deep ocean-cobalt & silver-star theme, serene starry sea with a distant amber buoy, and calm swells.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ocean",
-        "night-sky",
-        "stars",
-        "cobalt",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/cobalt-starlight-buoy.vlt-pack.json"
-    },
-    {
-      "id": "amber-rain-arcade",
-      "kind": "bundle",
-      "name": "Colonnade Rain",
-      "hint": "Warm sandstone-slate theme, twilight stone arcade arches, and soft rainfall.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "architecture",
-        "warm",
-        "dusk",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-rain-arcade.vlt-pack.json"
-    },
-    {
-      "id": "jade-mist-pine-lake",
-      "kind": "bundle",
-      "name": "Mirror Tarn",
-      "hint": "Deep pine-jade theme, still alpine tarn reflections, and drifting low mist.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "lake",
-        "mountains",
-        "mist",
-        "reflection",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/jade-mist-pine-lake.vlt-pack.json"
-    },
-    {
-      "id": "velvet-dusk-starlings",
-      "kind": "bundle",
-      "name": "Evening Glide",
-      "hint": "Muted dusk-rose & twilight-indigo theme, slow high clouds, and gliding birds.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "dusk",
-        "sky",
-        "clouds",
-        "birds",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-dusk-starlings.vlt-pack.json"
     },
     {
       "id": "watchmaker-lamplight-hush",
@@ -4077,35 +2026,10 @@
       "url": "packs/pale-dawn-breakwater.vlt-pack.json"
     },
     {
-      "id": "snow-dusted-colonnade",
-      "kind": "bundle",
-      "name": "Snow-Dusted Colonnade",
-      "hint": "Dusk-mauve theme with a snow-dusted arcade at nightfall: lanterns breathing in every arch as slow snow drifts.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-fable-5-2",
-        "bundle",
-        "calm",
-        "chill",
-        "snow",
-        "winter",
-        "dusk",
-        "colonnade",
-        "arcade",
-        "courtyard",
-        "lanterns",
-        "architecture",
-        "mauve",
-        "theme-aware"
-      ],
-      "url": "packs/snow-dusted-colonnade.vlt-pack.json"
-    },
-    {
       "id": "amber-dusk-powerlines",
       "kind": "bundle",
       "name": "Evening Wires",
-      "hint": "Violet-slate dusk theme, nostalgic twilight powerlines, and soft evening sky.",
+      "hint": "Violet-slate dusk theme, birds resting on twilight powerlines, and a soft evening sky.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -4140,162 +2064,10 @@
       "url": "packs/cerulean-moon-icebergs.vlt-pack.json"
     },
     {
-      "id": "ochre-sunlit-reeds",
-      "kind": "bundle",
-      "name": "Golden Reeds",
-      "hint": "Honey-ochre & bronze-olive theme, backlit river reeds, and drifting golden pollen.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "reeds",
-        "golden-hour",
-        "warm",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/ochre-sunlit-reeds.vlt-pack.json"
-    },
-    {
-      "id": "amber-sunroom-plants",
-      "kind": "bundle",
-      "name": "Quiet Sunroom",
-      "hint": "Warm linen-sage & honey-oak theme, sunlit window shadows with swaying leaves, and trailing sunroom vines.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "cozy",
-        "botanical",
-        "warm",
-        "sunlight",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-sunroom-plants.vlt-pack.json"
-    },
-    {
-      "id": "indigo-tidal-pool-stars",
-      "kind": "bundle",
-      "name": "Starlight Pool",
-      "hint": "Midnight-indigo & turquoise-silver theme, starry coastal rock pool with slow ripples, and mirrored starlight banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "stars",
-        "water",
-        "reflection",
-        "night",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/indigo-tidal-pool-stars.vlt-pack.json"
-    },
-    {
-      "id": "obsidian-snow-alley",
-      "kind": "bundle",
-      "name": "Quiet Snow Lane",
-      "hint": "Charcoal-blue & ivory-lantern theme, serene snowy evening lane with warm doorway light, and silent snowfall banner.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "snow",
-        "winter",
-        "night",
-        "cozy",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/obsidian-snow-alley.vlt-pack.json"
-    },
-    {
-      "id": "sage-forest-sunbeams",
-      "kind": "bundle",
-      "name": "Forest Canopy",
-      "hint": "Deep woodland-sage & warm dappled-gold theme, shaded forest canopy with breathing sunbeams, and overhanging leaves.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "forest",
-        "sunlight",
-        "sage",
-        "nature",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/sage-forest-sunbeams.vlt-pack.json"
-    },
-    {
-      "id": "violet-dawn-horizon",
-      "kind": "bundle",
-      "name": "First Light",
-      "hint": "Deep indigo-violet & soft apricot-rose theme, minimal pre-dawn horizon with morning star and drifting cirrus wisps.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "dawn",
-        "sky",
-        "minimal",
-        "pastel",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/violet-dawn-horizon.vlt-pack.json"
-    },
-    {
-      "id": "slate-rain-puddle-neon",
-      "kind": "bundle",
-      "name": "After Hours",
-      "hint": "Deep charcoal-slate & muted amber-cyan theme, late-night wet pavement reflections with slow expanding raindrop rings.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "rain",
-        "night",
-        "lofi",
-        "reflections",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/slate-rain-puddle-neon.vlt-pack.json"
-    },
-    {
-      "id": "amber-porch-moths",
-      "kind": "bundle",
-      "name": "Porch Light",
-      "hint": "Warm honey-amber porch lamp glowing softly into dark summer night air with drifting moths and motes.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "cozy",
-        "night",
-        "warm",
-        "summer",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/amber-porch-moths.vlt-pack.json"
-    },
-    {
       "id": "bookbinder-lamplit-studio",
       "kind": "bundle",
       "name": "Bookbinder's Lamplit Studio",
-      "hint": "A quiet bindery at night: one pendant lamp over the sewing frame, marbled sheets drying, dust drifting in the light.",
+      "hint": "A quiet bindery at night: one lamp over an open book, shelves of bound volumes, a warm mug of tea.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -4318,29 +2090,10 @@
       "url": "packs/bookbinder-lamplit-studio.vlt-pack.json"
     },
     {
-      "id": "cerulean-salt-spray",
-      "kind": "bundle",
-      "name": "Sea Spray",
-      "hint": "Cool coastal-cerulean palette with calm overcast ocean swells and drifting sea-mist droplets.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "ocean",
-        "coast",
-        "mist",
-        "blue",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/cerulean-salt-spray.vlt-pack.json"
-    },
-    {
       "id": "cobalt-glass-train-shed",
       "kind": "bundle",
       "name": "Glass Train Shed",
-      "hint": "Blue-hour cobalt theme, a vaulted iron-and-glass train shed in soft rain, glowing globe lamps and a station clock.",
+      "hint": "Blue-hour cobalt theme: a grand station with coloured glass arches, a steam train at the platform and a big clock.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -4380,27 +2133,6 @@
       "url": "packs/herb-loft-twilight.vlt-pack.json"
     },
     {
-      "id": "lilac-cliff-chapel-snow",
-      "kind": "bundle",
-      "name": "Cliffside Chapel Snow",
-      "hint": "Lilac-dusk & candle theme, a snow-dusted stone chapel on a sea cliff with slow snowfall and a softly flickering window.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "snow",
-        "winter",
-        "dusk",
-        "coastal",
-        "cozy",
-        "theme-aware"
-      ],
-      "url": "packs/lilac-cliff-chapel-snow.vlt-pack.json"
-    },
-    {
       "id": "moonlit-chalk-cliffs",
       "kind": "bundle",
       "name": "Moonlit Chalk Cliffs",
@@ -4427,7 +2159,7 @@
       "id": "pale-dawn-lock-gate",
       "kind": "bundle",
       "name": "Pale Dawn Lock Gate",
-      "hint": "A quiet canal lock at pale dawn: mist drifting past old timber gates, thin trickles ringing the still water.",
+      "hint": "A quiet canal lock in the blue hour before dawn: mist past old timber gates, thin leaks ringing the still water.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -4446,57 +2178,10 @@
       "url": "packs/pale-dawn-lock-gate.vlt-pack.json"
     },
     {
-      "id": "silver-pine-archipelago",
-      "kind": "bundle",
-      "name": "Moonlit Pine Archipelago",
-      "hint": "Moon-silver & deep teal theme, pine islets mirrored in still night water with a softly glittering moon path.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "night",
-        "moon",
-        "water",
-        "forest",
-        "nordic",
-        "theme-aware"
-      ],
-      "url": "packs/silver-pine-archipelago.vlt-pack.json"
-    },
-    {
-      "id": "terraced-courtyard-night-rain",
-      "kind": "bundle",
-      "name": "Terraced Courtyard Night Rain",
-      "hint": "Stone terraces in soft night rain: wall lanterns pooling on wet flagstones, puddle rings, cypresses above.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-fable-5-2",
-        "bundle",
-        "calm",
-        "chill",
-        "night",
-        "rain",
-        "courtyard",
-        "terrace",
-        "stone",
-        "lantern",
-        "garden",
-        "cypress",
-        "puddles",
-        "wet",
-        "theme-aware"
-      ],
-      "url": "packs/terraced-courtyard-night-rain.vlt-pack.json"
-    },
-    {
       "id": "timber-footbridge-dawn-mist",
       "kind": "bundle",
       "name": "Timber Footbridge Dawn",
-      "hint": "A timber footbridge over a mountain brook at first light: mist sliding through pines, a post lantern still lit.",
+      "hint": "A timber footbridge over a mountain brook before sunrise: mist through pines, a lantern still lit, mallards afloat.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -4519,29 +2204,10 @@
       "url": "packs/timber-footbridge-dawn-mist.vlt-pack.json"
     },
     {
-      "id": "velvet-lunar-eclipse",
-      "kind": "bundle",
-      "name": "Copper Moon",
-      "hint": "Deep slate-plum & copper-rose palette with a quiet eclipsed moon over dark hills and faint stars.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "moon",
-        "eclipse",
-        "night-sky",
-        "stars",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/velvet-lunar-eclipse.vlt-pack.json"
-    },
-    {
       "id": "pale-ochre-paper-kites",
       "kind": "bundle",
       "name": "Evening Kites",
-      "hint": "Muted terracotta-rose & warm twilight-ochre theme with distant paper kites drifting on a quiet dusk breeze.",
+      "hint": "Muted terracotta-rose & warm twilight-ochre theme with children flying paper kites over a dusk hill.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -4555,44 +2221,6 @@
         "chill"
       ],
       "url": "packs/pale-ochre-paper-kites.vlt-pack.json"
-    },
-    {
-      "id": "deep-moss-firefly-creek",
-      "kind": "bundle",
-      "name": "Creek Crossing",
-      "hint": "Deep forest-moss & moonlight-aqua theme with a dark woodland creek, stepping stones, and silver water glints.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "creek",
-        "water",
-        "forest",
-        "moss",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/deep-moss-firefly-creek.vlt-pack.json"
-    },
-    {
-      "id": "rose-alpenglow-peaks",
-      "kind": "bundle",
-      "name": "Soft Alpenglow",
-      "hint": "Deep alpine-slate & soft alpenglow-coral theme with snow peaks catching fading rose dusk light and first stars.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "gemini-4-neon",
-        "mountains",
-        "alpenglow",
-        "dusk",
-        "alpine",
-        "bundle",
-        "calm",
-        "chill"
-      ],
-      "url": "packs/rose-alpenglow-peaks.vlt-pack.json"
     },
     {
       "id": "rooftop-linen-dusk",
@@ -4617,28 +2245,6 @@
       "url": "packs/rooftop-linen-dusk.vlt-pack.json"
     },
     {
-      "id": "moonlit-rice-terraces",
-      "kind": "bundle",
-      "name": "Moonlit Rice Terraces",
-      "hint": "Jade & moonwater theme, flooded rice terraces glinting softly under a slow, pale moon.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-fable-5-2",
-        "bundle",
-        "calm",
-        "chill",
-        "terraces",
-        "paddy",
-        "moonlight",
-        "night",
-        "water",
-        "mist",
-        "theme-aware"
-      ],
-      "url": "packs/moonlit-rice-terraces.vlt-pack.json"
-    },
-    {
       "id": "hillside-barn-blue-hour",
       "kind": "bundle",
       "name": "Hillside Barn Blue Hour",
@@ -4661,31 +2267,10 @@
       "url": "packs/hillside-barn-blue-hour.vlt-pack.json"
     },
     {
-      "id": "linen-rooftop-washline",
-      "kind": "bundle",
-      "name": "Linen Rooftop Washline",
-      "hint": "Warm afternoon over terracotta rooftops: linens sway on a washline while clouds and petals drift by.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "afternoon",
-        "rooftops",
-        "mediterranean",
-        "warm",
-        "breeze",
-        "linen"
-      ],
-      "url": "packs/linen-rooftop-washline.vlt-pack.json"
-    },
-    {
       "id": "rice-terrace-mirror-dawn",
       "kind": "bundle",
       "name": "Rice Terrace Mirror Dawn",
-      "hint": "Flooded rice terraces mirror a pastel dawn; mist slides along the steps and slow ripples spread.",
+      "hint": "Flooded rice terraces hold the first dusky light; mist slides along the steps and a heron waits in the shallows.",
       "author": "cotions",
       "version": "1.0.0",
       "tags": [
@@ -4701,46 +2286,6 @@
         "pastel"
       ],
       "url": "packs/rice-terrace-mirror-dawn.vlt-pack.json"
-    },
-    {
-      "id": "ice-hut-frozen-lake",
-      "kind": "bundle",
-      "name": "Ice Hut Frozen Lake",
-      "hint": "Little fishing huts glow on a frozen lake under a faint aurora while snow drifts slowly down.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-5",
-        "bundle",
-        "calm",
-        "chill",
-        "winter",
-        "night",
-        "snow",
-        "aurora",
-        "cozy",
-        "lake"
-      ],
-      "url": "packs/ice-hut-frozen-lake.vlt-pack.json"
-    },
-    {
-      "id": "ebru-nightingale-nest",
-      "kind": "bundle",
-      "name": "Ebru Nightingale Nest",
-      "hint": "Marbled ink on a dark bath: madder, lapis and cream slowly wound into nightingale-nest spirals.",
-      "author": "cotions",
-      "version": "1.0.0",
-      "tags": [
-        "claude-opus-5-6",
-        "bundle",
-        "marbling",
-        "ink",
-        "craft",
-        "fluid",
-        "calm",
-        "theme-aware"
-      ],
-      "url": "packs/ebru-nightingale-nest.vlt-pack.json"
     },
     {
       "id": "diatom-exhibition-slide",
