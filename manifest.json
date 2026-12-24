@@ -2,6 +2,7 @@
   "schema": "vlt-bank/v1",
   "name": "Cotions Style Bank",
   "description": "Official starter themes, profile effects, backgrounds, and style bundles for FeedVlt and VidVlt.",
+  "packsUrl": "all-packs.json",
   "packs": [
     {
       "id": "cyber-sakura",
@@ -16,7 +17,8 @@
         "bundle",
         "calm"
       ],
-      "url": "packs/cyber-sakura.vlt-pack.json"
+      "url": "packs/cyber-sakura.vlt-pack.json",
+      "hash": "10c5b5528cbf4f"
     },
     {
       "id": "neon-grid",
@@ -31,7 +33,8 @@
         "retro",
         "theme-aware"
       ],
-      "url": "packs/neon-grid.vlt-pack.json"
+      "url": "packs/neon-grid.vlt-pack.json",
+      "hash": "1a02839dee813c"
     },
     {
       "id": "prism-halo",
@@ -45,7 +48,8 @@
         "glow",
         "theme-aware"
       ],
-      "url": "packs/prism-halo.vlt-pack.json"
+      "url": "packs/prism-halo.vlt-pack.json",
+      "hash": "103328aaedca53"
     },
     {
       "id": "midnight-cobalt",
@@ -59,7 +63,8 @@
         "cyan",
         "dark"
       ],
-      "url": "packs/midnight-cobalt.vlt-pack.json"
+      "url": "packs/midnight-cobalt.vlt-pack.json",
+      "hash": "1628223bc42d23"
     },
     {
       "id": "akhet-nilometer",
@@ -76,7 +81,8 @@
         "astronomical",
         "botanical"
       ],
-      "url": "packs/akhet-nilometer.vlt-pack.json"
+      "url": "packs/akhet-nilometer.vlt-pack.json",
+      "hash": "018c943dda5f32"
     },
     {
       "id": "autumn-papercut",
@@ -92,7 +98,8 @@
         "harvest",
         "warm"
       ],
-      "url": "packs/autumn-papercut.vlt-pack.json"
+      "url": "packs/autumn-papercut.vlt-pack.json",
+      "hash": "1acabcad99ca75"
     },
     {
       "id": "carnaval-baia-de-ouro",
@@ -109,7 +116,8 @@
         "tropical",
         "festive"
       ],
-      "url": "packs/carnaval-baia-de-ouro.vlt-pack.json"
+      "url": "packs/carnaval-baia-de-ouro.vlt-pack.json",
+      "hash": "1ceec0f7d19f92"
     },
     {
       "id": "danpung-forest",
@@ -125,7 +133,8 @@
         "maple",
         "korea"
       ],
-      "url": "packs/danpung-forest.vlt-pack.json"
+      "url": "packs/danpung-forest.vlt-pack.json",
+      "hash": "1157cf6c40f0d1"
     },
     {
       "id": "kaamos-tykky",
@@ -142,7 +151,8 @@
         "snow",
         "polar-night"
       ],
-      "url": "packs/kaamos-tykky.vlt-pack.json"
+      "url": "packs/kaamos-tykky.vlt-pack.json",
+      "hash": "1b90ac434de74c"
     },
     {
       "id": "masika-ember-rains",
@@ -160,7 +170,8 @@
         "lightning",
         "dusk"
       ],
-      "url": "packs/masika-ember-rains.vlt-pack.json"
+      "url": "packs/masika-ember-rains.vlt-pack.json",
+      "hash": "0a6ed544101ddb"
     },
     {
       "id": "midsommar-linen",
@@ -177,7 +188,8 @@
         "botanical",
         "woven"
       ],
-      "url": "packs/midsommar-linen.vlt-pack.json"
+      "url": "packs/midsommar-linen.vlt-pack.json",
+      "hash": "007f793c4b8c1a"
     },
     {
       "id": "monsoon-baori",
@@ -193,7 +205,8 @@
         "rain",
         "copper"
       ],
-      "url": "packs/monsoon-baori.vlt-pack.json"
+      "url": "packs/monsoon-baori.vlt-pack.json",
+      "hash": "133d7c15560905"
     },
     {
       "id": "muertos-patzcuaro-linocut",
@@ -210,7 +223,8 @@
         "calavera",
         "monarch"
       ],
-      "url": "packs/muertos-patzcuaro-linocut.vlt-pack.json"
+      "url": "packs/muertos-patzcuaro-linocut.vlt-pack.json",
+      "hash": "1c6f1fe1f23285"
     },
     {
       "id": "natsu-kingyo-hanabi",
@@ -226,7 +240,8 @@
         "kingyo",
         "lanterns"
       ],
-      "url": "packs/natsu-kingyo-hanabi.vlt-pack.json"
+      "url": "packs/natsu-kingyo-hanabi.vlt-pack.json",
+      "hash": "040525bdbea2f9"
     },
     {
       "id": "nowruz-equinox-astrolabe",
@@ -243,7 +258,8 @@
         "copper",
         "spring"
       ],
-      "url": "packs/nowruz-equinox-astrolabe.vlt-pack.json"
+      "url": "packs/nowruz-equinox-astrolabe.vlt-pack.json",
+      "hash": "051cf7ff87287d"
     },
     {
       "id": "songkran-blue-hour",
@@ -260,7 +276,8 @@
         "aqua",
         "marigold"
       ],
-      "url": "packs/songkran-blue-hour.vlt-pack.json"
+      "url": "packs/songkran-blue-hour.vlt-pack.json",
+      "hash": "080927c3775609"
     },
     {
       "id": "spring-thaw-lines",
@@ -276,7 +293,8 @@
         "wind",
         "claude-haiku-5-5"
       ],
-      "url": "packs/spring-thaw-lines.vlt-pack.json"
+      "url": "packs/spring-thaw-lines.vlt-pack.json",
+      "hash": "05f08c62dddc15"
     },
     {
       "id": "summer-deep-end",
@@ -292,7 +310,8 @@
         "caustics",
         "teal"
       ],
-      "url": "packs/summer-deep-end.vlt-pack.json"
+      "url": "packs/summer-deep-end.vlt-pack.json",
+      "hash": "16f5d9f2a2b211"
     },
     {
       "id": "winter-brush",
@@ -308,7 +327,8 @@
         "fox",
         "snow"
       ],
-      "url": "packs/winter-brush.vlt-pack.json"
+      "url": "packs/winter-brush.vlt-pack.json",
+      "hash": "059f5b33f11216"
     },
     {
       "id": "zhongqiu-lacquer-tide",
@@ -324,7 +344,8 @@
         "moonlight",
         "osmanthus"
       ],
-      "url": "packs/zhongqiu-lacquer-tide.vlt-pack.json"
+      "url": "packs/zhongqiu-lacquer-tide.vlt-pack.json",
+      "hash": "01a2b767c4fafa"
     },
     {
       "id": "adventsmarkt-lichterglanz",
@@ -341,7 +362,8 @@
         "festive",
         "cozy"
       ],
-      "url": "packs/adventsmarkt-lichterglanz.vlt-pack.json"
+      "url": "packs/adventsmarkt-lichterglanz.vlt-pack.json",
+      "hash": "15454667edc227"
     },
     {
       "id": "chunjie-clatter",
@@ -357,7 +379,8 @@
         "firecrackers",
         "vermilion"
       ],
-      "url": "packs/chunjie-clatter.vlt-pack.json"
+      "url": "packs/chunjie-clatter.vlt-pack.json",
+      "hash": "1b77ffd0ecc436"
     },
     {
       "id": "diwali-deepam-courtyard",
@@ -374,7 +397,8 @@
         "warm",
         "festive"
       ],
-      "url": "packs/diwali-deepam-courtyard.vlt-pack.json"
+      "url": "packs/diwali-deepam-courtyard.vlt-pack.json",
+      "hash": "0e25daf96f8e76"
     },
     {
       "id": "ferragosto-vele-di-rame",
@@ -390,7 +414,8 @@
         "regatta",
         "copper"
       ],
-      "url": "packs/ferragosto-vele-di-rame.vlt-pack.json"
+      "url": "packs/ferragosto-vele-di-rame.vlt-pack.json",
+      "hash": "02ee4cc02b04fe"
     },
     {
       "id": "hogmanay-first-foot",
@@ -406,7 +431,8 @@
         "architecture",
         "first-footing"
       ],
-      "url": "packs/hogmanay-first-foot.vlt-pack.json"
+      "url": "packs/hogmanay-first-foot.vlt-pack.json",
+      "hash": "182487a65a868b"
     },
     {
       "id": "inti-qorikancha-khipu",
@@ -423,7 +449,8 @@
         "solstice",
         "gold"
       ],
-      "url": "packs/inti-qorikancha-khipu.vlt-pack.json"
+      "url": "packs/inti-qorikancha-khipu.vlt-pack.json",
+      "hash": "0d529df0e52a80"
     },
     {
       "id": "makahiki-harvest-table",
@@ -440,7 +467,8 @@
         "woven",
         "warm"
       ],
-      "url": "packs/makahiki-harvest-table.vlt-pack.json"
+      "url": "packs/makahiki-harvest-table.vlt-pack.json",
+      "hash": "1d65998d2610eb"
     },
     {
       "id": "maslenitsa-copper-supper",
@@ -456,7 +484,8 @@
         "copper",
         "winter-night"
       ],
-      "url": "packs/maslenitsa-copper-supper.vlt-pack.json"
+      "url": "packs/maslenitsa-copper-supper.vlt-pack.json",
+      "hash": "01a9238d3d0dd5"
     },
     {
       "id": "meskel-demera-daisies",
@@ -472,7 +501,8 @@
         "daisies",
         "glm-5.3-flash"
       ],
-      "url": "packs/meskel-demera-daisies.vlt-pack.json"
+      "url": "packs/meskel-demera-daisies.vlt-pack.json",
+      "hash": "1948b21ed5f5da"
     },
     {
       "id": "nottlaus-midnight-sun-basalt",
@@ -489,7 +519,8 @@
         "cotton-grass",
         "claude-haiku-5-5"
       ],
-      "url": "packs/nottlaus-midnight-sun-basalt.vlt-pack.json"
+      "url": "packs/nottlaus-midnight-sun-basalt.vlt-pack.json",
+      "hash": "05a47da929497e"
     },
     {
       "id": "patagonia-lenga-shore",
@@ -505,7 +536,8 @@
         "lake",
         "guanaco"
       ],
-      "url": "packs/patagonia-lenga-shore.vlt-pack.json"
+      "url": "packs/patagonia-lenga-shore.vlt-pack.json",
+      "hash": "02438f52f1200f"
     },
     {
       "id": "ramadan-riad-lanterns",
@@ -521,7 +553,8 @@
         "lanterns",
         "zellige"
       ],
-      "url": "packs/ramadan-riad-lanterns.vlt-pack.json"
+      "url": "packs/ramadan-riad-lanterns.vlt-pack.json",
+      "hash": "1964a6899f5808"
     },
     {
       "id": "ruongbac-sonmai",
@@ -538,7 +571,8 @@
         "gold",
         "terraces"
       ],
-      "url": "packs/ruongbac-sonmai.vlt-pack.json"
+      "url": "packs/ruongbac-sonmai.vlt-pack.json",
+      "hash": "0e2af55fb7373a"
     },
     {
       "id": "samhain-leaded-night",
@@ -555,7 +589,8 @@
         "ogham",
         "folklore"
       ],
-      "url": "packs/samhain-leaded-night.vlt-pack.json"
+      "url": "packs/samhain-leaded-night.vlt-pack.json",
+      "hash": "05742e830e58a5"
     },
     {
       "id": "sucrerie-tirette",
@@ -571,7 +606,8 @@
         "industrial",
         "copper"
       ],
-      "url": "packs/sucrerie-tirette.vlt-pack.json"
+      "url": "packs/sucrerie-tirette.vlt-pack.json",
+      "hash": "1eba3344f42310"
     },
     {
       "id": "tulip-polder-aerial",
@@ -587,7 +623,8 @@
         "spring",
         "aerial"
       ],
-      "url": "packs/tulip-polder-aerial.vlt-pack.json"
+      "url": "packs/tulip-polder-aerial.vlt-pack.json",
+      "hash": "0555fc456b8ad5"
     },
     {
       "id": "celestial",
@@ -601,7 +638,8 @@
         "vidvlt",
         "theme-aware"
       ],
-      "url": "packs/celestial.vlt-pack.json"
+      "url": "packs/celestial.vlt-pack.json",
+      "hash": "1d9c3cb77422a5"
     },
     {
       "id": "aurora",
@@ -615,7 +653,8 @@
         "vidvlt",
         "theme-aware"
       ],
-      "url": "packs/aurora.vlt-pack.json"
+      "url": "packs/aurora.vlt-pack.json",
+      "hash": "09169a0442d323"
     },
     {
       "id": "stardust",
@@ -629,7 +668,8 @@
         "vidvlt",
         "theme-aware"
       ],
-      "url": "packs/stardust.vlt-pack.json"
+      "url": "packs/stardust.vlt-pack.json",
+      "hash": "02f7a123b5229b"
     },
     {
       "id": "cyber-rain",
@@ -643,7 +683,8 @@
         "vidvlt",
         "theme-aware"
       ],
-      "url": "packs/cyber-rain.vlt-pack.json"
+      "url": "packs/cyber-rain.vlt-pack.json",
+      "hash": "1a2ac63d6a3ef3"
     },
     {
       "id": "grid-pulse",
@@ -657,7 +698,8 @@
         "vidvlt",
         "theme-aware"
       ],
-      "url": "packs/grid-pulse.vlt-pack.json"
+      "url": "packs/grid-pulse.vlt-pack.json",
+      "hash": "0a3ac6ade52579"
     },
     {
       "id": "ambient-orbs",
@@ -671,7 +713,8 @@
         "vidvlt",
         "theme-aware"
       ],
-      "url": "packs/ambient-orbs.vlt-pack.json"
+      "url": "packs/ambient-orbs.vlt-pack.json",
+      "hash": "0cef8ca6bf2fa8"
     },
     {
       "id": "starfield",
@@ -685,7 +728,8 @@
         "vidvlt",
         "theme-aware"
       ],
-      "url": "packs/starfield.vlt-pack.json"
+      "url": "packs/starfield.vlt-pack.json",
+      "hash": "105a8a0815c047"
     },
     {
       "id": "spring-meadow",
@@ -703,7 +747,8 @@
         "flowers",
         "pastel"
       ],
-      "url": "packs/spring-meadow.vlt-pack.json"
+      "url": "packs/spring-meadow.vlt-pack.json",
+      "hash": "18f9c047499553"
     },
     {
       "id": "velvet-valentine",
@@ -720,7 +765,8 @@
         "bundle",
         "calm"
       ],
-      "url": "packs/velvet-valentine.vlt-pack.json"
+      "url": "packs/velvet-valentine.vlt-pack.json",
+      "hash": "14914dd5298324"
     },
     {
       "id": "pastel-easter",
@@ -738,7 +784,8 @@
         "calm",
         "pastel"
       ],
-      "url": "packs/pastel-easter.vlt-pack.json"
+      "url": "packs/pastel-easter.vlt-pack.json",
+      "hash": "05fe1c7739d9b1"
     },
     {
       "id": "christmas-eve",
@@ -756,7 +803,8 @@
         "calm",
         "snow"
       ],
-      "url": "packs/christmas-eve.vlt-pack.json"
+      "url": "packs/christmas-eve.vlt-pack.json",
+      "hash": "0af267bdb8fa0c"
     },
     {
       "id": "midnight-halloween",
@@ -774,7 +822,8 @@
         "calm",
         "moon"
       ],
-      "url": "packs/midnight-halloween.vlt-pack.json"
+      "url": "packs/midnight-halloween.vlt-pack.json",
+      "hash": "14a3cd75c2e43d"
     },
     {
       "id": "emerald-clover",
@@ -791,7 +840,8 @@
         "bundle",
         "calm"
       ],
-      "url": "packs/emerald-clover.vlt-pack.json"
+      "url": "packs/emerald-clover.vlt-pack.json",
+      "hash": "1f10b79a09420e"
     },
     {
       "id": "firefly-dusk",
@@ -809,7 +859,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/firefly-dusk.vlt-pack.json"
+      "url": "packs/firefly-dusk.vlt-pack.json",
+      "hash": "090017982b9113"
     },
     {
       "id": "midnight-window-rain",
@@ -827,7 +878,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/midnight-window-rain.vlt-pack.json"
+      "url": "packs/midnight-window-rain.vlt-pack.json",
+      "hash": "06e2582f060832"
     },
     {
       "id": "harbour-fog-lamp",
@@ -848,7 +900,8 @@
         "lighthouse",
         "theme-aware"
       ],
-      "url": "packs/harbour-fog-lamp.vlt-pack.json"
+      "url": "packs/harbour-fog-lamp.vlt-pack.json",
+      "hash": "1a44a2e5d3afaa"
     },
     {
       "id": "bioluminescent-bay",
@@ -867,7 +920,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/bioluminescent-bay.vlt-pack.json"
+      "url": "packs/bioluminescent-bay.vlt-pack.json",
+      "hash": "054d76afc35a1a"
     },
     {
       "id": "bamboo-mist",
@@ -886,7 +940,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/bamboo-mist.vlt-pack.json"
+      "url": "packs/bamboo-mist.vlt-pack.json",
+      "hash": "028b6f2c3919fa"
     },
     {
       "id": "glasshouse-dusk",
@@ -906,7 +961,8 @@
         "dusk",
         "ambient"
       ],
-      "url": "packs/glasshouse-dusk.vlt-pack.json"
+      "url": "packs/glasshouse-dusk.vlt-pack.json",
+      "hash": "19a0bd09afa5f9"
     },
     {
       "id": "willow-evening",
@@ -926,7 +982,8 @@
         "evening",
         "ambient"
       ],
-      "url": "packs/willow-evening.vlt-pack.json"
+      "url": "packs/willow-evening.vlt-pack.json",
+      "hash": "13264689532242"
     },
     {
       "id": "fjord-aurora-hush",
@@ -946,7 +1003,8 @@
         "reflection",
         "theme-aware"
       ],
-      "url": "packs/fjord-aurora-hush.vlt-pack.json"
+      "url": "packs/fjord-aurora-hush.vlt-pack.json",
+      "hash": "1b899f6ca924ad"
     },
     {
       "id": "observatory-dusk",
@@ -966,7 +1024,8 @@
         "night-sky",
         "clouds"
       ],
-      "url": "packs/observatory-dusk.vlt-pack.json"
+      "url": "packs/observatory-dusk.vlt-pack.json",
+      "hash": "0353813bc9dcf7"
     },
     {
       "id": "golden-dandelion-breeze",
@@ -985,7 +1044,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/golden-dandelion-breeze.vlt-pack.json"
+      "url": "packs/golden-dandelion-breeze.vlt-pack.json",
+      "hash": "11300f38a1681b"
     },
     {
       "id": "celestial-eclipse",
@@ -1004,7 +1064,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/celestial-eclipse.vlt-pack.json"
+      "url": "packs/celestial-eclipse.vlt-pack.json",
+      "hash": "13e39e3e7c3bdf"
     },
     {
       "id": "evening-koi-pond",
@@ -1023,7 +1084,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/evening-koi-pond.vlt-pack.json"
+      "url": "packs/evening-koi-pond.vlt-pack.json",
+      "hash": "14bda2473808bc"
     },
     {
       "id": "night-train-lull",
@@ -1044,7 +1106,8 @@
         "cozy",
         "theme-aware"
       ],
-      "url": "packs/night-train-lull.vlt-pack.json"
+      "url": "packs/night-train-lull.vlt-pack.json",
+      "hash": "1c5320b0bbffce"
     },
     {
       "id": "old-bridge-snowfall",
@@ -1066,7 +1129,8 @@
         "night",
         "theme-aware"
       ],
-      "url": "packs/old-bridge-snowfall.vlt-pack.json"
+      "url": "packs/old-bridge-snowfall.vlt-pack.json",
+      "hash": "0e045a0bc8087a"
     },
     {
       "id": "evening-reading-room",
@@ -1087,7 +1151,8 @@
         "architecture",
         "theme-aware"
       ],
-      "url": "packs/evening-reading-room.vlt-pack.json"
+      "url": "packs/evening-reading-room.vlt-pack.json",
+      "hash": "185974c33c73cf"
     },
     {
       "id": "cloud-sea-summit",
@@ -1106,7 +1171,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/cloud-sea-summit.vlt-pack.json"
+      "url": "packs/cloud-sea-summit.vlt-pack.json",
+      "hash": "1ccbe7ca4be60b"
     },
     {
       "id": "cedar-onsen-night",
@@ -1125,7 +1191,8 @@
         "night",
         "cozy"
       ],
-      "url": "packs/cedar-onsen-night.vlt-pack.json"
+      "url": "packs/cedar-onsen-night.vlt-pack.json",
+      "hash": "1bedaaae01e353"
     },
     {
       "id": "kelp-forest-drift",
@@ -1144,7 +1211,8 @@
         "kelp",
         "nature"
       ],
-      "url": "packs/kelp-forest-drift.vlt-pack.json"
+      "url": "packs/kelp-forest-drift.vlt-pack.json",
+      "hash": "02f215b91609ae"
     },
     {
       "id": "blue-hour-canal",
@@ -1165,7 +1233,8 @@
         "water",
         "theme-aware"
       ],
-      "url": "packs/blue-hour-canal.vlt-pack.json"
+      "url": "packs/blue-hour-canal.vlt-pack.json",
+      "hash": "1de5063d44e424"
     },
     {
       "id": "twilight-reed-marsh",
@@ -1186,7 +1255,8 @@
         "countryside",
         "theme-aware"
       ],
-      "url": "packs/twilight-reed-marsh.vlt-pack.json"
+      "url": "packs/twilight-reed-marsh.vlt-pack.json",
+      "hash": "100bddd00d2e9a"
     },
     {
       "id": "blue-hour-pier",
@@ -1208,7 +1278,8 @@
         "sky",
         "theme-aware"
       ],
-      "url": "packs/blue-hour-pier.vlt-pack.json"
+      "url": "packs/blue-hour-pier.vlt-pack.json",
+      "hash": "1736812ef4053d"
     },
     {
       "id": "headland-breeze",
@@ -1230,7 +1301,8 @@
         "nature",
         "theme-aware"
       ],
-      "url": "packs/headland-breeze.vlt-pack.json"
+      "url": "packs/headland-breeze.vlt-pack.json",
+      "hash": "1a28bd6d3cb315"
     },
     {
       "id": "raked-sand-stillness",
@@ -1251,7 +1323,8 @@
         "nature",
         "theme-aware"
       ],
-      "url": "packs/raked-sand-stillness.vlt-pack.json"
+      "url": "packs/raked-sand-stillness.vlt-pack.json",
+      "hash": "1a1f6f64e89127"
     },
     {
       "id": "furin-twilight-breeze",
@@ -1272,7 +1345,8 @@
         "minimal",
         "theme-aware"
       ],
-      "url": "packs/furin-twilight-breeze.vlt-pack.json"
+      "url": "packs/furin-twilight-breeze.vlt-pack.json",
+      "hash": "10596113000e78"
     },
     {
       "id": "sheer-curtain-golden-hour",
@@ -1294,7 +1368,8 @@
         "minimal",
         "theme-aware"
       ],
-      "url": "packs/sheer-curtain-golden-hour.vlt-pack.json"
+      "url": "packs/sheer-curtain-golden-hour.vlt-pack.json",
+      "hash": "084bfe1f5011bb"
     },
     {
       "id": "deep-sea-jelly-drift",
@@ -1313,7 +1388,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/deep-sea-jelly-drift.vlt-pack.json"
+      "url": "packs/deep-sea-jelly-drift.vlt-pack.json",
+      "hash": "1c26b9d0cca8aa"
     },
     {
       "id": "attic-skylight-drift",
@@ -1333,7 +1409,8 @@
         "dusk",
         "theme-aware"
       ],
-      "url": "packs/attic-skylight-drift.vlt-pack.json"
+      "url": "packs/attic-skylight-drift.vlt-pack.json",
+      "hash": "1611197c135032"
     },
     {
       "id": "moonglass-tide-pools",
@@ -1354,7 +1431,8 @@
         "ripples",
         "theme-aware"
       ],
-      "url": "packs/moonglass-tide-pools.vlt-pack.json"
+      "url": "packs/moonglass-tide-pools.vlt-pack.json",
+      "hash": "11d7e3e019489a"
     },
     {
       "id": "cypress-hill-dusk",
@@ -1375,7 +1453,8 @@
         "warm",
         "theme-aware"
       ],
-      "url": "packs/cypress-hill-dusk.vlt-pack.json"
+      "url": "packs/cypress-hill-dusk.vlt-pack.json",
+      "hash": "0813fdcb50e26e"
     },
     {
       "id": "river-fog-rowboat",
@@ -1398,7 +1477,8 @@
         "twilight",
         "theme-aware"
       ],
-      "url": "packs/river-fog-rowboat.vlt-pack.json"
+      "url": "packs/river-fog-rowboat.vlt-pack.json",
+      "hash": "024b65d023e14b"
     },
     {
       "id": "heather-moor-moonrise",
@@ -1421,7 +1501,8 @@
         "nature",
         "theme-aware"
       ],
-      "url": "packs/heather-moor-moonrise.vlt-pack.json"
+      "url": "packs/heather-moor-moonrise.vlt-pack.json",
+      "hash": "0eee30d7ea295d"
     },
     {
       "id": "midnight-wisteria-veil",
@@ -1440,7 +1521,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/midnight-wisteria-veil.vlt-pack.json"
+      "url": "packs/midnight-wisteria-veil.vlt-pack.json",
+      "hash": "16b953e7f8ac68"
     },
     {
       "id": "brass-orrery-hush",
@@ -1462,7 +1544,8 @@
         "night",
         "theme-aware"
       ],
-      "url": "packs/brass-orrery-hush.vlt-pack.json"
+      "url": "packs/brass-orrery-hush.vlt-pack.json",
+      "hash": "1aa2ead9f5432e"
     },
     {
       "id": "vineyard-dawn-mist",
@@ -1484,7 +1567,8 @@
         "landscape",
         "theme-aware"
       ],
-      "url": "packs/vineyard-dawn-mist.vlt-pack.json"
+      "url": "packs/vineyard-dawn-mist.vlt-pack.json",
+      "hash": "099d759b007c41"
     },
     {
       "id": "kiln-glow-pottery-night",
@@ -1507,7 +1591,8 @@
         "cozy",
         "theme-aware"
       ],
-      "url": "packs/kiln-glow-pottery-night.vlt-pack.json"
+      "url": "packs/kiln-glow-pottery-night.vlt-pack.json",
+      "hash": "1c927106304774"
     },
     {
       "id": "silent-alpine-gondola",
@@ -1526,7 +1611,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/silent-alpine-gondola.vlt-pack.json"
+      "url": "packs/silent-alpine-gondola.vlt-pack.json",
+      "hash": "074b8aa20d8351"
     },
     {
       "id": "caldera-lake-blue-hour",
@@ -1548,7 +1634,8 @@
         "moon",
         "theme-aware"
       ],
-      "url": "packs/caldera-lake-blue-hour.vlt-pack.json"
+      "url": "packs/caldera-lake-blue-hour.vlt-pack.json",
+      "hash": "00fa6c53daf5d9"
     },
     {
       "id": "midnight-cobble-square",
@@ -1570,7 +1657,8 @@
         "reflections",
         "theme-aware"
       ],
-      "url": "packs/midnight-cobble-square.vlt-pack.json"
+      "url": "packs/midnight-cobble-square.vlt-pack.json",
+      "hash": "040719340e3132"
     },
     {
       "id": "steppe-zodiacal-light",
@@ -1593,7 +1681,8 @@
         "grass",
         "theme-aware"
       ],
-      "url": "packs/steppe-zodiacal-light.vlt-pack.json"
+      "url": "packs/steppe-zodiacal-light.vlt-pack.json",
+      "hash": "03875e5d6b2b95"
     },
     {
       "id": "tram-stop-nightfall",
@@ -1615,7 +1704,8 @@
         "mist",
         "theme-aware"
       ],
-      "url": "packs/tram-stop-nightfall.vlt-pack.json"
+      "url": "packs/tram-stop-nightfall.vlt-pack.json",
+      "hash": "012d4d33f94530"
     },
     {
       "id": "amber-paper-boats",
@@ -1634,7 +1724,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/amber-paper-boats.vlt-pack.json"
+      "url": "packs/amber-paper-boats.vlt-pack.json",
+      "hash": "0a0b6d0c844ac2"
     },
     {
       "id": "silent-comet-night",
@@ -1653,7 +1744,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/silent-comet-night.vlt-pack.json"
+      "url": "packs/silent-comet-night.vlt-pack.json",
+      "hash": "0cef50828c789a"
     },
     {
       "id": "indigo-whale-depths",
@@ -1672,7 +1764,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/indigo-whale-depths.vlt-pack.json"
+      "url": "packs/indigo-whale-depths.vlt-pack.json",
+      "hash": "116f3d23e577fe"
     },
     {
       "id": "obsidian-saturn-rings",
@@ -1691,7 +1784,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/obsidian-saturn-rings.vlt-pack.json"
+      "url": "packs/obsidian-saturn-rings.vlt-pack.json",
+      "hash": "0482127b46a406"
     },
     {
       "id": "highland-viaduct-dawn",
@@ -1713,7 +1807,8 @@
         "architecture",
         "theme-aware"
       ],
-      "url": "packs/highland-viaduct-dawn.vlt-pack.json"
+      "url": "packs/highland-viaduct-dawn.vlt-pack.json",
+      "hash": "02a4dc1be68cd5"
     },
     {
       "id": "moonlit-cypress-bayou",
@@ -1736,7 +1831,8 @@
         "fog",
         "theme-aware"
       ],
-      "url": "packs/moonlit-cypress-bayou.vlt-pack.json"
+      "url": "packs/moonlit-cypress-bayou.vlt-pack.json",
+      "hash": "12c8de9011f305"
     },
     {
       "id": "luthier-bench-lamplight",
@@ -1760,7 +1856,8 @@
         "cozy",
         "theme-aware"
       ],
-      "url": "packs/luthier-bench-lamplight.vlt-pack.json"
+      "url": "packs/luthier-bench-lamplight.vlt-pack.json",
+      "hash": "13e9e9630976df"
     },
     {
       "id": "snow-shrine-stone-steps",
@@ -1784,7 +1881,8 @@
         "serene",
         "theme-aware"
       ],
-      "url": "packs/snow-shrine-stone-steps.vlt-pack.json"
+      "url": "packs/snow-shrine-stone-steps.vlt-pack.json",
+      "hash": "03038d404ee708"
     },
     {
       "id": "saltmarsh-boardwalk-twilight",
@@ -1808,7 +1906,8 @@
         "serene",
         "theme-aware"
       ],
-      "url": "packs/saltmarsh-boardwalk-twilight.vlt-pack.json"
+      "url": "packs/saltmarsh-boardwalk-twilight.vlt-pack.json",
+      "hash": "0b08e37ac1fee4"
     },
     {
       "id": "dune-boardwalk-dawn",
@@ -1831,7 +1930,8 @@
         "sunrise",
         "theme-aware"
       ],
-      "url": "packs/dune-boardwalk-dawn.vlt-pack.json"
+      "url": "packs/dune-boardwalk-dawn.vlt-pack.json",
+      "hash": "0f545c9f1de5de"
     },
     {
       "id": "fern-grotto-hush",
@@ -1854,7 +1954,8 @@
         "pool",
         "theme-aware"
       ],
-      "url": "packs/fern-grotto-hush.vlt-pack.json"
+      "url": "packs/fern-grotto-hush.vlt-pack.json",
+      "hash": "036d998ad1db42"
     },
     {
       "id": "far-balloon-dusk",
@@ -1877,7 +1978,8 @@
         "twilight",
         "theme-aware"
       ],
-      "url": "packs/far-balloon-dusk.vlt-pack.json"
+      "url": "packs/far-balloon-dusk.vlt-pack.json",
+      "hash": "1675df39f43d1c"
     },
     {
       "id": "sandstone-moon-court",
@@ -1901,7 +2003,8 @@
         "architecture",
         "theme-aware"
       ],
-      "url": "packs/sandstone-moon-court.vlt-pack.json"
+      "url": "packs/sandstone-moon-court.vlt-pack.json",
+      "hash": "151a962e60c6fd"
     },
     {
       "id": "boathouse-lantern-mist",
@@ -1925,7 +2028,8 @@
         "nature",
         "theme-aware"
       ],
-      "url": "packs/boathouse-lantern-mist.vlt-pack.json"
+      "url": "packs/boathouse-lantern-mist.vlt-pack.json",
+      "hash": "109159f7c58006"
     },
     {
       "id": "moonlit-blossom-orchard",
@@ -1949,7 +2053,8 @@
         "nature",
         "theme-aware"
       ],
-      "url": "packs/moonlit-blossom-orchard.vlt-pack.json"
+      "url": "packs/moonlit-blossom-orchard.vlt-pack.json",
+      "hash": "00faf8f5c5a851"
     },
     {
       "id": "night-pass-shelter-rain",
@@ -1973,7 +2078,8 @@
         "lofi",
         "theme-aware"
       ],
-      "url": "packs/night-pass-shelter-rain.vlt-pack.json"
+      "url": "packs/night-pass-shelter-rain.vlt-pack.json",
+      "hash": "1c84a747ff00b9"
     },
     {
       "id": "watchmaker-lamplight-hush",
@@ -1998,7 +2104,8 @@
         "night",
         "theme-aware"
       ],
-      "url": "packs/watchmaker-lamplight-hush.vlt-pack.json"
+      "url": "packs/watchmaker-lamplight-hush.vlt-pack.json",
+      "hash": "15729e45cb4237"
     },
     {
       "id": "pale-dawn-breakwater",
@@ -2023,7 +2130,8 @@
         "pale",
         "theme-aware"
       ],
-      "url": "packs/pale-dawn-breakwater.vlt-pack.json"
+      "url": "packs/pale-dawn-breakwater.vlt-pack.json",
+      "hash": "05043cbe176e4f"
     },
     {
       "id": "amber-dusk-powerlines",
@@ -2042,7 +2150,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/amber-dusk-powerlines.vlt-pack.json"
+      "url": "packs/amber-dusk-powerlines.vlt-pack.json",
+      "hash": "0aeb3b35bd67a1"
     },
     {
       "id": "cerulean-moon-icebergs",
@@ -2061,7 +2170,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/cerulean-moon-icebergs.vlt-pack.json"
+      "url": "packs/cerulean-moon-icebergs.vlt-pack.json",
+      "hash": "0f577fef54eb29"
     },
     {
       "id": "bookbinder-lamplit-studio",
@@ -2087,7 +2197,8 @@
         "dust",
         "theme-aware"
       ],
-      "url": "packs/bookbinder-lamplit-studio.vlt-pack.json"
+      "url": "packs/bookbinder-lamplit-studio.vlt-pack.json",
+      "hash": "04db11ba3b1761"
     },
     {
       "id": "cobalt-glass-train-shed",
@@ -2107,7 +2218,8 @@
         "architecture",
         "theme-aware"
       ],
-      "url": "packs/cobalt-glass-train-shed.vlt-pack.json"
+      "url": "packs/cobalt-glass-train-shed.vlt-pack.json",
+      "hash": "0902fa2cb1885b"
     },
     {
       "id": "herb-loft-twilight",
@@ -2130,7 +2242,8 @@
         "cozy",
         "theme-aware"
       ],
-      "url": "packs/herb-loft-twilight.vlt-pack.json"
+      "url": "packs/herb-loft-twilight.vlt-pack.json",
+      "hash": "17a817503a53e1"
     },
     {
       "id": "moonlit-chalk-cliffs",
@@ -2153,7 +2266,8 @@
         "stars",
         "theme-aware"
       ],
-      "url": "packs/moonlit-chalk-cliffs.vlt-pack.json"
+      "url": "packs/moonlit-chalk-cliffs.vlt-pack.json",
+      "hash": "1baf22315e852d"
     },
     {
       "id": "pale-dawn-lock-gate",
@@ -2175,7 +2289,8 @@
         "stone",
         "theme-aware"
       ],
-      "url": "packs/pale-dawn-lock-gate.vlt-pack.json"
+      "url": "packs/pale-dawn-lock-gate.vlt-pack.json",
+      "hash": "16276b82fccb93"
     },
     {
       "id": "timber-footbridge-dawn-mist",
@@ -2201,7 +2316,8 @@
         "nature",
         "theme-aware"
       ],
-      "url": "packs/timber-footbridge-dawn-mist.vlt-pack.json"
+      "url": "packs/timber-footbridge-dawn-mist.vlt-pack.json",
+      "hash": "1b85b0a3f55fc6"
     },
     {
       "id": "pale-ochre-paper-kites",
@@ -2220,7 +2336,8 @@
         "calm",
         "chill"
       ],
-      "url": "packs/pale-ochre-paper-kites.vlt-pack.json"
+      "url": "packs/pale-ochre-paper-kites.vlt-pack.json",
+      "hash": "02e490875fdba3"
     },
     {
       "id": "rooftop-linen-dusk",
@@ -2242,7 +2359,8 @@
         "breeze",
         "theme-aware"
       ],
-      "url": "packs/rooftop-linen-dusk.vlt-pack.json"
+      "url": "packs/rooftop-linen-dusk.vlt-pack.json",
+      "hash": "0ec8ccd721bb00"
     },
     {
       "id": "hillside-barn-blue-hour",
@@ -2264,7 +2382,8 @@
         "smoke",
         "theme-aware"
       ],
-      "url": "packs/hillside-barn-blue-hour.vlt-pack.json"
+      "url": "packs/hillside-barn-blue-hour.vlt-pack.json",
+      "hash": "19d12082b4909f"
     },
     {
       "id": "rice-terrace-mirror-dawn",
@@ -2285,7 +2404,8 @@
         "water",
         "pastel"
       ],
-      "url": "packs/rice-terrace-mirror-dawn.vlt-pack.json"
+      "url": "packs/rice-terrace-mirror-dawn.vlt-pack.json",
+      "hash": "08deef45a77309"
     },
     {
       "id": "diatom-exhibition-slide",
@@ -2304,7 +2424,8 @@
         "dark",
         "theme-aware"
       ],
-      "url": "packs/diatom-exhibition-slide.vlt-pack.json"
+      "url": "packs/diatom-exhibition-slide.vlt-pack.json",
+      "hash": "1818a23cb3340c"
     },
     {
       "id": "chladni-sand-figures",
@@ -2322,7 +2443,8 @@
         "verdigris",
         "theme-aware"
       ],
-      "url": "packs/chladni-sand-figures.vlt-pack.json"
+      "url": "packs/chladni-sand-figures.vlt-pack.json",
+      "hash": "0123cb9ceace9b"
     },
     {
       "id": "madder-jacquard-loom",
@@ -2340,7 +2462,8 @@
         "kilim",
         "theme-aware"
       ],
-      "url": "packs/madder-jacquard-loom.vlt-pack.json"
+      "url": "packs/madder-jacquard-loom.vlt-pack.json",
+      "hash": "1a6b9d1763c43a"
     }
   ]
 }

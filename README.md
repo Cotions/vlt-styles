@@ -15,9 +15,10 @@ https://raw.githubusercontent.com/Cotions/vlt-styles/main/manifest.json
 1. Export a `.vlt-pack.json` file from **Effects Studio** or **Appearance Settings** (or author one following `vlt-pack/v1`).
 2. Add it to `packs/<id>.vlt-pack.json`.
 3. Register it in `manifest.json`.
-4. Run validation:
+4. Update the pack hashes and `all-packs.json`, then run validation:
 
 ```bash
 npm install
+npm run build
 npm test
 ```
