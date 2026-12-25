@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { validatePack } from "vlt-ui/pack";
+import { packVariant, validatePack } from "vlt-ui/pack";
 import { PHOSPHOR, contrast, themeColors } from "vlt-ui/theme";
 
 const args = process.argv.slice(2);
@@ -16,9 +16,16 @@ if (outIdx !== -1) {
   args.splice(outIdx, 2);
 }
 
+const lookIdx = args.indexOf("--variant");
+let look = null;
+if (lookIdx !== -1) {
+  look = args[lookIdx + 1];
+  args.splice(lookIdx, 2);
+}
+
 const packArg = args[0];
 if (!packArg) {
-  console.error("Usage: node scripts/preview.js <path/to/pack.vlt-pack.json> [--out /tmp/preview.html]");
+  console.error("Usage: node scripts/preview.js <path/to/pack.vlt-pack.json> [--variant night] [--out /tmp/preview.html]");
   process.exit(1);
 }
 
@@ -30,7 +37,12 @@ if (!res.ok) {
   process.exit(1);
 }
 
-const pack = res.pack;
+const looks = (res.pack.variants || []).map(v => v.id);
+if (look && !looks.includes(look)) {
+  console.error(`No variant "${look}" in ${packArg}. It has: ${looks.join(", ") || "none"}`);
+  process.exit(1);
+}
+const pack = packVariant(res.pack, look);
 const activeTheme =
   pack.kind === "theme"
     ? { id: pack.id, name: pack.name, ...pack.payload }
@@ -243,3 +255,4 @@ window.addEventListener("message", function(e) {
 const dest = outPath ? path.resolve(outPath) : path.join(os.tmpdir(), `vlt-preview-${pack.id}.html`);
 fs.writeFileSync(dest, html, "utf8");
 console.log(dest);
+if (looks.length && !look) console.log(`First look only. Others: --variant ${looks.slice(1).join(" | ")}`);

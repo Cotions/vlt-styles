@@ -38,6 +38,24 @@ Every pack file in `packs/` is JSON with:
   - `theme`: `{ "base": "#rrggbb", "fill"?: "#rrggbb", "buttonText"?: "#rrggbb", "glow"?: "#rrggbb", "glowText"?: "#rrggbb", "highlight"?: "#rrggbb" }`.
   - `bundle`: `{ "theme"?: { id, name, base, ... }, "background"?: { id, name, hint, html, css, js }, "profileEffect"?: { id, name, hint, html, css, js } }` (at least one present).
 
+### Variants: several looks of one style
+
+Day, night, rain, snow and so on of the same place belong in **one pack**, not in several. The bank shows one card, and the user picks a look inside. Add `variants` (2 to 12) next to `payload`:
+
+```json
+"variants": [
+  { "id": "day", "name": "Day" },
+  { "id": "night", "name": "Night", "hint": "Optional", "payload": { "theme": { "base": "#5b6fb5" } } }
+]
+```
+
+- The first entry is the pack as it stands and takes no `payload`. App versions without variants show only that one, so make it the best look.
+- The others list only what differs from it, field by field inside `theme`, `background` and `profileEffect` (`null` removes a field).
+- `id`: `^[a-z0-9][a-z0-9-]{0,19}$`; `name`: `<= 20` chars.
+- Code is shared. The app puts `const VARIANT = "<id>";` at the top of the JS of every look but the first, so start scripts with `const LOOK = typeof VARIANT === "string" ? VARIANT : "day";` and read palettes and switches from a table.
+- Keep the place and composition, and change the rest for real: light direction, sky, lit windows, wet or snowy ground, what moves. A tint is not a look.
+- `npm run build` copies the look names into `manifest.json`. `npm run bench` measures every look; preview one with `npm run preview -- packs/<id>.vlt-pack.json --variant night`.
+
 ## Runtime Contract for Effects & Backgrounds
 
 Effects and backgrounds run inside a transparent sandboxed iframe (`sandbox="allow-scripts"`, no network access, no external fonts/CDNs):

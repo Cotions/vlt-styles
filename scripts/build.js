@@ -18,7 +18,9 @@ const hashed = entries.map(entry => {
   if (!entry.url) return entry;
   const pack = JSON.parse(read(entry.url));
   packs.push(pack);
-  return { ...entry, hash: packHash(pack) };
+  // The names of its looks go on the card, so they come from the pack too.
+  const { variants: _old, hash: _hash, ...info } = entry;
+  return { ...info, ...(pack.variants && { variants: pack.variants.map(v => v.name) }), hash: packHash(pack) };
 });
 
 const files = {
