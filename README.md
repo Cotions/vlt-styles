@@ -10,6 +10,8 @@ Open **Settings → Appearance → Style Packs & Bank → Browse Style Bank** an
 https://raw.githubusercontent.com/Cotions/vlt-styles/main/manifest.json
 ```
 
+Some styles come in several looks, such as day, night and rain. They share one card; open it to pick one.
+
 ## Contributing a pack
 
 1. Export a `.vlt-pack.json` file from **Effects Studio** or **Appearance Settings** (or author one following `vlt-pack/v1`).

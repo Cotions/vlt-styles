@@ -17,7 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
-import { validatePack } from "vlt-ui/pack";
+import { packVariant, validatePack } from "vlt-ui/pack";
 import { PHOSPHOR, themeColors } from "vlt-ui/theme";
 
 export const BUDGET = { background: 25, profileEffect: 15 };
@@ -114,6 +114,7 @@ if (shotsDir) fs.mkdirSync(shotsDir, { recursive: true });
 const results = [];
 let failed = false;
 
+const packs = [];
 for (const file of files) {
   const raw = JSON.parse(fs.readFileSync(file, "utf8"));
   const res = validatePack(raw);
@@ -122,7 +123,11 @@ for (const file of files) {
     failed = true;
     continue;
   }
-  const pack = res.pack;
+  // Every look of a pack with variants is measured by itself.
+  packs.push(...(res.pack.variants || [{ id: null }]).map(v => packVariant(res.pack, v.id)));
+}
+
+for (const pack of packs) {
   const theme = themeOf(pack);
   const vars = Object.entries(theme ? themeColors(theme) : PHOSPHOR).map(([k, v]) => `${k}:${v};`).join("");
   const row = { id: pack.id, heavyTag: (pack.tags || []).includes(HEAVY_TAG) };
