@@ -25,9 +25,21 @@ const hashed = entries.map(entry => {
     const js = govern(effect);
     if (js !== (effect.js || "")) { effect.js = js; changed = true; }
   }
+  // A look may bring a script of its own in place of the shared one.
+  for (const { payload } of pack.variants || []) {
+    if (!payload) continue;
+    const base = effectsOf(pack);
+    for (const [part, own] of Object.entries(effectsOf({ kind: pack.kind, payload }))) {
+      if (!own.js) continue;
+      const js = govern({ ...base[part], ...own });
+      if (js !== own.js) { own.js = js; changed = true; }
+    }
+  }
   if (changed) files[entry.url] = `${JSON.stringify(pack, null, 2)}\n`;
   packs.push(pack);
-  return { ...entry, hash: packHash(pack) };
+  // The names of its looks go on the card, so they come from the pack too.
+  const { variants: _old, hash: _hash, ...info } = entry;
+  return { ...info, ...(pack.variants && { variants: pack.variants.map(v => v.name) }), hash: packHash(pack) };
 });
 
 Object.assign(files, {

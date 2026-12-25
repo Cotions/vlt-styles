@@ -22,7 +22,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
-import { validatePack } from "vlt-ui/pack";
+import { packVariant, validatePack } from "vlt-ui/pack";
 import { PHOSPHOR, themeColors } from "vlt-ui/theme";
 import { effectsOf } from "./governor.js";
 
@@ -137,14 +137,18 @@ async function measure(pack, part, effect) {
 const results = [];
 let failed = false;
 
-async function benchPack(file) {
+// Every look of a pack with variants is measured by itself.
+function looksOf(file) {
   const res = validatePack(JSON.parse(fs.readFileSync(file, "utf8")));
   if (!res.ok) {
     console.error(`Invalid pack (${file}): ${res.error}`);
     failed = true;
-    return;
+    return [];
   }
-  const pack = res.pack;
+  return (res.pack.variants || [{ id: null }]).map(v => packVariant(res.pack, v.id));
+}
+
+async function benchPack(pack) {
   const row = { id: pack.id, heavyTag: (pack.tags || []).includes(HEAVY_TAG) };
   for (const [part, effect] of Object.entries(effectsOf(pack))) row[part] = await measure(pack, part, effect);
   row.over = Object.keys(PARTS).filter(p => row[p] && row[p].cpu > BUDGET[p]);
@@ -160,7 +164,7 @@ async function benchPack(file) {
 }
 
 try {
-  const queue = [...files];
+  const queue = files.flatMap(looksOf);
   await Promise.all(Array.from({ length: jobs }, async () => { while (queue.length) await benchPack(queue.shift()); }));
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });

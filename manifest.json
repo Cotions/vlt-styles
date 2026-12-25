@@ -2464,6 +2464,194 @@
       ],
       "url": "packs/madder-jacquard-loom.vlt-pack.json",
       "hash": "15edc3ba717311"
+    },
+    {
+      "id": "ares-garden",
+      "kind": "bundle",
+      "name": "Ares Garden",
+      "hint": "A greenhouse and its little pressure cabin keep watch over a red Martian basin.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "gpt-6.2-sol",
+        "mars",
+        "greenhouse",
+        "outpost",
+        "looks"
+      ],
+      "url": "packs/ares-garden.vlt-pack.json",
+      "variants": [
+        "Blue Sunset",
+        "Clear Day",
+        "Two Moons",
+        "Dust Storm"
+      ],
+      "hash": "0dff27079ca1bf"
+    },
+    {
+      "id": "last-chance-mesa",
+      "kind": "bundle",
+      "name": "Last Chance Mesa",
+      "hint": "A lonely desert filling station and pie diner under far mesas, from noon glare to neon night and dust storm.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "claude-sonnet-5-6",
+        "desert",
+        "looks"
+      ],
+      "url": "packs/last-chance-mesa.vlt-pack.json",
+      "variants": [
+        "Sunset",
+        "High Noon",
+        "Neon Night",
+        "Dust Storm"
+      ],
+      "hash": "101e7b5035a60f"
+    },
+    {
+      "id": "lexington-minute",
+      "kind": "bundle",
+      "name": "A Lexington Minute",
+      "hint": "Yellow cabs wait while the crowd crosses a Manhattan avenue below.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "gpt-6.3-astra",
+        "city",
+        "looks",
+        "new-york",
+        "traffic"
+      ],
+      "url": "packs/lexington-minute.vlt-pack.json",
+      "variants": [
+        "Day",
+        "Night",
+        "Rain",
+        "Snow"
+      ],
+      "hash": "1b6b6a02e0edb9"
+    },
+    {
+      "id": "kuzguncuk-corner",
+      "kind": "bundle",
+      "name": "Kuzguncuk Corner",
+      "hint": "A pickle shop on an Istanbul street corner, with cats, a Judas tree and the Bosphorus down the hill.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "claude-opus-5-6",
+        "city",
+        "looks"
+      ],
+      "url": "packs/kuzguncuk-corner.vlt-pack.json",
+      "variants": [
+        "Night",
+        "Day",
+        "Rain",
+        "Snow"
+      ],
+      "hash": "143c56d6dd042d"
+    },
+    {
+      "id": "weather-under-glass",
+      "kind": "bundle",
+      "name": "Weather Under Glass",
+      "hint": "A bell jar on a walnut plinth holds a tiny valley with its own sun, moon, storm and frost.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "claude-fable-5-2",
+        "terrarium",
+        "miniature",
+        "weather",
+        "looks"
+      ],
+      "url": "packs/weather-under-glass.vlt-pack.json",
+      "variants": [
+        "Morning",
+        "Night",
+        "Storm",
+        "Frost"
+      ],
+      "hash": "139bf2ca94866f"
+    },
+    {
+      "id": "light-swell",
+      "kind": "bundle",
+      "name": "Light Swell",
+      "hint": "A sea made only of fine lines of light, rolling slowly toward you.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "abstract",
+        "waves",
+        "lines",
+        "light",
+        "looks",
+        "theme-aware"
+      ],
+      "url": "packs/light-swell.vlt-pack.json",
+      "variants": [
+        "Open Sea",
+        "Vault",
+        "Pool"
+      ],
+      "hash": "162dbb922ab218"
+    },
+    {
+      "id": "slipstream",
+      "kind": "bundle",
+      "name": "Slipstream",
+      "hint": "Dense sheets of light lines that bend, turn edge-on and open again.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "abstract",
+        "waves",
+        "lines",
+        "light",
+        "looks",
+        "theme-aware"
+      ],
+      "url": "packs/slipstream.vlt-pack.json",
+      "variants": [
+        "Drift",
+        "Halo",
+        "Twin"
+      ],
+      "hash": "122a3670e18d70"
+    },
+    {
+      "id": "carrier",
+      "kind": "bundle",
+      "name": "Carrier",
+      "hint": "Still lines of light, and the waves that travel through them.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "abstract",
+        "waves",
+        "lines",
+        "light",
+        "looks",
+        "theme-aware"
+      ],
+      "url": "packs/carrier.vlt-pack.json",
+      "variants": [
+        "Front",
+        "Choir",
+        "Fan"
+      ],
+      "hash": "042860a00fe23d"
     }
   ]
 }

@@ -12,6 +12,6 @@
   },
   "devDependencies": {
     "playwright-core": "^1.66.0",
-    "vlt-ui": "github:Cotions/vlt-ui"
+    "vlt-ui": "github:Cotions/vlt-ui#v0.6.0"
   }
 }
