@@ -2652,6 +2652,78 @@
         "Fan"
       ],
       "hash": "042860a00fe23d"
+    },
+    {
+      "id": "quick-metal",
+      "kind": "bundle",
+      "name": "Quick Metal",
+      "hint": "Heavy drops of liquid metal that drift, merge and pull apart.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "abstract",
+        "liquid",
+        "metal",
+        "light",
+        "looks",
+        "theme-aware"
+      ],
+      "url": "packs/quick-metal.vlt-pack.json",
+      "variants": [
+        "Mirror",
+        "Oil",
+        "Molten"
+      ],
+      "hash": "1201e3572336be"
+    },
+    {
+      "id": "heavy-light",
+      "kind": "bundle",
+      "name": "Heavy Light",
+      "hint": "Light bent around something too heavy to see.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "abstract",
+        "space",
+        "lines",
+        "light",
+        "looks",
+        "theme-aware"
+      ],
+      "url": "packs/heavy-light.vlt-pack.json",
+      "variants": [
+        "Edge",
+        "Tilt",
+        "Feast"
+      ],
+      "hash": "1e05b6dd0243c2"
+    },
+    {
+      "id": "overgrowth",
+      "kind": "bundle",
+      "name": "Overgrowth",
+      "hint": "A living skin that keeps growing. Cut it and it heals.",
+      "author": "cotions",
+      "version": "1.0.0",
+      "tags": [
+        "bundle",
+        "abstract",
+        "organic",
+        "living",
+        "light",
+        "looks",
+        "theme-aware"
+      ],
+      "url": "packs/overgrowth.vlt-pack.json",
+      "variants": [
+        "Maze",
+        "Cells",
+        "Reef"
+      ],
+      "hash": "00755e9dc7c6ec"
     }
   ]
 }
